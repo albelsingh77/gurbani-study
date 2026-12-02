@@ -37,8 +37,10 @@ def gnum(n):
     return "".join(chr(0x0A66 + int(d)) for d in str(n))
 
 
-def ang_url(ang):
-    return f"https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param={int(ang)}&g=1&h=0&k=0&p=0&r=0&t=0"
+def ang_cite(angs):
+    """Citation as the pages give it: "SGGS Ang 4", or "SGGS Angs 1–2". No website is named."""
+    angs = sorted({int(a) for a in angs})
+    return "SGGS Ang" + ("s " if len(angs) > 1 else " ") + "–".join(str(a) for a in angs)
 
 
 # ---------------------------------------------------------------- markdown
@@ -292,8 +294,7 @@ def caption(where, comps):
         if tag and tag not in pauris:
             pauris.append(tag)
     bits = [comp] + ([pauris[0]] if len(pauris) == 1 else []) + ["ਅੰਗ " + "–".join(gnum(a) for a in angs)]
-    links = " ".join(f'<a href="{esc(ang_url(a))}">Ang {a} on srigranth.org</a>' for a in angs)
-    return f"<figcaption><b>{esc(', '.join(b for b in bits if b))}</b>{links}</figcaption>"
+    return f"<figcaption><b>{esc(', '.join(b for b in bits if b))}</b><span>{esc(ang_cite(angs))}</span></figcaption>"
 
 
 def line_sources(st, lines, studies, canon, comps):
@@ -328,7 +329,7 @@ def line_sources(st, lines, studies, canon, comps):
                 note = "the next line" if j == i + 1 else (f"later in the same {kind}" if j > i else f"earlier in the same {kind}")
             elif u and pu and pu["lines"][-1] == pl and u["lines"][0] == ln:
                 note = "the next line"
-        out.append(", ".join(b for b in (name, unit, f"Ang {ang}", note) if b))
+        out.append(", ".join(b for b in (name, unit, ang_cite([ang]), note) if b))
         prev = (ln, unit, name, u)
     return out
 
@@ -865,7 +866,7 @@ def render_page(st, plan, n, env):
 {main}
 
 <footer class="band gut"><div class="col">
-  <p>Gurbani from Sri Guru Granth Sahib; each citation links to its Ang on srigranth.org. The study text is a {esc(status_text(st)[0].lower() + status_text(st)[1:])}. Panels marked Deeper study were added by Claude and should be checked against a teeka.</p>
+  <p>Gurbani from Sri Guru Granth Sahib (SGGS); each citation gives its Ang. The study text is a {esc(status_text(st)[0].lower() + status_text(st)[1:])}. Panels marked Deeper study were added by Claude and should be checked against a teeka.</p>
 </div></footer>
 <script src="../../assets/lib.js" charset="utf-8"></script>
 <script src="../../assets/lib-studies.js" charset="utf-8"></script>

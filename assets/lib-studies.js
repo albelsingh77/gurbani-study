@@ -12,8 +12,8 @@
     "ਜਿਨੀ ਨਾਮੁ ਧਿਆਇਆ ਗਏ ਮਸਕਤਿ ਘਾਲਿ ॥"
    ],
    "where": [
-    "Jap, pauri 33, Ang 7",
-    "Jap, closing salok, Ang 8"
+    "Jap, pauri 33, SGGS Ang 7",
+    "Jap, closing salok, SGGS Ang 8"
    ],
    "status": "Provisional reading, revision 1: still open to correction",
    "pages": [
@@ -71,8 +71,8 @@
     "ਜਿਸੁ ਹਥਿ ਜੋਰੁ ਕਰਿ ਵੇਖੈ ਸੋਇ ॥"
    ],
    "where": [
-    "Jap, pauri 33, Ang 7",
-    "Jap, pauri 33, Ang 7, later in the same pauri"
+    "Jap, pauri 33, SGGS Ang 7",
+    "Jap, pauri 33, SGGS Ang 7, later in the same pauri"
    ],
    "status": "Provisional reading, revision 1: still open to correction",
    "pages": [
@@ -125,8 +125,8 @@
     "ਕਰਮ ਖੰਡ ਕੀ ਬਾਣੀ ਜੋਰੁ ॥"
    ],
    "where": [
-    "Jap, pauri 36, Ang 8",
-    "Jap, pauri 37, Ang 8"
+    "Jap, pauri 36, SGGS Ang 8",
+    "Jap, pauri 37, SGGS Ang 8"
    ],
    "status": "Provisional reading, revision 1: still open to correction",
    "pages": [
@@ -179,8 +179,8 @@
     "ਜਿਨ ਕਉ ਨਦਰਿ ਕਰਮੁ ਤਿਨ ਕਾਰ ॥"
    ],
    "where": [
-    "Jap, pauri 34, Ang 7",
-    "Jap, pauri 38, Ang 8"
+    "Jap, pauri 34, SGGS Ang 7",
+    "Jap, pauri 38, SGGS Ang 8"
    ],
    "status": "Provisional reading, revision 1: still open to correction",
    "pages": [
@@ -239,8 +239,8 @@
     "ਸਾਲਾਹੀ ਸਾਲਾਹਿ ਏਤੀ ਸੁਰਤਿ ਨ ਪਾਈਆ ॥"
    ],
    "where": [
-    "Jap, pauri 8, Ang 2",
-    "Jap, pauri 23, Ang 5"
+    "Jap, pauri 8, SGGS Ang 2",
+    "Jap, pauri 23, SGGS Ang 5"
    ],
    "status": "Provisional reading, revision 1: still open to correction",
    "pages": [
@@ -298,8 +298,8 @@
     "ਗਾਵੈ ਕੋ ਵੇਖੈ ਹਾਦਰਾ ਹਦੂਰਿ ॥"
    ],
    "where": [
-    "Jap, pauri 3, Ang 1",
-    "Jap, pauri 3, Ang 2, the next line"
+    "Jap, pauri 3, SGGS Ang 1",
+    "Jap, pauri 3, SGGS Ang 2, the next line"
    ],
    "status": "Provisional reading, revision 1: still open to correction",
    "pages": [
@@ -356,7 +356,7 @@
     "ਕਰਮੀ ਆਪੋ ਆਪਣੀ ਕੇ ਨੇੜੈ ਕੇ ਦੂਰਿ ॥"
    ],
    "where": [
-    "Jap, closing salok, Ang 8"
+    "Jap, closing salok, SGGS Ang 8"
    ],
    "status": "Provisional reading, revision 1: still open to correction",
    "pages": [
@@ -414,7 +414,7 @@
     "ਜਾਨਤ ਦੂਰਿ ਤੁਮਹਿ ਪ੍ਰਭ ਨੇਰਿ ॥"
    ],
    "where": [
-    "ਧਨਾਸਰੀ ਮਹਲਾ ੫, Ang 680"
+    "ਧਨਾਸਰੀ ਮਹਲਾ ੫, SGGS Ang 680"
    ],
    "status": "Provisional reading, revision 1: still open to correction",
    "pages": [
@@ -466,7 +466,7 @@
     "ਨਾਨਕ ਤੇ ਮੁਖ ਉਜਲੇ ਕੇਤੀ ਛੁਟੀ ਨਾਲਿ ॥੧॥"
    ],
    "where": [
-    "Jap, closing salok, Ang 8"
+    "Jap, closing salok, SGGS Ang 8"
    ],
    "status": "Provisional reading, revision 1: still open to correction",
    "pages": [
@@ -519,8 +519,8 @@
     "ਅੰਤਰਗਤਿ ਤੀਰਥਿ ਮਲਿ ਨਾਉ ॥"
    ],
    "where": [
-    "Jap, pauri 10, Ang 3",
-    "Jap, pauri 21, Ang 4"
+    "Jap, pauri 10, SGGS Ang 3",
+    "Jap, pauri 21, SGGS Ang 4"
    ],
    "status": "Provisional reading, revision 1: still open to correction",
    "pages": [

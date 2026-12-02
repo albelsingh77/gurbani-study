@@ -31,8 +31,8 @@ python3 tools/build_studies.py "/path/to/akhar_question_studies_….sqlite"
 - Internal sections (text verification, comparison with archived studies, review notes) are not published. The build warns about any study text that no page uses.
 - Deeper study panels are checked at build time: every Gurmukhi word must occur in the database text and every full line must match a line there. Lines checked by hand elsewhere go in the plan's `checked_lines`.
 - The study drawings are redrawn in the site's colours so they follow light and dark mode.
-- The lines shown under a question on the home page each carry a label saying where they belong ("Jap, pauri 3, Ang 1"), so two lines from different pauris are not read as one passage. The builder works the label out from the study's passages and adds "the next line" when the two really are consecutive. Question 1's labels are written by hand in `assets/lib.js` (`where`).
-- The database's own text of Jap is incomplete, so counts across the whole of Jap and teeka readings in the Deeper study panels are checked against srigranth.org and say so in the panel.
+- The lines shown under a question on the home page each carry a label saying where they belong ("Jap, pauri 3, SGGS Ang 1"), so two lines from different pauris are not read as one passage. The builder works the label out from the study's passages and adds "the next line" when the two really are consecutive. Question 1's labels are written by hand in `assets/lib.js` (`where`).
+- The database's own text of Jap is incomplete, so counts across the whole of Jap and teeka readings in the Deeper study panels are checked by hand against the text of each Ang and against Prof. Sahib Singh's teeka. The plan's `checked_lines` records where and when each line was checked.
 - Studies differ in shape and the builder follows: a markdown table in the study becomes a table; a sabad line ending in `॥ ਰਹਾਉ ॥` or in several numbers is a verse line; grammar and glossary sections may be lists or `{heading: text}` maps; an md part with `"style": "words"` turns paragraphs of the form `ਸ਼ਬਦ — meaning … Metaphor: … State: …` into word cards. Evidence labels are matched exactly first, so "Pauri 1" does not pick up "Pauri 10".
 
 To see what a study contains before planning its pages:
@@ -50,7 +50,7 @@ python3 tools/build_studies.py "/path/to/database.sqlite" --outline
 
 ## Conventions
 
-- Gurbani is copied exactly from the source material. Each verse gets its pauri and Ang, plus a link to the Ang on srigranth.org.
+- Gurbani is copied exactly from the source material. Each verse gets its pauri and Ang, cited as "SGGS Ang x". The pages do not name or link to any website for the text.
 - The user's own discussion is the main text. Claude's additions go in `<div class="deep">` panels marked "Deeper study", to be checked against a teeka.
 - A study is shown as a provisional reading with its revision number until it is agreed as resolved in the database.
 - Summary tables that give the answer away belong on the last page, not the first.
