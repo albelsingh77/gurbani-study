@@ -1,0 +1,102 @@
+{
+  "question_id": "AQ-6067e37e0cb49554d44fd029",
+  "slug": "seeing",
+  "short": "Who sees, and who is far",
+  "source": "Jap, pauris 3 and 30 and the closing salok, with pauris 2 and 31",
+  "lines": ["ਗਾਵੈ ਕੋ ਜਾਪੈ ਦਿਸੈ ਦੂਰਿ ॥", "ਗਾਵੈ ਕੋ ਵੇਖੈ ਹਾਦਰਾ ਹਦੂਰਿ ॥"],
+  "replace": [
+    ["This is a newly authored reflection, not Gurbani or user speech.", "This is a newly authored reflection, not Gurbani."]
+  ],
+  "unused": ["Comparison with prior research", "Living glossary", "Grammatical alternatives", "Voice and agency", "Remaining questions"],
+  "terms": [
+    {"g": "ਦੂਰਿ", "e": "far: how the One appears to one singer, and where some stand in the salok", "p": 2},
+    {"g": "ਹਾਦਰਾ ਹਦੂਰਿ", "e": "present, right here", "p": 2},
+    {"g": "ਵੇਖੈ", "e": "sees: who sees has to be read line by line", "p": 3},
+    {"g": "ਨੇੜੈ", "e": "near: said of people, beside conduct", "p": 4}
+  ],
+  "pages": [
+    {
+      "s": "Tension", "t": "Far to one singer, present to another: who is looking?", "g": "ਦੂਰਿ / ਹਦੂਰਿ",
+      "lede": "Jap speaks of the One as seen far off, as seen present, as seeing without being seen, and of people as near and far. Who is looking in each case?",
+      "prompt": "Before reading on: in each of the three passages, who is doing the seeing, and who or what is far or near? Note where the line itself does not say.",
+      "parts": [
+        {"md": "Question and method", "paras": [0, 0], "until": "separately before comparing their language.", "notitle": true},
+        {"facing": [
+          {"verse": "Pauri 3, opening", "join": "Pauri 3, continuation", "lines": [7, 8], "h": "Pauri 3: two singers", "hl": ["ਦਿਸੈ", "ਦੂਰਿ", "ਵੇਖੈ", "ਹਦੂਰਿ"]},
+          {"verse": "Pauri 30", "lines": [4, 4], "h": "Pauri 30: one who sees", "hl": ["ਵੇਖੈ", "ਨਦਰਿ"]},
+          {"verse": "Closing salok", "lines": [4, 5], "h": "Closing salok: near and far", "hl": ["ਹਦੂਰਿ", "ਨੇੜੈ", "ਦੂਰਿ"]}
+        ]},
+        {"md": "Question and method", "paras": [1, 12], "skip": true}
+      ]
+    },
+    {
+      "s": "Pauri 3", "t": "Pauri 3: what the singers report", "g": "ਗਾਵੈ ਕੋ",
+      "prompt": "Take ਗਾਵੈ ਕੋ ਵੇਖੈ ਹਾਦਰਾ ਹਦੂਰਿ both ways: the singer sees the One present; or the One, ever present, sees. What in the line pulls you one way?",
+      "parts": [
+        {"verse": "Pauri 3, opening", "join": "Pauri 3, continuation", "hl": ["ਦਿਸੈ", "ਦੂਰਿ", "ਵੇਖੈ", "ਹਦੂਰਿ"]},
+        {"md": "Pauri 3: reported seeing, not a report of the One moving", "h2": "Reported seeing, not a report of the One moving"},
+        {"grammar": [0, 1, 2], "h2": "Readings kept open in pauri 3"},
+        {"deep": "singers"}
+      ]
+    },
+    {
+      "s": "Pauri 30", "t": "Pauri 30: seeing that is not returned", "g": "ਓਹੁ ਵੇਖੈ",
+      "prompt": "ਬਹੁਤਾ ਏਹੁ ਵਿਡਾਣੁ: the pauri calls this a great wonder. What exactly is the wonder: that the One sees, or that those who are directed do not see the One?",
+      "parts": [
+        {"verse": "Pauri 30", "hl": ["ਓਹੁ", "ਓਨਾ", "ਵੇਖੈ", "ਨਦਰਿ"]},
+        {"md": "Pauri 30: the asymmetry of seeing", "paras": [0, 0], "h2": "The asymmetry of seeing"},
+        {"verse": "Pauri 31", "h": "The next pauri names the one who sees", "hl": ["ਵੇਖੈ", "ਸਿਰਜਣਹਾਰੁ"]},
+        {"md": "Pauri 30: the asymmetry of seeing", "paras": [1, 1], "notitle": true},
+        {"grammar": [3], "h2": "The reading of the line"},
+        {"deep": "vekhai"}
+      ]
+    },
+    {
+      "s": "Salok", "t": "The closing salok: near and far beside conduct", "g": "ਕੇ ਨੇੜੈ ਕੇ ਦੂਰਿ",
+      "prompt": "The salok’s line has no verb of seeing or feeling. If near and far here are not what someone perceives, what are they?",
+      "parts": [
+        {"verse": "Closing salok", "hl": ["ਹਦੂਰਿ", "ਕਰਮੀ", "ਨੇੜੈ", "ਦੂਰਿ"]},
+        {"md": "Closing salok: distance that touches conduct", "h2": "Distance that touches conduct"},
+        {"grammar": [4, 5, 6], "h2": "Readings kept open in the salok"},
+        {"deep": "rhyme"}
+      ]
+    },
+    {
+      "s": "Hukam", "t": "No one outside Hukam, and still near and far", "g": "ਹੁਕਮੈ ਅੰਦਰਿ",
+      "prompt": "“The absence of an outside does not entail the absence of every internal distinction.” Think of something everyone is inside. Do all stand in the same relation to it?",
+      "parts": [
+        {"verse": "Pauri 2", "hl": ["ਅੰਦਰਿ", "ਬਾਹਰਿ", "ਬੁਝੈ"]},
+        {"md": "Return to the opening question of Hukam"},
+        {"voice": "all", "h2": "Who speaks, and who acts, in each passage"}
+      ]
+    },
+    {
+      "s": "Objections", "t": "Four hard objections", "g": "ਜੇ ਬੁਝੈ",
+      "lede": "Try each objection yourself before opening the study’s reply.",
+      "prompt": "Which of the five misreadings have you met most often, or held yourself?",
+      "parts": [
+        {"md": "The hard objections and safeguards", "paras": [0, 3], "style": "ask", "h2": "The objections"},
+        {"md": "The hard objections and safeguards", "paras": [4, 4], "h2": "A safeguard"},
+        {"misreads": "all"}
+      ]
+    },
+    {
+      "s": "Present", "t": "Present understanding: three passages, three different claims", "g": "ਵੇਖੈ",
+      "prompt": "",
+      "parts": [
+        {"resolve": [
+          {"md": "The central distinction"},
+          {"md": "Present understanding", "h2": "The present reading"}
+        ]},
+        {"deps": true, "h2": "How the passages lean on each other"},
+        {"figure": true},
+        {"glossary": "all"},
+        {"md": "First-person scribing reflection", "h2": "As a scribe"},
+        {"remaining": true},
+        {"kids": true},
+        {"notes": true},
+        {"status": true}
+      ]
+    }
+  ]
+}

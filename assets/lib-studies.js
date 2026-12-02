@@ -267,6 +267,269 @@
      "prompt": ""
     }
    ]
+  },
+  {
+   "id": "seeing",
+   "n": "4",
+   "title": "Who perceives or sees, and how do distance and presence relate?",
+   "source": "Jap, pauris 3 and 30 and the closing salok, with pauris 2 and 31",
+   "lines": [
+    "ਗਾਵੈ ਕੋ ਜਾਪੈ ਦਿਸੈ ਦੂਰਿ ॥",
+    "ਗਾਵੈ ਕੋ ਵੇਖੈ ਹਾਦਰਾ ਹਦੂਰਿ ॥"
+   ],
+   "status": "Provisional reading, revision 1: still open to correction",
+   "pages": [
+    {
+     "s": "Tension",
+     "t": "Far to one singer, present to another: who is looking?",
+     "g": "ਦੂਰਿ / ਹਦੂਰਿ",
+     "prompt": "Before reading on: in each of the three passages, who is doing the seeing, and who or what is far or near? Note where the line itself does not say."
+    },
+    {
+     "s": "Pauri 3",
+     "t": "Pauri 3: what the singers report",
+     "g": "ਗਾਵੈ ਕੋ",
+     "prompt": "Take ਗਾਵੈ ਕੋ ਵੇਖੈ ਹਾਦਰਾ ਹਦੂਰਿ both ways: the singer sees the One present; or the One, ever present, sees. What in the line pulls you one way?"
+    },
+    {
+     "s": "Pauri 30",
+     "t": "Pauri 30: seeing that is not returned",
+     "g": "ਓਹੁ ਵੇਖੈ",
+     "prompt": "ਬਹੁਤਾ ਏਹੁ ਵਿਡਾਣੁ: the pauri calls this a great wonder. What exactly is the wonder: that the One sees, or that those who are directed do not see the One?"
+    },
+    {
+     "s": "Salok",
+     "t": "The closing salok: near and far beside conduct",
+     "g": "ਕੇ ਨੇੜੈ ਕੇ ਦੂਰਿ",
+     "prompt": "The salok’s line has no verb of seeing or feeling. If near and far here are not what someone perceives, what are they?"
+    },
+    {
+     "s": "Hukam",
+     "t": "No one outside Hukam, and still near and far",
+     "g": "ਹੁਕਮੈ ਅੰਦਰਿ",
+     "prompt": "“The absence of an outside does not entail the absence of every internal distinction.” Think of something everyone is inside. Do all stand in the same relation to it?"
+    },
+    {
+     "s": "Objections",
+     "t": "Four hard objections",
+     "g": "ਜੇ ਬੁਝੈ",
+     "prompt": "Which of the five misreadings have you met most often, or held yourself?"
+    },
+    {
+     "s": "Present",
+     "t": "Present understanding: three passages, three different claims",
+     "g": "ਵੇਖੈ",
+     "prompt": ""
+    }
+   ]
+  },
+  {
+   "id": "near-far",
+   "n": "4.1",
+   "title": "What do ਕੇ, ਨੇੜੈ and ਦੂਰਿ respectively modify or refer to, and what is the implicit point of comparison?",
+   "source": "Jap, closing salok, read with pauris 2, 3, 30 and 34",
+   "lines": [
+    "ਕਰਮੀ ਆਪੋ ਆਪਣੀ ਕੇ ਨੇੜੈ ਕੇ ਦੂਰਿ ॥"
+   ],
+   "status": "Provisional reading, revision 1: still open to correction",
+   "pages": [
+    {
+     "s": "Tension",
+     "t": "Near to what? Far from what?",
+     "g": "ਕੇ ਨੇੜੈ ਕੇ ਦੂਰਿ",
+     "prompt": "Before reading on: put ਕਰਮੀ ਆਪੋ ਆਪਣੀ ਕੇ ਨੇੜੈ ਕੇ ਦੂਰਿ into your own words. Then mark every word you had to add."
+    },
+    {
+     "s": "Who",
+     "t": "Two small clauses: who are ਕੇ and ਕੇ?",
+     "g": "ਕੇ … ਕੇ",
+     "prompt": "In ਤਿਨ ਕੇ ਨਾਮ the word ਕੇ means “of”. Here the study reads it as “some”. What in the line makes “of” hard to fit?"
+    },
+    {
+     "s": "Near, far",
+     "t": "ਨੇੜੈ and ਦੂਰਿ are said of people, and nobody is said to see",
+     "g": "ਨੇੜੈ / ਦੂਰਿ",
+     "prompt": "Pauri 3 has ਜਾਪੈ, ਦਿਸੈ and ਵੇਖੈ. The salok’s line has none of them. What changes when you stop reading “near” as “feels near”?"
+    },
+    {
+     "s": "Anchor",
+     "t": "The unstated anchor: ਹਦੂਰਿ, and the court of pauri 34",
+     "g": "ਹਦੂਰਿ",
+     "prompt": "The study allows two emphases: near to the One, or near in the frame of truthful acceptance. Do they come apart for you anywhere, or are they one thing said twice?"
+    },
+    {
+     "s": "Hukam",
+     "t": "All within Hukam, and still some near, some far",
+     "g": "ਹੁਕਮੈ ਅੰਦਰਿ",
+     "prompt": "“Inclusion does not mean that every relationship or action is identical.” Where have you seen inclusion used to wave a real difference away?"
+    },
+    {
+     "s": "Words",
+     "t": "Four words, held apart",
+     "g": "ਹਦੂਰਿ",
+     "prompt": "Each word comes with a picture from the scribe’s page. Which picture helps you most, and where does it stop fitting?"
+    },
+    {
+     "s": "Present",
+     "t": "Present understanding: people, set near and far, with the anchor unsaid",
+     "g": "ਕੇ",
+     "prompt": ""
+    }
+   ],
+   "parent": "seeing"
+  },
+  {
+   "id": "near-karmi",
+   "n": "4.2",
+   "title": "Does the salok articulate a relational distance dependent on ਕਰਮੀ, or does it present another category of distinction? What would settle this from Gurbani rather than externally chosen concepts?",
+   "source": "Jap, closing salok, tested against Dhanaasaree Mahala 5 (Ang 680) and pauris 2, 34 and 38",
+   "lines": [
+    "ਜਾਨਤ ਦੂਰਿ ਤੁਮਹਿ ਪ੍ਰਭ ਨੇਰਿ ॥"
+   ],
+   "status": "Provisional reading, revision 1: still open to correction",
+   "pages": [
+    {
+     "s": "Tension",
+     "t": "By conduct, or by something else?",
+     "g": "ਕਰਮੀ ਆਪੋ ਆਪਣੀ",
+     "prompt": "The question asks for a test from Gurbani. Before reading on: what kind of line, if you found it, would count as evidence one way or the other?"
+    },
+    {
+     "s": "Conduct",
+     "t": "What ਕਰਮੀ establishes, and what it does not",
+     "g": "ਕਰਮੀ",
+     "prompt": "“In accordance with conduct” and “produced by conduct alone” are different claims. Which does the line make, and which do people usually hear?"
+    },
+    {
+     "s": "Test",
+     "t": "A test from Gurbani: ਜਾਨਤ ਦੂਰਿ ਤੁਮਹਿ ਪ੍ਰਭ ਨੇਰਿ",
+     "g": "ਜਾਨਤ ਦੂਰਿ",
+     "prompt": "In this sabad a person takes the One to be far, and the One is near. Does that show every ਦੂਰਿ in Gurbani is a mistake of perception? What does the study say it shows, and what does it say it does not?"
+    },
+    {
+     "s": "Jap",
+     "t": "The check inside Jap: pauris 34, 38 and 2",
+     "g": "ਕਰਮੀ ਕਰਮੀ ਹੋਇ ਵੀਚਾਰੁ",
+     "prompt": "Pauri 38 puts ਨਦਰਿ ਕਰਮੁ and ਕਾਰ in one sentence and does not say which comes first. How does that guard the reading of ਕਰਮੀ in the salok?"
+    },
+    {
+     "s": "Readings",
+     "t": "Four readings, and what would decide between them",
+     "g": "ਨੇੜੈ / ਦੂਰਿ",
+     "prompt": "Readings B and C are both strongly supported. Describe one thing you might find in a complete sabad that would favour C over B."
+    },
+    {
+     "s": "Present",
+     "t": "Present understanding: a relation under examination",
+     "g": "ਹਦੂਰਿ",
+     "prompt": ""
+    }
+   ],
+   "parent": "seeing"
+  },
+  {
+   "id": "keti-chhuti",
+   "n": "4.3",
+   "title": "How does the ending ਕੇਤੀ ਛੁਟੀ ਨਾਲਿ constrain readings of near/far as fixed personal ranking?",
+   "source": "Jap, closing salok, read with pauris 2, 15, 33, 34 and 38",
+   "lines": [
+    "ਨਾਨਕ ਤੇ ਮੁਖ ਉਜਲੇ ਕੇਤੀ ਛੁਟੀ ਨਾਲਿ ॥੧॥"
+   ],
+   "status": "Provisional reading, revision 1: still open to correction",
+   "pages": [
+    {
+     "s": "Tension",
+     "t": "The salok tells people apart, then ends with many released alongside",
+     "g": "ਕੇਤੀ ਛੁਟੀ ਨਾਲਿ",
+     "prompt": "Read only the last three words: ਕੇਤੀ ਛੁਟੀ ਨਾਲਿ. Who is released? Alongside whom? And who, if anyone, is said to release them?"
+    },
+    {
+     "s": "One’s own",
+     "t": "Before the ending: each one’s own conduct, remembrance and labour",
+     "g": "ਆਪੋ ਆਪਣੀ",
+     "prompt": "ਆਪੋ ਆਪਣੀ says the conduct is each one’s own. Does “my own” have to mean “touching no one else”?"
+    },
+    {
+     "s": "Ending",
+     "t": "The ending changes its subject: ਤੇ, then ਕੇਤੀ",
+     "g": "ਤੇ ਮੁਖ ਉਜਲੇ",
+     "prompt": "The line does not say “they released many”. It says many were released, alongside. What is lost if you translate it the first way?"
+    },
+    {
+     "s": "Pauri 15",
+     "t": "Jap explains Jap: ਤਰੈ ਤਾਰੇ in pauri 15",
+     "g": "ਤਰੈ ਤਾਰੇ",
+     "prompt": "Pauri 15 names ਗੁਰੁ and ਸਿਖ. The salok names no one after ਨਾਲਿ. What does each passage gain by what it says, and by what it leaves unsaid?"
+    },
+    {
+     "s": "Limits",
+     "t": "What the ending does not prove",
+     "g": "ਉਤਮੁ ਨੀਚੁ ਨ ਕੋਇ",
+     "prompt": "The study says its reading works “as a constraint, not as a formal proof”. What is the difference, and why does it matter here?"
+    },
+    {
+     "s": "Present",
+     "t": "Present understanding: one’s own conduct, a shared fruit",
+     "g": "ਨਾਲਿ",
+     "prompt": ""
+    }
+   ],
+   "parent": "seeing"
+  },
+  {
+   "id": "bathing",
+   "n": "5",
+   "title": "Why is bathing questioned and then retained as an image of transformation?",
+   "source": "Jap, pauris 1, 6, 10, 20 and 21",
+   "lines": [
+    "ਸੁਣਿਐ ਅਠਸਠਿ ਕਾ ਇਸਨਾਨੁ ॥",
+    "ਅੰਤਰਗਤਿ ਤੀਰਥਿ ਮਲਿ ਨਾਉ ॥"
+   ],
+   "status": "Provisional reading, revision 1: still open to correction",
+   "pages": [
+    {
+     "s": "Tension",
+     "t": "Bathing is questioned in pauri 6 and counted as a gain in pauri 10",
+     "g": "ਤੀਰਥਿ ਨਾਵਾ",
+     "prompt": "Before reading on: if one voice questions a bath in one place and praises a bath in another, what do you think has changed between the two?"
+    },
+    {
+     "s": "Pauri 6",
+     "t": "Pauri 6: a bath with a condition",
+     "g": "ਜੇ ਤਿਸੁ ਭਾਵਾ",
+     "prompt": "The pauri begins with a place to bathe and ends asking not to forget the one giver. Trace the steps between. Where does the subject change from the body to ਮਤਿ?"
+    },
+    {
+     "s": "Pauri 10",
+     "t": "Pauri 10: the bath returns, inside hearing",
+     "g": "ਅਠਸਠਿ ਕਾ ਇਸਨਾਨੁ",
+     "prompt": "ਸੁਣਿਐ ਅਠਸਠਿ ਕਾ ਇਸਨਾਨੁ has no verb. Supply one in two different ways, and notice what each does to the line."
+    },
+    {
+     "s": "Pauri 20",
+     "t": "Pauri 20: three things soiled, three ways of washing",
+     "g": "ਧੋਪੈ ਨਾਵੈ ਕੈ ਰੰਗਿ",
+     "prompt": "Water takes off dust; soap washes cloth. What would it be to try to wash ਮਤਿ with water? Have you seen that tried, or tried it?"
+    },
+    {
+     "s": "Pauri 21",
+     "t": "Pauri 21: the tirath within",
+     "g": "ਅੰਤਰਗਤਿ ਤੀਰਥਿ",
+     "prompt": "Straight after the inward bath comes ਸਭਿ ਗੁਣ ਤੇਰੇ ਮੈ ਨਾਹੀ ਕੋਇ. Why might that line be needed exactly there?"
+    },
+    {
+     "s": "Limits",
+     "t": "What the image does not promise",
+     "g": "ਕਰਿ ਕਰਿ ਕਰਣਾ",
+     "prompt": "“A second danger is merely replacing the physical procedure with a mental one that I now claim to control.” What would that look like in your own practice?"
+    },
+    {
+     "s": "Present",
+     "t": "Present understanding: the wash has to reach what is soiled",
+     "g": "ਮਤਿ",
+     "prompt": ""
+    }
+   ]
   }
  ],
  "terms": [
@@ -529,6 +792,216 @@
      5
     ]
    ]
+  },
+  {
+   "g": "ਦੂਰਿ",
+   "e": "far: how the One appears to one singer, and where some stand in the salok",
+   "refs": [
+    [
+     "seeing",
+     2
+    ]
+   ]
+  },
+  {
+   "g": "ਹਾਦਰਾ ਹਦੂਰਿ",
+   "e": "present, right here",
+   "refs": [
+    [
+     "seeing",
+     2
+    ]
+   ]
+  },
+  {
+   "g": "ਵੇਖੈ",
+   "e": "sees: who sees has to be read line by line",
+   "refs": [
+    [
+     "seeing",
+     3
+    ]
+   ]
+  },
+  {
+   "g": "ਨੇੜੈ",
+   "e": "near: said of people, beside conduct",
+   "refs": [
+    [
+     "seeing",
+     4
+    ]
+   ]
+  },
+  {
+   "g": "ਕੇ",
+   "e": "in the salok: some, others; people, not “of”",
+   "refs": [
+    [
+     "near-far",
+     2
+    ]
+   ]
+  },
+  {
+   "g": "ਨੇੜੈ",
+   "e": "near: a standing said of people, with no verb of seeing",
+   "refs": [
+    [
+     "near-far",
+     3
+    ]
+   ]
+  },
+  {
+   "g": "ਹਦੂਰਿ",
+   "e": "before, in presence: where conduct is read",
+   "refs": [
+    [
+     "near-far",
+     4
+    ]
+   ]
+  },
+  {
+   "g": "ਕਰਮੀ",
+   "e": "in the salok: each one’s own conduct, brought into account",
+   "refs": [
+    [
+     "near-karmi",
+     2
+    ]
+   ]
+  },
+  {
+   "g": "ਜਾਨਤ ਦੂਰਿ",
+   "e": "taking the One to be far",
+   "refs": [
+    [
+     "near-karmi",
+     3
+    ]
+   ]
+  },
+  {
+   "g": "ਪ੍ਰਭ ਨੇਰਿ",
+   "e": "the One, near",
+   "refs": [
+    [
+     "near-karmi",
+     3
+    ]
+   ]
+  },
+  {
+   "g": "ਆਪੋ ਆਪਣੀ",
+   "e": "each one’s own: particular, not isolated",
+   "refs": [
+    [
+     "keti-chhuti",
+     2
+    ]
+   ]
+  },
+  {
+   "g": "ਕੇਤੀ",
+   "e": "many: a wider company than ਤੇ",
+   "refs": [
+    [
+     "keti-chhuti",
+     3
+    ]
+   ]
+  },
+  {
+   "g": "ਛੁਟੀ",
+   "e": "released: the many are its subject",
+   "refs": [
+    [
+     "keti-chhuti",
+     3
+    ]
+   ]
+  },
+  {
+   "g": "ਨਾਲਿ",
+   "e": "alongside, in company",
+   "refs": [
+    [
+     "keti-chhuti",
+     4
+    ]
+   ]
+  },
+  {
+   "g": "ਤਰੈ ਤਾਰੇ",
+   "e": "crosses, and carries across",
+   "refs": [
+    [
+     "keti-chhuti",
+     4
+    ]
+   ]
+  },
+  {
+   "g": "ਤੀਰਥਿ",
+   "e": "at a tirath, a place of bathing",
+   "refs": [
+    [
+     "bathing",
+     2
+    ]
+   ]
+  },
+  {
+   "g": "ਭਾਣਾ",
+   "e": "what pleases the One: the condition set on the bath",
+   "refs": [
+    [
+     "bathing",
+     2
+    ]
+   ]
+  },
+  {
+   "g": "ਇਸਨਾਨੁ",
+   "e": "bath: in pauri 10, among the fruits of hearing",
+   "refs": [
+    [
+     "bathing",
+     3
+    ]
+   ]
+  },
+  {
+   "g": "ਮਤਿ",
+   "e": "discernment: what pauri 20 says is soiled, and washed",
+   "refs": [
+    [
+     "bathing",
+     4
+    ]
+   ]
+  },
+  {
+   "g": "ਨਾਵੈ ਕੈ ਰੰਗਿ",
+   "e": "in the colour, or the love, of the Name",
+   "refs": [
+    [
+     "bathing",
+     4
+    ]
+   ]
+  },
+  {
+   "g": "ਅੰਤਰਗਤਿ ਤੀਰਥਿ",
+   "e": "at the tirath within",
+   "refs": [
+    [
+     "bathing",
+     5
+    ]
+   ]
   }
  ],
  "threads": [
@@ -713,11 +1186,151 @@
     "hearing",
     7
    ]
+  },
+  {
+   "t": "In ਗਾਵੈ ਕੋ ਵੇਖੈ ਹਾਦਰਾ ਹਦੂਰਿ, which grammatical parallels settle the subject of ਵੇਖੈ, if any?",
+   "from": [
+    "seeing",
+    7
+   ]
+  },
+  {
+   "t": "What is the precise comparison point of ਕੇ ਨੇੜੈ ਕੇ ਦੂਰਿ, and is ਹਦੂਰਿ its closest antecedent or an independent description of ਧਰਮੁ?",
+   "from": [
+    "seeing",
+    7
+   ]
+  },
+  {
+   "t": "How do ਹਾਦਰਾ and ਹਦੂਰਿ differ in function and semantic force in pauri 3?",
+   "from": [
+    "seeing",
+    7
+   ]
+  },
+  {
+   "t": "How does the ending ਕੇਤੀ ਛੁਟੀ ਨਾਲਿ constrain individual ranking without specifying a mechanism of collective release?",
+   "from": [
+    "seeing",
+    7
+   ]
+  },
+  {
+   "t": "What other paired indefinite ਕੇ constructions in Gurbani clarify its historical morphology?",
+   "from": [
+    "near-far",
+    7
+   ]
+  },
+  {
+   "t": "How exactly does ਆਪੋ ਆਪਣੀ relate grammatically to ਕਰਮੀ, including its feminine form?",
+   "from": [
+    "near-far",
+    7
+   ]
+  },
+  {
+   "t": "Is the unstated anchor best described as the One, truthful acceptance, or a broader relational category?",
+   "from": [
+    "near-far",
+    7
+   ]
+  },
+  {
+   "t": "How does ਕੇਤੀ ਛੁਟੀ ਨਾਲਿ constrain fixed personal ranking?",
+   "from": [
+    "near-far",
+    7
+   ]
+  },
+  {
+   "t": "Which complete Sabads explicitly name the comparator of ਨੇੜੈ or ਦੂਰਿ in an evaluative construction?",
+   "from": [
+    "near-karmi",
+    6
+   ]
+  },
+  {
+   "t": "Does the distribution in ਕਰਮੀ ਆਪੋ ਆਪਣੀ clarify the exact number/case and agreement of ਕਰਮੀ through close parallels?",
+   "from": [
+    "near-karmi",
+    6
+   ]
+  },
+  {
+   "t": "How do ਗਏ and evaluation imagery constrain the temporal reading without imposing a prior doctrine?",
+   "from": [
+    "near-karmi",
+    6
+   ]
+  },
+  {
+   "t": "How does ਪਰਵਾਣੁ distinguish acceptance from conduct and recognition?",
+   "from": [
+    "near-karmi",
+    6
+   ]
+  },
+  {
+   "t": "Which omitted collective noun best accounts for agreement in ਕੇਤੀ ਛੁਟੀ, if any?",
+   "from": [
+    "keti-chhuti",
+    6
+   ]
+  },
+  {
+   "t": "How is ਨਾਲਿ used in other complete compositions about release, and when does it imply accompaniment versus an explicit means?",
+   "from": [
+    "keti-chhuti",
+    6
+   ]
+  },
+  {
+   "t": "What does the pairing ਤਰੈ and ਤਾਰੇ establish about agency when read with its refrain?",
+   "from": [
+    "keti-chhuti",
+    6
+   ]
+  },
+  {
+   "t": "What can textual comparison establish about the temporal force of ਗਏ and ਛੁਟੀ?",
+   "from": [
+    "keti-chhuti",
+    6
+   ]
+  },
+  {
+   "t": "What is the exact morphology of ਨਾਇ ਕਰੀ and ਨਾਉ in ਅੰਤਰਗਤਿ ਤੀਰਥਿ ਮਲਿ ਨਾਉ, and how do comparable constructions distinguish them from Naam nouns?",
+   "from": [
+    "bathing",
+    7
+   ]
+  },
+  {
+   "t": "What does ਕਰਮਾ denote in ਵਿਣੁ ਕਰਮਾ ਕਿ ਮਿਲੈ ਲਈ, and how does the conditional relation to ਭਾਣਾ constrain possible readings?",
+   "from": [
+    "bathing",
+    7
+   ]
+  },
+  {
+   "t": "How do colour, attachment and affection relate in parallel uses of ਨਾਵੈ ਕੈ ਰੰਗਿ elsewhere in Gurbani?",
+   "from": [
+    "bathing",
+    7
+   ]
+  },
+  {
+   "t": "What is the precise anaphoric relationship of ਓਹੁ to ਮਤਿ and ਪਾਪਾ in pauri 20?",
+   "from": [
+    "bathing",
+    7
+   ]
   }
  ],
  "meta": {
   "central": 286,
   "followups": 1332,
-  "studied": 6
+  "studied": 11
  }
 };S.questions.forEach(function(q){L.questions.push(q)});S.terms.forEach(function(t){L.terms.push(t)});S.threads.forEach(function(t){L.threads.push(t)});L.meta=S.meta;})();

@@ -17,7 +17,8 @@ import xml.etree.ElementTree as ET
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 PLANS = ROOT / "studies"
 GUR = "਀-੿‌‍"
-VERSE_RE = re.compile(rf"^[{GUR} ]+॥(?:[੦-੯]+॥)?$")
+VERSE_RE = re.compile(rf"^[{GUR} ]+॥(?:[੦-੯]+॥)*(?: ?ਰਹਾਉ(?: ਦੂਜਾ)? ॥)?$")
+GONLY_RE = re.compile(rf"[{GUR} ./…]+")
 GWORD_RE = re.compile(rf"[{GUR}]+")
 FONTS = ("https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400..700;1,7..72,400..600"
          "&family=Noto+Serif+Gurmukhi:wght@400..700&family=Tiro+Gurmukhi&display=swap")
@@ -65,7 +66,7 @@ def is_verse(line):
 
 
 def parse_md(md):
-    """Return (lead_blocks, sections). A block is (kind, value): p, verse, ul, h3, quote."""
+    """Return (lead_blocks, sections). A block is (kind, value): p, verse, ul, h3, quote, table."""
     lead, sections = [], []
     cur = lead
     para, items = [], []
@@ -113,6 +114,17 @@ def parse_md(md):
                 cur.append(("verse", q))
             elif q:
                 cur.append(("quote", " ".join(q)))
+            continue
+        if s.startswith("|") and s.endswith("|") and len(s) > 2:
+            flush()
+            rows = []
+            while i < len(lines) and lines[i].strip().startswith("|"):
+                cells = [c.strip() for c in lines[i].strip().strip("|").split("|")]
+                if not all(re.fullmatch(r":?-{2,}:?", c) for c in cells):
+                    rows.append(cells)
+                i += 1
+            if rows:
+                cur.append(("table", rows))
             continue
         if is_verse(s):
             flush()
@@ -228,7 +240,9 @@ def load_studies(db):
 # ---------------------------------------------------------------- verses
 
 def find_unit(st, label):
-    hits = [e for e in st.evidence if e["label"].lower().startswith(label.lower())]
+    hits = [e for e in st.evidence if e["label"].lower() == label.lower()]
+    if len(hits) != 1:
+        hits = [e for e in st.evidence if e["label"].lower().startswith(label.lower())]
     if len(hits) != 1:
         raise SystemExit(f"{st.slug}: verse label {label!r} matches {len(hits)} evidence units: {[e['label'] for e in st.evidence]}")
     return hits[0]
@@ -315,6 +329,9 @@ def verse_part(st, spec, env):
 
 # ---------------------------------------------------------------- blocks
 
+WORD_RE = re.compile(rf"([{GUR}][{GUR} /]*?)\s*(?:—|:)\s+(.+)", re.S)
+
+
 def render_blocks(blocks, st, env, style=None):
     out = []
     for i, (kind, val) in enumerate(blocks):
@@ -326,7 +343,13 @@ def render_blocks(blocks, st, env, style=None):
             if prev and prev[0] == "verse" and "Ang" in val and (val.startswith("—") or is_label(val.rstrip("."))):
                 continue
             m = re.match(r"\*\*(.+?)\*\*\s*(.+)", val, re.S)
-            if style == "ask" and m:
+            w = WORD_RE.match(val) if style == "words" else None
+            if w:
+                bits = re.split(r"\s+(Metaphor|State of being|State):\s+", w.group(2))
+                body = f"<p>{inline(bits[0])}</p>" + "".join(
+                    f"<p><b>{esc(label(k.lower().replace(' ', '_')))}.</b> {inline(t[:1].upper() + t[1:])}</p>" for k, t in zip(bits[1::2], bits[2::2]))
+                out.append(f'<div class="word"><h3 lang="pa">{esc(w.group(1))}</h3><div>{body}</div></div>')
+            elif style == "ask" and m:
                 out.append(f'<details class="ask"><summary>{inline(m.group(1))}</summary><div><p>{inline(m.group(2))}</p></div></details>')
             else:
                 out.append(f"<p>{inline(val)}</p>")
@@ -341,6 +364,10 @@ def render_blocks(blocks, st, env, style=None):
             out.append(f"<h3>{inline(val)}</h3>")
         elif kind == "quote":
             out.append(f'<div class="voice"><p>{inline(val)}</p></div>')
+        elif kind == "table":
+            cell = lambda c: f'<td class="g" lang="pa">{esc(c)}</td>' if GONLY_RE.fullmatch(c) else f"<td>{inline(c)}</td>"
+            out.append('<div class="scroll"><table><thead><tr>' + "".join(f"<th>{inline(c)}</th>" for c in val[0]) + "</tr></thead><tbody>"
+                       + "".join("<tr>" + "".join(cell(c) for c in r) + "</tr>" for r in val[1:]) + "</tbody></table></div>")
     return "".join(out)
 
 
@@ -389,10 +416,18 @@ LABELS = {
     "lines": "Lines", "unit": "Unit", "voice_and_addressee": "Voice and addressee", "voice": "Voice",
     "agents": "Who acts", "agent": "Who acts", "ending_constraint": "What the ending checks",
     "anchor": "Anchor", "addressee": "Addressee", "mood": "Mood", "speaker": "Speaker",
-    "from": "From", "to": "To", "relation": "Relation",
+    "from": "From", "to": "To", "relation": "Relation", "relationship": "Relation", "observation": "What is written",
+    "pivot": "Closing line", "sense": "Sense",
 }
-ORDER = ["reading", "alternatives", "alternative", "present_preference", "preferred", "confidence", "guard",
+ORDER = ["observation", "reading", "alternatives", "preferred", "alternative", "present_preference", "confidence", "guard",
          "working_understanding", "living_definition", "metaphor", "state_of_being", "state"]
+
+
+def as_items(v, head, body):
+    """Some studies store a section as {heading: text}; turn that into the usual list of entries."""
+    if isinstance(v, dict):
+        return [{head: k, body: x} for k, x in v.items()]
+    return v
 
 
 def label(k):
@@ -420,7 +455,7 @@ def grammar_html(items):
         if not isinstance(it, dict):
             out.append(f"<div><p>{inline(str(it))}</p></div>")
             continue
-        head = next((k for k in ("form", "construction", "term", "unit") if k in it), None)
+        head = next((k for k in ("form", "construction", "expression", "term", "unit") if k in it), None)
         keys = [k for k in ORDER if k in it] + [k for k in it if k not in ORDER and k != head]
         rows = "".join(f"<dt>{esc(label(k))}</dt><dd>{val_html(it[k])}</dd>" for k in keys)
         h4 = '<h4 lang="pa">' + inline(str(it[head])) + "</h4>" if head else ""
@@ -431,14 +466,16 @@ def grammar_html(items):
 def glossary_html(items):
     out = []
     for it in items:
-        main = next((it[k] for k in ("working_understanding", "living_definition") if k in it), "")
+        main = next((it[k] for k in ("working_understanding", "living_definition", "sense") if k in it), "")
         extra = "".join(f"<p><b>{esc(label(k))}.</b> {inline(str(v))}</p>" for k, v in it.items()
-                        if k not in ("term", "working_understanding", "living_definition"))
+                        if k not in ("term", "working_understanding", "living_definition", "sense"))
         out.append(f'<div class="word"><h3 lang="pa">{inline(str(it.get("term", "")))}</h3><div><p>{inline(str(main))}</p>{extra}</div></div>')
     return "".join(out)
 
 
 def misreads_html(items):
+    if items and all(isinstance(it, str) for it in items):
+        return "<ul>" + "".join(f"<li>{inline(it)}</li>" for it in items) + "</ul>"
     out = []
     for it in items:
         if isinstance(it, dict):
@@ -451,6 +488,8 @@ def misreads_html(items):
 
 
 def objections_html(items):
+    if items and all(isinstance(it, str) for it in items):
+        return "<ul>" + "".join(f"<li>{inline(it)}</li>" for it in items) + "</ul>"
     out = []
     for it in items:
         if isinstance(it, dict):
@@ -460,14 +499,26 @@ def objections_html(items):
     return "".join(out)
 
 
+def pauri_label(x):
+    """A bare number, or a range of numbers, names a pauri of Jap."""
+    t = str(x).strip()
+    if re.fullmatch(r"\d+", t):
+        return "Pauri " + t
+    if re.fullmatch(r"\d+\s*[–-]\s*\d+", t):
+        return "Pauris " + t
+    return x
+
+
 def table_html(v):
     if isinstance(v, dict):
         rows = "".join(f"<tr><th scope=\"row\">{esc(label(k))}</th><td>{val_html(x)}</td></tr>" for k, x in v.items())
         return f'<div class="scroll"><table class="kv">{rows}</table></div>'
     if isinstance(v, list) and v and all(isinstance(x, dict) for x in v):
         keys = list(v[0].keys())
+        keys = [k for k in ("unit", "from", "to") if k in keys] + [k for k in keys if k not in ("unit", "from", "to")]
+        show = lambda k, x: pauri_label(x) if k in ("unit", "from", "to") else x
         head = "".join(f"<th>{esc(label(k))}</th>" for k in keys)
-        rows = "".join("<tr>" + "".join(f"<td>{val_html(x.get(k, ''))}</td>" for k in keys) + "</tr>" for x in v)
+        rows = "".join("<tr>" + "".join(f"<td>{val_html(show(k, x.get(k, '')))}</td>" for k in keys) + "</tr>" for x in v)
         return f'<div class="scroll"><table><thead><tr>{head}</tr></thead><tbody>{rows}</tbody></table></div>'
     if isinstance(v, list):
         return "<ul>" + "".join("<li>" + inline(re.sub(r"^P([0-9]+):", lambda m: "Pauri " + m.group(1) + ":", str(x))) + "</li>" for x in v) + "</ul>"
@@ -625,7 +676,7 @@ def check_gurmukhi(st, text, env, where):
     for w in set(GWORD_RE.findall(text)):
         if w not in env["vocab"] and w not in env["extra_vocab"] and w not in ("ਅੰਗ", "ਪਉੜੀ") and not re.fullmatch("[\u0A66-\u0A6F]+", w):
             warn(f"{st.slug}: Gurmukhi word {w} in {where} does not occur in the database text; check the spelling")
-    for ln in set(re.findall(rf"[{GUR}][{GUR} ]*\u0965(?:[\u0A66-\u0A6F]+\u0965)?", text)):
+    for ln in set(re.findall(rf"[{GUR}][{GUR} ]*\u0965(?:[\u0A66-\u0A6F]+\u0965)*(?: ਰਹਾਉ \u0965)?", text)):
         ln = ln.strip()
         if " " in ln and ln not in env["lines"]:
             warn(f"{st.slug}: the line {ln!r} in {where} is not a line in the database; check it against the source")
@@ -657,9 +708,9 @@ def render_part(st, part, env, plan, inside=False):
     elif "facing" in part:
         body = h2(None) + '<div class="facing">' + "".join(verse_part(st, v, env) for v in part["facing"]) + "</div>"
     elif "grammar" in part:
-        body = h2("Readings kept open") + (f"<p>{inline(part['intro'])}</p>" if part.get("intro") else "") + grammar_html(pick(P.get("grammatical_alternatives", []), part["grammar"], st, "grammar"))
+        body = h2("Readings kept open") + (f"<p>{inline(part['intro'])}</p>" if part.get("intro") else "") + grammar_html(pick(as_items(P.get("grammatical_alternatives", []), "form", "reading"), part["grammar"], st, "grammar"))
     elif "glossary" in part:
-        body = h2("Words as they are used here") + glossary_html(pick(P.get("living_glossary", []), part["glossary"], st, "glossary"))
+        body = h2("Words as they are used here") + glossary_html(pick(as_items(P.get("living_glossary", []), "term", "living_definition"), part["glossary"], st, "glossary"))
     elif "misreads" in part:
         body = h2("Misreadings to guard against") + misreads_html(pick(P.get("misreads_and_guards", []), part["misreads"], st, "misreads"))
     elif "objections" in part:

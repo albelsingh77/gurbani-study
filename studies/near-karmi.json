@@ -1,0 +1,86 @@
+{
+  "question_id": "AQ-02ec3f90fe1127f85a82d124",
+  "slug": "near-karmi",
+  "short": "Near and far: by conduct?",
+  "source": "Jap, closing salok, tested against Dhanaasaree Mahala 5 (Ang 680) and pauris 2, 34 and 38",
+  "lines": ["ਜਾਨਤ ਦੂਰਿ ਤੁਮਹਿ ਪ੍ਰਭ ਨੇਰਿ ॥"],
+  "replace": [
+    [" Source: https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=8&g=1&h=0&k=0&p=0&r=0&t=0", ""],
+    ["Ang 680; source: https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=680&g=1&h=0&k=0&p=0&r=0&t=0", "Ang 680"],
+    [" No user acceptance is asserted.", ""]
+  ],
+  "terms": [
+    {"g": "ਕਰਮੀ", "e": "in the salok: each one’s own conduct, brought into account", "p": 2},
+    {"g": "ਜਾਨਤ ਦੂਰਿ", "e": "taking the One to be far", "p": 3},
+    {"g": "ਪ੍ਰਭ ਨੇਰਿ", "e": "the One, near", "p": 3}
+  ],
+  "pages": [
+    {
+      "s": "Tension", "t": "By conduct, or by something else?", "g": "ਕਰਮੀ ਆਪੋ ਆਪਣੀ",
+      "lede": "The salok sets near and far beside ਕਰਮੀ. Is conduct the whole of the distinction, and what in Gurbani itself could settle it?",
+      "prompt": "The question asks for a test from Gurbani. Before reading on: what kind of line, if you found it, would count as evidence one way or the other?",
+      "parts": [
+        {"lead": true, "paras": [0, 0], "skip": true},
+        {"md": "Read the complete salok first"}
+      ]
+    },
+    {
+      "s": "Conduct", "t": "What ਕਰਮੀ establishes, and what it does not", "g": "ਕਰਮੀ",
+      "prompt": "“In accordance with conduct” and “produced by conduct alone” are different claims. Which does the line make, and which do people usually hear?",
+      "parts": [
+        {"verse": "Closing salok", "lines": [4, 5], "hl": ["ਚੰਗਿਆਈਆ", "ਬੁਰਿਆਈਆ", "ਕਰਮੀ"]},
+        {"md": "What exactly does ਕਰਮੀ establish?"},
+        {"grammar": [0, 1], "h2": "Readings kept open"}
+      ]
+    },
+    {
+      "s": "Test", "t": "A test from Gurbani: ਜਾਨਤ ਦੂਰਿ ਤੁਮਹਿ ਪ੍ਰਭ ਨੇਰਿ", "g": "ਜਾਨਤ ਦੂਰਿ",
+      "prompt": "In this sabad a person takes the One to be far, and the One is near. Does that show every ਦੂਰਿ in Gurbani is a mistake of perception? What does the study say it shows, and what does it say it does not?",
+      "parts": [
+        {"md": "Gurbani's own test: the Rahao of Dhanaasaree M5", "h2": "The Rahao of Dhanaasaree Mahala 5"},
+        {"grammar": [2], "h2": "The reading of the Rahao line"},
+        {"deep": "rahao"}
+      ]
+    },
+    {
+      "s": "Jap", "t": "The check inside Jap: pauris 34, 38 and 2", "g": "ਕਰਮੀ ਕਰਮੀ ਹੋਇ ਵੀਚਾਰੁ",
+      "prompt": "Pauri 38 puts ਨਦਰਿ ਕਰਮੁ and ਕਾਰ in one sentence and does not say which comes first. How does that guard the reading of ਕਰਮੀ in the salok?",
+      "parts": [
+        {"facing": [
+          {"verse": "Pauri 34", "lines": [6, 9], "h": "Pauri 34", "hl": ["ਕਰਮੀ", "ਦਰਬਾਰੁ", "ਪਰਵਾਣੁ", "ਨਦਰੀ", "ਕਰਮਿ"]},
+          {"verse": "Pauri 38", "lines": [6, 7], "h": "Pauri 38", "hl": ["ਨਦਰਿ", "ਕਰਮੁ", "ਕਾਰ"]},
+          {"verse": "Pauri 2", "lines": [5, 6], "h": "Pauri 2", "hl": ["ਅੰਦਰਿ", "ਬਾਹਰਿ", "ਬੁਝੈ"]}
+        ]},
+        {"md": "The internal check: pauri 34 and pauri 38", "h2": "The internal check"},
+        {"voice": "all", "h2": "Who speaks, and who acts, in each passage"}
+      ]
+    },
+    {
+      "s": "Readings", "t": "Four readings, and what would decide between them", "g": "ਨੇੜੈ / ਦੂਰਿ",
+      "prompt": "Readings B and C are both strongly supported. Describe one thing you might find in a complete sabad that would favour C over B.",
+      "parts": [
+        {"md": "Competing readings and what evidence would decide them", "h2": "The four readings"},
+        {"md": "Living glossary, guards and scribing", "paras": [1, 1], "h2": "Three objections"},
+        {"misreads": "all"}
+      ]
+    },
+    {
+      "s": "Present", "t": "Present understanding: a relation under examination", "g": "ਹਦੂਰਿ",
+      "prompt": "",
+      "parts": [
+        {"resolve": [
+          {"lead": true, "paras": [1, 1], "since": "The salok most strongly supports", "h2": "The proposal"},
+          {"md": "Present understanding", "h2": "The present reading"}
+        ]},
+        {"figure": true},
+        {"glossary": "all"},
+        {"md": "Living glossary, guards and scribing", "paras": [0, 0], "skip": true},
+        {"md": "Living glossary, guards and scribing", "paras": [2, 3], "h2": "As a scribe"},
+        {"deps": true, "h2": "How the passages lean on each other"},
+        {"remaining": true},
+        {"notes": true},
+        {"status": true}
+      ]
+    }
+  ]
+}

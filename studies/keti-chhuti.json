@@ -1,0 +1,87 @@
+{
+  "question_id": "AQ-829ddfab7e42e42074277da4",
+  "slug": "keti-chhuti",
+  "short": "Many released alongside",
+  "source": "Jap, closing salok, read with pauris 2, 15, 33, 34 and 38",
+  "lines": ["ਨਾਨਕ ਤੇ ਮੁਖ ਉਜਲੇ ਕੇਤੀ ਛੁਟੀ ਨਾਲਿ ॥੧॥"],
+  "unused": ["Comparison with archived work", "Living glossary and metaphor"],
+  "checked_lines": [
+    {"text": "ਕੇਤੀਆ ਖਾਣੀ ਕੇਤੀਆ ਬਾਣੀ ਕੇਤੇ ਪਾਤ ਨਰਿੰਦ ॥", "ang": 7, "checked": "srigranth.org, 2026-12-02"}
+  ],
+  "terms": [
+    {"g": "ਆਪੋ ਆਪਣੀ", "e": "each one’s own: particular, not isolated", "p": 2},
+    {"g": "ਕੇਤੀ", "e": "many: a wider company than ਤੇ", "p": 3},
+    {"g": "ਛੁਟੀ", "e": "released: the many are its subject", "p": 3},
+    {"g": "ਨਾਲਿ", "e": "alongside, in company", "p": 4},
+    {"g": "ਤਰੈ ਤਾਰੇ", "e": "crosses, and carries across", "p": 4}
+  ],
+  "pages": [
+    {
+      "s": "Tension", "t": "The salok tells people apart, then ends with many released alongside", "g": "ਕੇਤੀ ਛੁਟੀ ਨਾਲਿ",
+      "lede": "If near and far were a fixed ranking of persons, the salok could have stopped at the bright faces. It goes on for three more words.",
+      "prompt": "Read only the last three words: ਕੇਤੀ ਛੁਟੀ ਨਾਲਿ. Who is released? Alongside whom? And who, if anyone, is said to release them?",
+      "parts": [
+        {"lead": true, "skip": true},
+        {"md": "Complete primary unit and anchor", "paras": [0, 1], "h2": "The salok, read from its ending"}
+      ]
+    },
+    {
+      "s": "One’s own", "t": "Before the ending: each one’s own conduct, remembrance and labour", "g": "ਆਪੋ ਆਪਣੀ",
+      "prompt": "ਆਪੋ ਆਪਣੀ says the conduct is each one’s own. Does “my own” have to mean “touching no one else”?",
+      "parts": [
+        {"verse": "Closing salok", "lines": [5, 6], "hl": ["ਕਰਮੀ", "ਕੇ", "ਜਿਨੀ", "ਗਏ", "ਘਾਲਿ"]},
+        {"md": "Grammar: from individual conduct to shared release", "paras": [0, 1], "h2": "From ਕੇ to ਜਿਨੀ"},
+        {"grammar": [0, 1, 3], "h2": "The study’s notes on these words"}
+      ]
+    },
+    {
+      "s": "Ending", "t": "The ending changes its subject: ਤੇ, then ਕੇਤੀ", "g": "ਤੇ ਮੁਖ ਉਜਲੇ",
+      "prompt": "The line does not say “they released many”. It says many were released, alongside. What is lost if you translate it the first way?",
+      "parts": [
+        {"verse": "Closing salok", "lines": [7, 7], "hl": ["ਤੇ", "ਕੇਤੀ", "ਛੁਟੀ", "ਨਾਲਿ"]},
+        {"md": "Grammar: from individual conduct to shared release", "paras": [2, 3], "h2": "Bright faces, then many released"},
+        {"grammar": [5, 2, 6], "h2": "The study’s notes on the ending"},
+        {"deep": "keti"}
+      ]
+    },
+    {
+      "s": "Pauri 15", "t": "Jap explains Jap: ਤਰੈ ਤਾਰੇ in pauri 15", "g": "ਤਰੈ ਤਾਰੇ",
+      "prompt": "Pauri 15 names ਗੁਰੁ and ਸਿਖ. The salok names no one after ਨਾਲਿ. What does each passage gain by what it says, and by what it leaves unsaid?",
+      "parts": [
+        {"md": "Jap explains Jap: the earlier shape of shared transformation", "h2": "An earlier shape of the same thing"},
+        {"grammar": [4], "h2": "The study’s note on ਤਰੈ ਤਾਰੇ"},
+        {"deep": "naal"}
+      ]
+    },
+    {
+      "s": "Limits", "t": "What the ending does not prove", "g": "ਉਤਮੁ ਨੀਚੁ ਨ ਕੋਇ",
+      "prompt": "The study says its reading works “as a constraint, not as a formal proof”. What is the difference, and why does it matter here?",
+      "parts": [
+        {"facing": [
+          {"verse": "Pauri 2", "lines": [5, 6], "h": "Pauri 2", "hl": ["ਅੰਦਰਿ", "ਬਾਹਰਿ", "ਹਉਮੈ"]},
+          {"verse": "Pauri 33", "lines": [7, 8], "h": "Pauri 33", "hl": ["ਜੋਰੁ", "ਉਤਮੁ", "ਨੀਚੁ"]}
+        ]},
+        {"md": "The necessary counterweights"},
+        {"objections": "all", "h2": "Three limits, in brief"},
+        {"md": "Guards and application"}
+      ]
+    },
+    {
+      "s": "Present", "t": "Present understanding: one’s own conduct, a shared fruit", "g": "ਨਾਲਿ",
+      "prompt": "",
+      "parts": [
+        {"resolve": [
+          {"md": "Complete primary unit and anchor", "paras": [2, 2], "h2": "Held together"},
+          {"md": "Present understanding and first-person reflection", "paras": [0, 0], "h2": "The present reading"}
+        ]},
+        {"figure": true},
+        {"glossary": "all"},
+        {"md": "Present understanding and first-person reflection", "paras": [1, 1], "h2": "As a scribe"},
+        {"deps": true, "h2": "How the passages lean on each other"},
+        {"remaining": true},
+        {"notes": true},
+        {"status": true}
+      ]
+    }
+  ]
+}

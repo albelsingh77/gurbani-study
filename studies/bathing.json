@@ -1,0 +1,106 @@
+{
+  "question_id": "AQ-0a4ba3f7529679f1d2d02f4e",
+  "slug": "bathing",
+  "short": "Bathing questioned, bathing kept",
+  "source": "Jap, pauris 1, 6, 10, 20 and 21",
+  "lines": ["ਸੁਣਿਐ ਅਠਸਠਿ ਕਾ ਇਸਨਾਨੁ ॥", "ਅੰਤਰਗਤਿ ਤੀਰਥਿ ਮਲਿ ਨਾਉ ॥"],
+  "replace": [
+    ["ਮਤਿ/pਾਪ/ਨਾਵੈ ਕੈ ਰੰਗਿ", "ਮਤਿ/ਪਾਪ/ਨਾਵੈ ਕੈ ਰੰਗਿ"]
+  ],
+  "unused": ["Grammar, voice, living glossary and safeguards", "Remaining questions"],
+  "checked_lines": [
+    {"text": "ਗਾਵਨਿ ਰਤਨ ਉਪਾਏ ਤੇਰੇ ਅਠਸਠਿ ਤੀਰਥ ਨਾਲੇ ॥", "ang": 6, "checked": "srigranth.org, 2026-12-02"},
+    {"text": "ਤਿਥੈ ਘੜੀਐ ਸੁਰਤਿ ਮਤਿ ਮਨਿ ਬੁਧਿ ॥", "ang": 8, "checked": "srigranth.org, 2026-12-02"}
+  ],
+  "terms": [
+    {"g": "ਤੀਰਥਿ", "e": "at a tirath, a place of bathing", "p": 2},
+    {"g": "ਭਾਣਾ", "e": "what pleases the One: the condition set on the bath", "p": 2},
+    {"g": "ਇਸਨਾਨੁ", "e": "bath: in pauri 10, among the fruits of hearing", "p": 3},
+    {"g": "ਮਤਿ", "e": "discernment: what pauri 20 says is soiled, and washed", "p": 4},
+    {"g": "ਨਾਵੈ ਕੈ ਰੰਗਿ", "e": "in the colour, or the love, of the Name", "p": 4},
+    {"g": "ਅੰਤਰਗਤਿ ਤੀਰਥਿ", "e": "at the tirath within", "p": 5}
+  ],
+  "pages": [
+    {
+      "s": "Tension", "t": "Bathing is questioned in pauri 6 and counted as a gain in pauri 10", "g": "ਤੀਰਥਿ ਨਾਵਾ",
+      "lede": "One composition asks what a bath at a tirath achieves, then counts the bath of the sixty-eight among the fruits of hearing, then speaks of washing a third time.",
+      "prompt": "Before reading on: if one voice questions a bath in one place and praises a bath in another, what do you think has changed between the two?",
+      "parts": [
+        {"lead": true, "skip": true},
+        {"facing": [
+          {"verse": "Pauri 6", "lines": [1, 1], "h": "Pauri 6 asks", "hl": ["ਤੀਰਥਿ", "ਨਾਵਾ", "ਨਾਇ"]},
+          {"verse": "Pauri 10", "lines": [1, 2], "h": "Pauri 10 affirms", "hl": ["ਇਸਨਾਨੁ"]}
+        ]},
+        {"verse": "Pauri 1", "h2": "Where the question starts: pauri 1", "hl": ["ਸੋਚੈ", "ਸੋਚਿ", "ਸੋਚੀ", "ਸਚਿਆਰਾ"]},
+        {"md": "The question is not whether water works", "paras": [2, 2], "notitle": true}
+      ]
+    },
+    {
+      "s": "Pauri 6", "t": "Pauri 6: a bath with a condition", "g": "ਜੇ ਤਿਸੁ ਭਾਵਾ",
+      "prompt": "The pauri begins with a place to bathe and ends asking not to forget the one giver. Trace the steps between. Where does the subject change from the body to ਮਤਿ?",
+      "parts": [
+        {"md": "Pauri 6: A conditional rather than a prohibition", "h2": "A conditional, not a prohibition"},
+        {"grammar": [0, 1], "h2": "Readings kept open in the first line"},
+        {"deep": "petition"}
+      ]
+    },
+    {
+      "s": "Pauri 10", "t": "Pauri 10: the bath returns, inside hearing", "g": "ਅਠਸਠਿ ਕਾ ਇਸਨਾਨੁ",
+      "prompt": "ਸੁਣਿਐ ਅਠਸਠਿ ਕਾ ਇਸਨਾਨੁ has no verb. Supply one in two different ways, and notice what each does to the line.",
+      "parts": [
+        {"md": "Pauri 10: Why preserve the image?", "h2": "Why keep the image?"},
+        {"grammar": [2], "h2": "A reading kept open"},
+        {"deep": "athsath"}
+      ]
+    },
+    {
+      "s": "Pauri 20", "t": "Pauri 20: three things soiled, three ways of washing", "g": "ਧੋਪੈ ਨਾਵੈ ਕੈ ਰੰਗਿ",
+      "prompt": "Water takes off dust; soap washes cloth. What would it be to try to wash ਮਤਿ with water? Have you seen that tried, or tried it?",
+      "parts": [
+        {"md": "Pauri 20: the analogy is explicit", "paras": [0, 2], "h2": "The analogy is explicit"},
+        {"figure": true},
+        {"md": "Pauri 20: the analogy is explicit", "paras": [3, 6], "notitle": true},
+        {"grammar": [3, 4], "h2": "Readings kept open in lines 1 to 6"},
+        {"deep": "ohu"}
+      ]
+    },
+    {
+      "s": "Pauri 21", "t": "Pauri 21: the tirath within", "g": "ਅੰਤਰਗਤਿ ਤੀਰਥਿ",
+      "prompt": "Straight after the inward bath comes ਸਭਿ ਗੁਣ ਤੇਰੇ ਮੈ ਨਾਹੀ ਕੋਇ. Why might that line be needed exactly there?",
+      "parts": [
+        {"md": "Pauri 21: Guru Nanak names an inward bath", "h2": "An inward bath is named"},
+        {"grammar": [5, 6], "h2": "Readings kept open"},
+        {"deep": "words"}
+      ]
+    },
+    {
+      "s": "Limits", "t": "What the image does not promise", "g": "ਕਰਿ ਕਰਿ ਕਰਣਾ",
+      "lede": "Try each objection yourself before opening the study’s reply.",
+      "prompt": "“A second danger is merely replacing the physical procedure with a mental one that I now claim to control.” What would that look like in your own practice?",
+      "parts": [
+        {"md": "The strongest interpretation and its limits", "paras": [0, 1], "h2": "The strongest interpretation, and its limits"},
+        {"md": "The strongest interpretation and its limits", "paras": [2, 2], "skip": true},
+        {"objections": "all", "h2": "Four objections"},
+        {"misreads": "all"},
+        {"voice": "all", "h2": "Who speaks, and who acts, in each pauri"}
+      ]
+    },
+    {
+      "s": "Present", "t": "Present understanding: the wash has to reach what is soiled", "g": "ਮਤਿ",
+      "prompt": "",
+      "parts": [
+        {"resolve": [
+          {"md": "The question is not whether water works", "paras": [0, 1]},
+          {"md": "Present understanding", "h2": "The present reading"}
+        ]},
+        {"deps": true, "h2": "How the passages lean on each other"},
+        {"glossary": "all"},
+        {"md": "As a scribe"},
+        {"remaining": true},
+        {"kids": true},
+        {"notes": true},
+        {"status": true}
+      ]
+    }
+  ]
+}
