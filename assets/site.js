@@ -1,0 +1,130 @@
+/* Shared behaviour for every page: route of pages, notes, drawings, verse marks. */
+{
+const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const rng=seed=>{let s=seed;return()=>(s=s*16807%2147483647)/2147483647};
+const f=n=>n.toFixed(1);
+const store={get(k){try{return localStorage.getItem('gs:'+k)}catch(e){return null}},set(k,v){try{localStorage.setItem('gs:'+k,v)}catch(e){}}};
+const LIB=window.LIB||{questions:[],terms:[],threads:[]};
+const B=document.body, QID=B.dataset.q, PN=+B.dataset.p||0, ROOT=B.dataset.root||'';
+const Q=LIB.questions.find(q=>q.id===QID);
+const qById=id=>LIB.questions.find(q=>q.id===id);
+const pageHref=(id,p)=>`${ROOT}q/${id}/${p}.html`;
+
+/* rubric dandas */
+$$('.verse blockquote p').forEach(p=>{p.innerHTML=p.innerHTML.replace(/\s*(॥(?:[੦-੯]+॥)?)/g,(_,m)=>'&nbsp;<i class="d">'+m+'</i>')});
+
+/* route of pages */
+if(Q&&PN){
+  store.set(`seen:${QID}:${PN}`,'1');
+  const st=$('#steps');
+  if(st)st.innerHTML=Q.pages.map((p,i)=>{const n=i+1,cur=n===PN,seen=store.get(`seen:${QID}:${n}`);
+    return `<li class="${cur?'cur':''}${seen?' seen':''}"><a href="${n}.html"${cur?' aria-current="page"':''} title="${esc(p.t)}"><b>${n}</b><span>${esc(p.s)}</span></a></li>`}).join('');
+  const cr=$('#qnum');if(cr)cr.textContent=`Question ${Q.n}, page ${PN} of ${Q.pages.length}`;
+  const pg=Q.pages[PN-1], pz=$('#pause');
+  if(pz&&pg&&pg.prompt){
+    const key=`note:${QID}:${PN}`;
+    pz.innerHTML=`<h2>Pause before turning the page</h2><p class="prompt">${esc(pg.prompt)}</p><label for="note">Your thoughts, kept in this browser only</label><textarea id="note" spellcheck="true"></textarea><p class="saved" id="saved"></p>`;
+    const ta=$('#note'),sv=$('#saved');ta.value=store.get(key)||'';
+    let t;ta.addEventListener('input',()=>{store.set(key,ta.value);clearTimeout(t);sv.textContent='Saved';t=setTimeout(()=>sv.textContent='',1600)});
+  }else if(pz)pz.hidden=true;
+  const pn=$('#pnav');
+  if(pn){const prev=Q.pages[PN-2],next=Q.pages[PN];
+    pn.innerHTML=(prev?`<a href="${PN-1}.html"><small>Previous page</small>← ${esc(prev.t)}</a>`:`<a href="${ROOT}index.html"><small>Library</small>← All questions</a>`)+
+      (next?`<a class="next" href="${PN+1}.html"><small>Next page</small>${esc(next.t)} →</a>`:`<a class="next" href="${ROOT}index.html"><small>Finished this question</small>Back to all questions →</a>`);}
+  const mn=$('#mynotes');
+  if(mn)mn.innerHTML=Q.pages.map((p,i)=>p.prompt?[p,i+1]:null).filter(Boolean).map(([p,n])=>{const v=store.get(`note:${QID}:${n}`);
+    return `<div><b><a href="${n}.html">Page ${n}</a>: ${esc(p.prompt)}</b>${v&&v.trim()?`<p>${esc(v)}</p>`:`<p class="empty">Nothing written yet.</p>`}</div>`}).join('');
+}
+
+/* verse ↔ table linking */
+$$('[data-k]').forEach(el=>{
+  const lit=v=>$$(`[data-k="${el.dataset.k}"]`).forEach(x=>x.classList.toggle('lit',v));
+  el.addEventListener('mouseenter',()=>lit(true));el.addEventListener('mouseleave',()=>lit(false));
+  el.addEventListener('focus',()=>lit(true));el.addEventListener('blur',()=>lit(false));
+});
+
+/* the field of Hukam: data-mode claim|know, data-claims, data-wall */
+const CL=['my understanding is final','my achievement is mine alone','my wishes should decide','the whole has gone wrong'];
+const person=(x,y,k,o)=>`<g class="pp" transform="translate(${f(x)} ${f(y)}) scale(${k.toFixed(2)})" opacity="${o.toFixed(2)}"><circle cy="-11" r="4.2"/><path d="M-6.5 3c0-8 2.6-11 6.5-11s6.5 3 6.5 11z"/></g>`;
+$$('.hfig').forEach((hf,ix)=>{
+  const hs=hf.querySelector('svg'), claims=hf.dataset.claims!=='no', wallOn=hf.dataset.wall!=='no';
+  hs.classList.toggle('open',hf.dataset.mode==='know');
+  const draw=()=>{
+    const W=hf.clientWidth,H=hf.clientHeight;if(!W||!H)return;
+    const r=rng(11),wide=W>=700;
+    const cx=wide?W*.6:W*.5, cy=H*(wide?.54:.53), R=Math.max(50,Math.min(84,Math.min(W,H)*.17));
+    const sx=W*1.08, sy=-H*.9, d0=Math.hypot(sx-W,sy), d1=Math.hypot(sx,H-sy);
+    let arcs='';for(let d=d0;d<d1;d+=24)arcs+=`<circle class="arc" cx="${f(sx)}" cy="${f(sy)}" r="${f(d)}"/>`;
+    let wall='',ego='';
+    if(wallOn){const n=Math.round(R/3.6);
+      for(let k=0;k<2;k++)for(let i=0;i<n;i++){
+        const a=(i+k*.5)/n*2*Math.PI, rr=R+k*14, bx=cx+Math.cos(a)*rr, by=cy+Math.sin(a)*rr, bw=2*Math.PI*rr/n*.86, far=24+r()*44;
+        wall+=`<g class="blk" style="--dx:${f(Math.cos(a)*far)}px;--dy:${f(Math.sin(a)*far)}px;transition-delay:${(r()*.3).toFixed(2)}s"><rect x="${f(-bw/2)}" y="-6.5" width="${f(bw)}" height="13" rx="2" transform="translate(${f(bx)} ${f(by)}) rotate(${f(a*180/Math.PI+90)})"/></g>`;}
+      [.38,.56,.74].forEach(q=>ego+=`<circle class="ego" cx="${f(cx)}" cy="${f(cy)}" r="${f(R*q)}"/>`);}
+    const ex=claims?(wide?R+225:Math.max(R+30,118)):R+30, ey=claims?(wide?R+34:R+54):R+30;
+    let folk='',cnt=Math.max(22,Math.min(140,Math.round(W*H/6500))),tries=0;
+    while(cnt>0&&tries<3000){tries++;
+      const x=8+r()*(W-16), y=H*.1+r()*(H*.86);
+      if(((x-cx)/ex)**2+((y-cy)/ey)**2<1)continue;
+      folk+=person(x,y+6,.75+r()*.45,.45+r()*.45);cnt--;}
+    const pos=wide?[[cx-R-30,cy-R*.5,'end',0],[cx+R+30,cy-R*.5,'start',1],[cx-R-30,cy+R*.68,'end',2],[cx+R+30,cy+R*.68,'start',3]]
+                  :[[cx,cy-R-30,'middle',0],[cx,cy+R+42,'middle',3]];
+    const cl=claims?pos.map(([x,y,a,i])=>`<text class="claim" x="${f(x)}" y="${f(y)}" text-anchor="${a}">${CL[i]}</text>`).join(''):'';
+    hs.setAttribute('viewBox',`0 0 ${W} ${H}`);
+    hs.innerHTML=`<defs><linearGradient id="hfg${ix}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000"/><stop offset=".32" stop-color="#fff"/></linearGradient><mask id="hfm${ix}"><rect width="${W}" height="${H}" fill="url(#hfg${ix})"/></mask></defs>${wall}${ego}<g mask="url(#hfm${ix})">${arcs}</g>${folk}${person(cx,cy+12,2.2,1)}${cl}`;
+  };
+  const ro=new ResizeObserver(draw);ro.observe(hf);
+  const seg=hf.parentElement.querySelector('.seg'), cap=hf.parentElement.querySelector('.fcap[aria-live]');
+  if(seg)$$('button',seg).forEach(b=>b.addEventListener('click',()=>{
+    $$('button',seg).forEach(x=>x.setAttribute('aria-pressed',x===b));
+    hs.classList.toggle('open',b.dataset.m==='know');if(cap&&b.dataset.cap)cap.textContent=b.dataset.cap;
+  }));
+});
+
+/* the scribe's page */
+const mf=$('#msfig');
+if(mf){
+  const msv=mf.querySelector('svg');let mstate='conceal';
+  const word=(x,y,w,r,cls)=>{
+    let d=`M${f(x)} ${f(y)}h${f(w)}`, px=x+3;
+    while(px<x+w-3){const h=8+r()*7,t=r();
+      if(t<.45)d+=`M${f(px)} ${f(y)}v${f(h)}`;
+      else if(t<.8)d+=`M${f(px)} ${f(y)}v${f(h*.55)}q0 ${f(h*.45)} 3.5 ${f(h*.45)}`;
+      else d+=`M${f(px-1)} ${f(y+3)}q4 0 4 ${f(h*.5)}t-4 ${f(h*.5)}`;
+      if(r()<.12)d+=`M${f(px-2)} ${f(y-2)}q3 -6 7 -3`;
+      px+=6+r()*4;}
+    return `<path class="${cls}" d="${d}"/>`;};
+  const drawMs=()=>{
+    const W=mf.clientWidth,H=mf.clientHeight;if(!W||!H)return;
+    const r=rng(5),m=14,x0=m+26,x1=W-m-26,top=m+40,bot=H-m-64,L=4,step=(bot-top)/(L-1),gw=58;
+    let s=`<rect class="pg" x="${m}" y="${m}" width="${W-2*m}" height="${H-2*m}" rx="3"/><rect class="fr" x="${m+7}" y="${m+7}" width="${W-2*m-14}" height="${H-2*m-14}"/><rect class="fr2" x="${m+11}" y="${m+11}" width="${W-2*m-22}" height="${H-2*m-22}"/>`;
+    let gx=0,gy=0;
+    for(let l=0;l<L;l++){const y=top+l*step;let x=x0;const end=l===L-1?x1-gw-12:x1;
+      while(x<end-14){let w=26+r()*54;if(x+w>end)w=end-x;if(w<16)break;s+=word(x,y,w,r,'ink');x+=w+12;}
+      if(l===L-1){gx=x;gy=y;}}
+    const cxg=gx+gw/2, rr=rng(23);
+    if(mstate==='conceal')s+=`<rect class="gap" x="${f(gx-4)}" y="${f(gy-7)}" width="${gw+8}" height="26" rx="3"/><ellipse class="smudge" cx="${f(cxg)}" cy="${f(gy+7)}" rx="${gw*.72}" ry="13"/>`;
+    if(mstate==='resent')s+=`<rect class="gap" x="${f(gx-4)}" y="${f(gy-7)}" width="${gw+8}" height="26" rx="3"/><path class="pencil" d="M${f(cxg-7)} ${f(gy+30)}l7 -9l7 9"/><text class="pt" x="${f(Math.min(x1,cxg+40))}" y="${f(gy+52)}" text-anchor="end">who asked you?</text>`;
+    if(mstate==='repair'||mstate==='after')s+=word(gx+4,gy-26,gw-8,rr,'rubw')+`<path class="rubw" d="M${f(cxg-7)} ${f(gy+26)}l7 -9l7 9"/><text class="rt" x="${f(x1)}" y="${f(gy+50)}" text-anchor="end">checked against the source ✓</text>`;
+    if(mstate==='after'){const bw=Math.min(210,W*.5);s+=`<rect class="bub" x="${x0-6}" y="${f(gy+30)}" width="${f(bw)}" height="28" rx="14"/><text class="it" x="${f(x0+8)}" y="${f(gy+49)}">look how humble I am</text>`;}
+    msv.setAttribute('viewBox',`0 0 ${W} ${H}`);msv.innerHTML=s;};
+  const mro=new ResizeObserver(drawMs);mro.observe(mf);
+  $$('.mside button').forEach(b=>b.addEventListener('click',()=>{
+    mstate=b.dataset.s;$$('.mside button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+    $('#mcap').textContent=b.dataset.cap;drawMs();}));
+}
+
+/* library home */
+const ql=$('#qlist');
+if(ql)ql.innerHTML=LIB.questions.map(q=>{
+  const seen=q.pages.map((p,i)=>!!store.get(`seen:${q.id}:${i+1}`)), nSeen=seen.filter(Boolean).length;
+  const nextP=seen.indexOf(false)+1||1;
+  const go=nSeen===0?`Begin with page 1`:nSeen===q.pages.length?`Read again from page 1`:`Continue with page ${nextP}`;
+  return `<article class="qcard"><div><div class="num">Question ${q.n}</div><h3>${esc(q.title)}</h3>${q.lines.map(l=>`<p class="gl" lang="pa">${esc(l)}</p>`).join('')}<p class="src">${esc(q.source)}, in ${q.pages.length} pages. ${nSeen} read so far.</p><a class="go" href="${pageHref(q.id,nSeen===q.pages.length?1:nextP)}">${go} →</a></div>
+  <ol>${q.pages.map((p,i)=>`<li class="${seen[i]?'seen':''}"><a href="${pageHref(q.id,i+1)}"><span>${i+1}</span><span>${esc(p.t)}</span><i>${seen[i]?'read':''}</i></a></li>`).join('')}</ol></article>`}).join('');
+const tl=$('#terms');
+if(tl)tl.innerHTML=LIB.terms.map(t=>`<div><b lang="pa">${esc(t.g)}</b><span>${esc(t.e)}</span><br>${t.refs.map(([id,p])=>{const q=qById(id);return q?`<a href="${pageHref(id,p)}">Q${q.n}, page ${p}</a>`:''}).join('')}</div>`).join('');
+const th=$('#threads');
+if(th)th.innerHTML=LIB.threads.map(t=>{const q=qById(t.from[0]);return `<li><span>${esc(t.t)}</span>${q?`<a href="${pageHref(t.from[0],t.from[1])}">from question ${q.n}, page ${t.from[1]}</a>`:''}</li>`}).join('');
+}
