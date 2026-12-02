@@ -125,7 +125,7 @@ const ql=$('#qlist');
 if(ql)ql.innerHTML=LIB.questions.filter(q=>!q.parent).map(q=>{
   const {seen,n,next,done}=progress(q), kids=kidsOf(q.id);
   const go=n===0?`Begin with page 1`:done?`Read again from page 1`:`Continue with page ${next}`;
-  return `<article class="qcard"><div><div class="num">Question ${esc(q.n)}</div><h3>${esc(q.title)}</h3>${q.lines.map(l=>`<p class="gl" lang="pa">${esc(l)}</p>`).join('')}<p class="src">${q.source?esc(q.source)+', in ':'In '}${q.pages.length} pages. ${n} read so far.${q.status?` <span class="tag">${esc(q.status)}.</span>`:''}</p><a class="go" href="${pageHref(q.id,done?1:next)}">${go} →</a></div>
+  return `<article class="qcard"><div><div class="num">Question ${esc(q.n)}</div><h3>${esc(q.title)}</h3>${q.lines.map((l,i)=>{const w=(q.where||[])[i];return `<p class="gl${w?' w':''}" lang="pa">${esc(l)}</p>${w?`<p class="glw">${esc(w)}</p>`:''}`}).join('')}<p class="src">${q.source?esc(q.source)+', in ':'In '}${q.pages.length} pages. ${n} read so far.${q.status?` <span class="tag">${esc(q.status)}.</span>`:''}</p><a class="go" href="${pageHref(q.id,done?1:next)}">${go} →</a></div>
   <ol>${q.pages.map((p,i)=>`<li class="${seen[i]?'seen':''}"><a href="${pageHref(q.id,i+1)}"><span>${i+1}</span><span>${esc(p.t)}</span><i>${seen[i]?'read':''}</i></a></li>`).join('')}</ol>${kids.length?`<div class="kids"><h4>Follow-up questions</h4>${kids.map(k=>{const p=progress(k);
     return `<a href="${pageHref(k.id,p.done?1:p.next)}"><b>${esc(k.n)}</b><span>${esc(k.title)}</span><i>${p.n} of ${k.pages.length} pages read</i></a>`}).join('')}</div>`:''}</article>`}).join('');
 const qc=$('#qcount');

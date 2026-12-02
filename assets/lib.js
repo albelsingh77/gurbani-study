@@ -7,7 +7,8 @@ window.LIB = {
       n: 1,
       title: "If everyone is already within Hukam, why are we asked to walk in it?",
       source: "Jap, pauris 1 and 2, with pauris 20, 33 and 38",
-      lines: ["ਹੁਕਮਿ ਰਜਾਈ ਚਲਣਾ ਨਾਨਕ ਲਿਖਿਆ ਨਾਲਿ ॥", "ਹੁਕਮੈ ਅੰਦਰਿ ਸਭੁ ਕੋ ਬਾਹਰਿ ਹੁਕਮ ਨ ਕੋਇ ॥"],
+      lines: ["ਹੁਕਮਿ ਰਜਾਈ ਚਲਣਾ ਨਾਨਕ ਲਿਖਿਆ ਨਾਲਿ ॥੧॥", "ਹੁਕਮੈ ਅੰਦਰਿ ਸਭੁ ਕੋ ਬਾਹਰਿ ਹੁਕਮ ਨ ਕੋਇ ॥"],
+      where: ["Jap, pauri 1, Ang 1", "Jap, pauri 2, Ang 1"],
       pages: [
         { s: "Tension", t: "Two lines that seem to disagree", g: "ਸਚਿਆਰਾ",
           prompt: "If the first pauri is not asking how to get into Hukam, what exactly is it asking to change?" },

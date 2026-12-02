@@ -296,6 +296,43 @@ def caption(where, comps):
     return f"<figcaption><b>{esc(', '.join(b for b in bits if b))}</b>{links}</figcaption>"
 
 
+def line_sources(st, lines, studies, canon, comps):
+    """For the lines shown under a question on the home page: where each one belongs,
+    and how it sits to the line before it when both come from the same pauri."""
+    pool = [e for x in [st] + [y for y in studies if y is not st] for e in x.evidence]
+
+    def tag(lab):
+        m = re.search(r"pauri\s+(\d+)", lab, re.I)
+        return f"pauri {m.group(1)}" if m else ("closing salok" if "salok" in lab.lower() else "")
+
+    out, prev = [], None
+    for ln in lines:
+        u = next((e for e in pool if ln in e["lines"]), None)
+        if u:
+            lab, ang, comp = u["label"], u["ang"], u["comp"] or ""
+        elif ln in canon:
+            a, pn, c = canon[ln]
+            lab, ang, comp = (f"Pauri {pn}" if pn else ""), a, comps.get(c, c) or ""
+        else:
+            warn(f"{st.slug}: no source found for the headline line {ln!r}")
+            out.append("")
+            prev = None
+            continue
+        name = "Jap" if comp.startswith("ਜਪੁ") else comp.split(" — ")[0]
+        unit, note = tag(lab), ""
+        if prev and unit and prev[1:3] == (unit, name):
+            pl, pu = prev[0], prev[3]
+            kind = "salok" if "salok" in unit else "pauri"
+            if u and pu is u:
+                i, j = u["lines"].index(pl), u["lines"].index(ln)
+                note = "the next line" if j == i + 1 else (f"later in the same {kind}" if j > i else f"earlier in the same {kind}")
+            elif u and pu and pu["lines"][-1] == pl and u["lines"][0] == ln:
+                note = "the next line"
+        out.append(", ".join(b for b in (name, unit, f"Ang {ang}", note) if b))
+        prev = (ln, unit, name, u)
+    return out
+
+
 def mark(line, hl):
     out = esc(line)
     for w in hl or []:
@@ -971,6 +1008,7 @@ def main():
                 if missing:
                     warn(f"{st.slug}: not placed on any page: {key!r} blocks {missing}")
         q = {"id": st.slug, "n": st.n, "title": st.question, "source": plan.get("source", ""), "lines": plan.get("lines", []),
+             "where": line_sources(st, plan.get("lines", []), studies, canon, comps),
              "status": status_text(st), "pages": [{"s": p["s"], "t": p["t"], "g": p.get("g", ""), "prompt": p.get("prompt", "")} for p in plan["pages"]]}
         if st.parent_slug:
             q["parent"] = st.parent_slug

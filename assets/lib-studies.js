@@ -11,6 +11,10 @@
     "ਜੋਰੁ ਨ ਜੁਗਤੀ ਛੁਟੈ ਸੰਸਾਰੁ ॥",
     "ਜਿਨੀ ਨਾਮੁ ਧਿਆਇਆ ਗਏ ਮਸਕਤਿ ਘਾਲਿ ॥"
    ],
+   "where": [
+    "Jap, pauri 33, Ang 7",
+    "Jap, closing salok, Ang 8"
+   ],
    "status": "Provisional reading, revision 1: still open to correction",
    "pages": [
     {
@@ -66,6 +70,10 @@
     "ਜੋਰੁ ਨ ਮੰਗਣਿ ਦੇਣਿ ਨ ਜੋਰੁ ॥",
     "ਜਿਸੁ ਹਥਿ ਜੋਰੁ ਕਰਿ ਵੇਖੈ ਸੋਇ ॥"
    ],
+   "where": [
+    "Jap, pauri 33, Ang 7",
+    "Jap, pauri 33, Ang 7, later in the same pauri"
+   ],
    "status": "Provisional reading, revision 1: still open to correction",
    "pages": [
     {
@@ -116,6 +124,10 @@
     "ਸਰਮ ਖੰਡ ਕੀ ਬਾਣੀ ਰੂਪੁ ॥",
     "ਕਰਮ ਖੰਡ ਕੀ ਬਾਣੀ ਜੋਰੁ ॥"
    ],
+   "where": [
+    "Jap, pauri 36, Ang 8",
+    "Jap, pauri 37, Ang 8"
+   ],
    "status": "Provisional reading, revision 1: still open to correction",
    "pages": [
     {
@@ -165,6 +177,10 @@
    "lines": [
     "ਨਦਰੀ ਕਰਮਿ ਪਵੈ ਨੀਸਾਣੁ ॥",
     "ਜਿਨ ਕਉ ਨਦਰਿ ਕਰਮੁ ਤਿਨ ਕਾਰ ॥"
+   ],
+   "where": [
+    "Jap, pauri 34, Ang 7",
+    "Jap, pauri 38, Ang 8"
    ],
    "status": "Provisional reading, revision 1: still open to correction",
    "pages": [
@@ -222,6 +238,10 @@
     "ਸੁਣਿਐ ਦੂਖ ਪਾਪ ਕਾ ਨਾਸੁ ॥੮॥",
     "ਸਾਲਾਹੀ ਸਾਲਾਹਿ ਏਤੀ ਸੁਰਤਿ ਨ ਪਾਈਆ ॥"
    ],
+   "where": [
+    "Jap, pauri 8, Ang 2",
+    "Jap, pauri 23, Ang 5"
+   ],
    "status": "Provisional reading, revision 1: still open to correction",
    "pages": [
     {
@@ -277,6 +297,10 @@
     "ਗਾਵੈ ਕੋ ਜਾਪੈ ਦਿਸੈ ਦੂਰਿ ॥",
     "ਗਾਵੈ ਕੋ ਵੇਖੈ ਹਾਦਰਾ ਹਦੂਰਿ ॥"
    ],
+   "where": [
+    "Jap, pauri 3, Ang 1",
+    "Jap, pauri 3, Ang 2, the next line"
+   ],
    "status": "Provisional reading, revision 1: still open to correction",
    "pages": [
     {
@@ -330,6 +354,9 @@
    "source": "Jap, closing salok, read with pauris 2, 3, 30 and 34",
    "lines": [
     "ਕਰਮੀ ਆਪੋ ਆਪਣੀ ਕੇ ਨੇੜੈ ਕੇ ਦੂਰਿ ॥"
+   ],
+   "where": [
+    "Jap, closing salok, Ang 8"
    ],
    "status": "Provisional reading, revision 1: still open to correction",
    "pages": [
@@ -386,6 +413,9 @@
    "lines": [
     "ਜਾਨਤ ਦੂਰਿ ਤੁਮਹਿ ਪ੍ਰਭ ਨੇਰਿ ॥"
    ],
+   "where": [
+    "ਧਨਾਸਰੀ ਮਹਲਾ ੫, Ang 680"
+   ],
    "status": "Provisional reading, revision 1: still open to correction",
    "pages": [
     {
@@ -434,6 +464,9 @@
    "source": "Jap, closing salok, read with pauris 2, 15, 33, 34 and 38",
    "lines": [
     "ਨਾਨਕ ਤੇ ਮੁਖ ਉਜਲੇ ਕੇਤੀ ਛੁਟੀ ਨਾਲਿ ॥੧॥"
+   ],
+   "where": [
+    "Jap, closing salok, Ang 8"
    ],
    "status": "Provisional reading, revision 1: still open to correction",
    "pages": [
@@ -484,6 +517,10 @@
    "lines": [
     "ਸੁਣਿਐ ਅਠਸਠਿ ਕਾ ਇਸਨਾਨੁ ॥",
     "ਅੰਤਰਗਤਿ ਤੀਰਥਿ ਮਲਿ ਨਾਉ ॥"
+   ],
+   "where": [
+    "Jap, pauri 10, Ang 3",
+    "Jap, pauri 21, Ang 4"
    ],
    "status": "Provisional reading, revision 1: still open to correction",
    "pages": [
