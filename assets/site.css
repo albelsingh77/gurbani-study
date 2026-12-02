@@ -255,3 +255,64 @@ footer{font-size:14px;color:var(--mute);border-top:1px solid var(--rule)}
 footer p{max-width:60em;margin:0 0 .5em}
 @media(max-width:600px){body{font-size:16.5px}table{font-size:14px}td.g{font-size:18px;white-space:normal}th,td{padding:8px 8px 8px 0}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hfig .blk,.hfig .ego,.hfig .claim{transition:none}}
+
+/* pages built from the study database (tools/build_studies.py) */
+h4{font:650 16px/1.35 var(--txt);margin:22px 0 8px}
+:where(.sec,.deep,.ask,.resolve) :where(ul,ol):not([class]){max-width:66ch;margin:0 0 1em;padding-left:1.25em}
+:where(.sec,.deep,.ask,.resolve) :where(ul,ol):not([class]) li{margin:0 0 .45em}
+.parentq{font-size:15px;line-height:1.45;margin:0 0 14px;max-width:46em}
+.parentq a{font-weight:650}
+.status{font-size:14px;color:var(--mute);margin:28px 0 0;padding-top:14px;border-top:1px solid var(--rule)}
+.resolve .status{color:inherit;border-color:color-mix(in srgb,var(--fline) 55%,transparent)}
+.resolve h2{max-width:20em}
+.resolve .key{font-size:clamp(20px,2.2vw,25px)}
+.gram{display:grid;gap:14px;margin:18px 0 26px}
+.gram>div{border:1px solid var(--rule);border-radius:8px;padding:16px clamp(14px,2.4vw,22px) 8px;background:var(--bg)}
+.gram h4{font:400 clamp(21px,2.4vw,26px)/1.5 var(--gur);margin:0 0 6px}
+.gram dl{margin:0;display:grid;gap:0 24px}
+.gram dt{font-size:13px;font-weight:650;color:var(--fline);padding-top:10px}
+.gram dd{margin:0;padding-bottom:10px;font-size:16px;line-height:1.55;border-bottom:1px solid var(--rule)}
+.gram dd:last-child{border-bottom:0}
+.gram dd :where(ol,ul){margin:0;padding-left:1.2em}
+@media(min-width:760px){.gram dl{grid-template-columns:150px minmax(0,1fr)}.gram dt{padding-top:12px;border-bottom:1px solid var(--rule)}.gram dd{padding-top:10px}.gram dt:last-of-type{border-bottom:0}}
+details.ask{border-top:1px solid var(--rule);max-width:46em}
+details.ask+:not(details){margin-top:0}
+details.ask:last-of-type{border-bottom:1px solid var(--rule);margin-bottom:24px}
+details.ask summary{cursor:pointer;list-style:none;position:relative;font-weight:640;font-size:18px;line-height:1.4;padding:15px 40px 15px 0;min-height:44px}
+details.ask summary::-webkit-details-marker{display:none}
+details.ask summary::after{content:"+";position:absolute;right:6px;top:10px;font:400 26px/1.3 var(--txt);color:var(--fline)}
+details.ask[open] summary::after{content:"\2212"}
+details.ask summary:focus-visible{outline:2px solid var(--fline);outline-offset:2px;border-radius:4px}
+details.ask>div{padding:0 0 6px}
+.sfig{margin:26px 0}
+.sfig .scroll{background:var(--wash);border-radius:8px;padding:10px;margin:0}
+.sfig svg{display:block;width:100%;min-width:620px;height:auto;font-family:var(--txt)}
+.sfig figcaption{font-size:14px;line-height:1.5;color:var(--mute);margin-top:10px;max-width:60em}
+.sfig figcaption b{display:block;color:var(--ink);font-size:15px}
+.kidlist{list-style:none;margin:14px 0 24px;padding:0;display:grid;gap:10px;max-width:48em}
+.kidlist a{display:block;border:1px solid var(--rule);border-radius:8px;padding:12px 16px;text-decoration:none;line-height:1.4}
+.kidlist a:hover{border-color:var(--fline)}
+.kidlist small{display:block;font-size:13px;font-weight:650;color:var(--fline);margin-bottom:2px}
+table.kv th{width:9.5em;color:var(--mute);font-size:14px;border-bottom:1px solid var(--rule);padding:11px 14px 11px 0;vertical-align:top}
+
+/* home: follow-ups under a question, open threads by question */
+.kids{grid-column:1/-1;border-top:1px solid var(--rule);padding-top:14px}
+.kids h4{margin:0 0 4px;font-size:14px;color:var(--fline)}
+.kids a{display:grid;grid-template-columns:38px minmax(0,1fr);gap:2px 10px;padding:10px 0;border-top:1px solid var(--rule);text-decoration:none;font-size:16px;line-height:1.4}
+.kids a:first-of-type{border-top:0}
+.kids a:hover span{color:var(--fline)}
+.kids b{font-weight:650;color:var(--fline)}
+.kids i{grid-column:2;font-style:normal;font-size:13px;color:var(--mute)}
+@media(min-width:760px){.kids a{grid-template-columns:38px minmax(0,1fr) auto;align-items:baseline}.kids i{grid-column:auto}}
+.threads>li{display:block;padding:0}
+.threads summary{cursor:pointer;list-style:none;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 16px;padding:13px 0;min-height:44px}
+.threads summary::-webkit-details-marker{display:none}
+.threads summary b{grid-column:1/-1;font-size:13px;color:var(--fline)}
+.threads summary i{font-style:normal;font-size:14px;color:var(--mute);white-space:nowrap}
+.threads summary i::after{content:"  +";color:var(--fline);font-weight:650}
+.threads details[open] summary i::after{content:"  \2212"}
+.threads summary:focus-visible{outline:2px solid var(--fline);outline-offset:2px;border-radius:4px}
+.threads ul{list-style:none;margin:0 0 10px;padding:0 0 0 16px;border-left:3px solid var(--field)}
+.threads ul li{border-top:0;padding:7px 0;font-size:16px}
+.threads ul li a{white-space:nowrap}
+@media(max-width:680px){.sfig figcaption::before{content:"Swipe the drawing sideways to see all of it. ";display:block;color:var(--fline);font-weight:600;margin-bottom:4px}}

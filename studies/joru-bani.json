@@ -1,0 +1,78 @@
+{
+  "question_id": "AQ-e65c25fd707c9bc537c1df88",
+  "slug": "joru-bani",
+  "short": "The language of strength",
+  "source": "Jap, pauri 37, read with pauris 33, 36 and 38",
+  "lines": ["ਸਰਮ ਖੰਡ ਕੀ ਬਾਣੀ ਰੂਪੁ ॥", "ਕਰਮ ਖੰਡ ਕੀ ਬਾਣੀ ਜੋਰੁ ॥"],
+  "unused": ["Comparison with the archived study"],
+  "checked_lines": [
+    {"text": "ਧਰਮ ਖੰਡ ਕਾ ਏਹੋ ਧਰਮੁ ॥", "ang": 7, "checked": "srigranth.org, 2026-12-02"},
+    {"text": "ਗਿਆਨ ਖੰਡ ਕਾ ਆਖਹੁ ਕਰਮੁ ॥", "ang": 7, "checked": "srigranth.org, 2026-12-02"}
+  ],
+  "terms": [
+    {"g": "ਬਾਣੀ", "e": "expression, language", "p": 3},
+    {"g": "ਸਰਮ ਖੰਡ", "e": "its expression is ਰੂਪੁ", "p": 2},
+    {"g": "ਕਰਮ ਖੰਡ", "e": "its expression is ਜੋਰੁ", "p": 4}
+  ],
+  "pages": [
+    {
+      "s": "Tension", "t": "Strength is named, four pauris after it was denied", "g": "ਬਾਣੀ ਜੋਰੁ",
+      "lede": "Pauri 33 refused ਜੋਰੁ in every human domain. Here it returns as the last word of an opening line, joined to the word ਬਾਣੀ.",
+      "prompt": "Before any grammar: read ਕਰਮ ਖੰਡ ਕੀ ਬਾਣੀ ਜੋਰੁ aloud a few times. What do you take ਬਾਣੀ to be doing in the line?",
+      "parts": [
+        {"md": "Question and textual unit", "paras": [0, 0], "skip": true},
+        {"md": "Question and textual unit", "paras": [1, 3], "h2": "Read the whole pauri first"}
+      ]
+    },
+    {
+      "s": "Parallel", "t": "The line just before: ਸਰਮ ਖੰਡ ਕੀ ਬਾਣੀ ਰੂਪੁ", "g": "ਬਾਣੀ ਰੂਪੁ",
+      "prompt": "If ਰੂਪੁ is what ਸਰਮ ਖੰਡ shows, what would it mean for ਜੋਰੁ to be what ਕਰਮ ਖੰਡ shows, and not what someone there owns?",
+      "parts": [
+        {"md": "The immediately preceding grammatical parallel"},
+        {"figure": true},
+        {"deep": "khands"}
+      ]
+    },
+    {
+      "s": "Grammar", "t": "What is said of what", "g": "ਕੀ ਬਾਣੀ",
+      "prompt": "The study keeps three senses of ਬਾਣੀ. Which would you let go of first, and what in the pauri makes you say so?",
+      "parts": [
+        {"md": "Grammar: what is predicated of what?"},
+        {"grammar": [0, 1, 3, 4]}
+      ]
+    },
+    {
+      "s": "The pauri", "t": "How the pauri unfolds its own word", "g": "ਤਿਨ ਮਹਿ ਰਾਮੁ",
+      "prompt": "ਤਿਨ ਮਹਿ ਰਾਮੁ ਰਹਿਆ ਭਰਪੂਰ follows straight after the line about the mighty. Whose strength is being described, then?",
+      "parts": [
+        {"verse": "Pauri 37, complete", "lines": [1, 10], "hl": ["ਜੋਰੁ", "ਰਾਮੁ"]},
+        {"md": "How the pauri develops its own expression"},
+        {"grammar": [2], "h2": "A reading kept open"},
+        {"md": "Voice and agency"}
+      ]
+    },
+    {
+      "s": "With 33", "t": "Set beside pauri 33", "g": "ਜੋਰੁ ਨ",
+      "prompt": "Can you say, without using the word “independent”, how ਜੋਰੁ in pauri 33 differs from ਜੋਰੁ in pauri 37?",
+      "parts": [
+        {"md": "The tension with pauri 33"},
+        {"md": "Objections and safeguards"},
+        {"misreads": "all"}
+      ]
+    },
+    {
+      "s": "Present", "t": "Present understanding: strength as what is shown", "g": "ਕਰੜਾ ਸਾਰੁ",
+      "prompt": "",
+      "parts": [
+        {"resolve": [
+          {"md": "Present understanding and reflection", "paras": [0, 0], "h2": "The present reading"}
+        ]},
+        {"md": "Living glossary", "h2": "Words as they are used here"},
+        {"md": "Present understanding and reflection", "paras": [1, 1], "h2": "As a scribe"},
+        {"remaining": true},
+        {"notes": true},
+        {"status": true}
+      ]
+    }
+  ]
+}

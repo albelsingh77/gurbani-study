@@ -10,6 +10,10 @@ const B=document.body, QID=B.dataset.q, PN=+B.dataset.p||0, ROOT=B.dataset.root|
 const Q=LIB.questions.find(q=>q.id===QID);
 const qById=id=>LIB.questions.find(q=>q.id===id);
 const pageHref=(id,p)=>`${ROOT}q/${id}/${p}.html`;
+const ord=q=>String(q.n).split('.').map(Number);
+LIB.questions.sort((a,b)=>{const x=ord(a),y=ord(b);return (x[0]-y[0])||((x[1]||0)-(y[1]||0))});
+const kidsOf=id=>LIB.questions.filter(q=>q.parent===id);
+const qLabel=q=>(q.parent?'Follow-up ':'Question ')+q.n;
 
 /* rubric dandas */
 $$('.verse blockquote p').forEach(p=>{p.innerHTML=p.innerHTML.replace(/\s*(॥(?:[੦-੯]+॥)?)/g,(_,m)=>'&nbsp;<i class="d">'+m+'</i>')});
@@ -20,7 +24,7 @@ if(Q&&PN){
   const st=$('#steps');
   if(st)st.innerHTML=Q.pages.map((p,i)=>{const n=i+1,cur=n===PN,seen=store.get(`seen:${QID}:${n}`);
     return `<li class="${cur?'cur':''}${seen?' seen':''}"><a href="${n}.html"${cur?' aria-current="page"':''} title="${esc(p.t)}"><b>${n}</b><span>${esc(p.s)}</span></a></li>`}).join('');
-  const cr=$('#qnum');if(cr)cr.textContent=`Question ${Q.n}, page ${PN} of ${Q.pages.length}`;
+  const cr=$('#qnum');if(cr)cr.textContent=`${qLabel(Q)}, page ${PN} of ${Q.pages.length}`;
   const pg=Q.pages[PN-1], pz=$('#pause');
   if(pz&&pg&&pg.prompt){
     const key=`note:${QID}:${PN}`;
@@ -29,9 +33,9 @@ if(Q&&PN){
     let t;ta.addEventListener('input',()=>{store.set(key,ta.value);clearTimeout(t);sv.textContent='Saved';t=setTimeout(()=>sv.textContent='',1600)});
   }else if(pz)pz.hidden=true;
   const pn=$('#pnav');
-  if(pn){const prev=Q.pages[PN-2],next=Q.pages[PN];
+  if(pn){const prev=Q.pages[PN-2],next=Q.pages[PN],fam=kidsOf(Q.parent||Q.id),nq=Q.parent?fam[fam.indexOf(Q)+1]:fam[0];
     pn.innerHTML=(prev?`<a href="${PN-1}.html"><small>Previous page</small>← ${esc(prev.t)}</a>`:`<a href="${ROOT}index.html"><small>Library</small>← All questions</a>`)+
-      (next?`<a class="next" href="${PN+1}.html"><small>Next page</small>${esc(next.t)} →</a>`:`<a class="next" href="${ROOT}index.html"><small>Finished this question</small>Back to all questions →</a>`);}
+      (next?`<a class="next" href="${PN+1}.html"><small>Next page</small>${esc(next.t)} →</a>`:nq?`<a class="next" href="${pageHref(nq.id,1)}"><small>Next: ${qLabel(nq).toLowerCase()}</small>${esc(nq.title)} →</a>`:`<a class="next" href="${ROOT}index.html"><small>Finished this question</small>Back to all questions →</a>`);}
   const mn=$('#mynotes');
   if(mn)mn.innerHTML=Q.pages.map((p,i)=>p.prompt?[p,i+1]:null).filter(Boolean).map(([p,n])=>{const v=store.get(`note:${QID}:${n}`);
     return `<div><b><a href="${n}.html">Page ${n}</a>: ${esc(p.prompt)}</b>${v&&v.trim()?`<p>${esc(v)}</p>`:`<p class="empty">Nothing written yet.</p>`}</div>`}).join('');
@@ -116,15 +120,24 @@ if(mf){
 }
 
 /* library home */
+const progress=q=>{const seen=q.pages.map((p,i)=>!!store.get(`seen:${q.id}:${i+1}`)),n=seen.filter(Boolean).length;return{seen,n,next:seen.indexOf(false)+1||1,done:n===q.pages.length}};
 const ql=$('#qlist');
-if(ql)ql.innerHTML=LIB.questions.map(q=>{
-  const seen=q.pages.map((p,i)=>!!store.get(`seen:${q.id}:${i+1}`)), nSeen=seen.filter(Boolean).length;
-  const nextP=seen.indexOf(false)+1||1;
-  const go=nSeen===0?`Begin with page 1`:nSeen===q.pages.length?`Read again from page 1`:`Continue with page ${nextP}`;
-  return `<article class="qcard"><div><div class="num">Question ${q.n}</div><h3>${esc(q.title)}</h3>${q.lines.map(l=>`<p class="gl" lang="pa">${esc(l)}</p>`).join('')}<p class="src">${esc(q.source)}, in ${q.pages.length} pages. ${nSeen} read so far.</p><a class="go" href="${pageHref(q.id,nSeen===q.pages.length?1:nextP)}">${go} →</a></div>
-  <ol>${q.pages.map((p,i)=>`<li class="${seen[i]?'seen':''}"><a href="${pageHref(q.id,i+1)}"><span>${i+1}</span><span>${esc(p.t)}</span><i>${seen[i]?'read':''}</i></a></li>`).join('')}</ol></article>`}).join('');
+if(ql)ql.innerHTML=LIB.questions.filter(q=>!q.parent).map(q=>{
+  const {seen,n,next,done}=progress(q), kids=kidsOf(q.id);
+  const go=n===0?`Begin with page 1`:done?`Read again from page 1`:`Continue with page ${next}`;
+  return `<article class="qcard"><div><div class="num">Question ${esc(q.n)}</div><h3>${esc(q.title)}</h3>${q.lines.map(l=>`<p class="gl" lang="pa">${esc(l)}</p>`).join('')}<p class="src">${q.source?esc(q.source)+', in ':'In '}${q.pages.length} pages. ${n} read so far.${q.status?` <span class="tag">${esc(q.status)}.</span>`:''}</p><a class="go" href="${pageHref(q.id,done?1:next)}">${go} →</a></div>
+  <ol>${q.pages.map((p,i)=>`<li class="${seen[i]?'seen':''}"><a href="${pageHref(q.id,i+1)}"><span>${i+1}</span><span>${esc(p.t)}</span><i>${seen[i]?'read':''}</i></a></li>`).join('')}</ol>${kids.length?`<div class="kids"><h4>Follow-up questions</h4>${kids.map(k=>{const p=progress(k);
+    return `<a href="${pageHref(k.id,p.done?1:p.next)}"><b>${esc(k.n)}</b><span>${esc(k.title)}</span><i>${p.n} of ${k.pages.length} pages read</i></a>`}).join('')}</div>`:''}</article>`}).join('');
+const qc=$('#qcount');
+if(qc){const top=LIB.questions.filter(q=>!q.parent).length,kids=LIB.questions.length-top,m=LIB.meta,pl=(n,w)=>`${n.toLocaleString('en')} ${w}${n===1?'':'s'}`;
+  qc.textContent=`${pl(top,'question')}${kids?` and ${pl(kids,'follow-up')}`:''} studied so far.`+(m?` The full list holds ${pl(m.central,'question')} and ${pl(m.followups,'follow-up')}.`:' More are added as they are studied.');}
 const tl=$('#terms');
-if(tl)tl.innerHTML=LIB.terms.map(t=>`<div><b lang="pa">${esc(t.g)}</b><span>${esc(t.e)}</span><br>${t.refs.map(([id,p])=>{const q=qById(id);return q?`<a href="${pageHref(id,p)}">Q${q.n}, page ${p}</a>`:''}).join('')}</div>`).join('');
+if(tl){const tm=new Map();
+  LIB.terms.forEach(t=>{const o=tm.get(t.g);if(!o)tm.set(t.g,{g:t.g,e:t.e,refs:[...t.refs]});else t.refs.forEach(r=>{if(!o.refs.some(x=>x[0]===r[0]&&x[1]===r[1]))o.refs.push(r)})});
+  tl.innerHTML=[...tm.values()].map(t=>`<div><b lang="pa">${esc(t.g)}</b><span>${esc(t.e)}</span><br>${t.refs.map(([id,p])=>{const q=qById(id);return q?`<a href="${pageHref(id,p)}">Q${esc(q.n)}, page ${p}</a>`:''}).join('')}</div>`).join('');}
 const th=$('#threads');
-if(th)th.innerHTML=LIB.threads.map(t=>{const q=qById(t.from[0]);return `<li><span>${esc(t.t)}</span>${q?`<a href="${pageHref(t.from[0],t.from[1])}">from question ${q.n}, page ${t.from[1]}</a>`:''}</li>`}).join('');
+if(th){const gs=new Map();
+  LIB.threads.forEach(t=>{if(!gs.has(t.from[0]))gs.set(t.from[0],[]);gs.get(t.from[0]).push(t)});
+  th.innerHTML=LIB.questions.filter(q=>gs.has(q.id)).map(q=>{const list=gs.get(q.id);
+    return `<li><details><summary><b>${qLabel(q)}</b><span>${esc(q.title)}</span><i>${list.length} open</i></summary><ul>${list.map(t=>`<li><span>${esc(t.t)}</span><a href="${pageHref(q.id,t.from[1])}">page ${t.from[1]}</a></li>`).join('')}</ul></details></li>`}).join('');}
 }

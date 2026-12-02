@@ -1,0 +1,105 @@
+{
+  "question_id": "AQ-cb76b76c37423a9dda1becce",
+  "slug": "hearing",
+  "short": "Hearing and the limit of praise",
+  "source": "Jap, pauris 5, 8 to 12, 23 and 24",
+  "lines": ["ਸੁਣਿਐ ਦੂਖ ਪਾਪ ਕਾ ਨਾਸੁ ॥੮॥", "ਸਾਲਾਹੀ ਸਾਲਾਹਿ ਏਤੀ ਸੁਰਤਿ ਨ ਪਾਈਆ ॥"],
+  "replace": [
+    [" No human acceptance or final resolution is asserted.", ""],
+    ["This is a newly authored reflection, not Gurbani or recorded user speech.", "This is a newly authored reflection, not Gurbani."]
+  ],
+  "terms": [
+    {"g": "ਬੁਝਾਈ", "e": "understanding, asked for as a gift", "p": 2},
+    {"g": "ਸੁਣਿਐ", "e": "on hearing: the hearer is changed", "p": 3},
+    {"g": "ਵਿਗਾਸੁ", "e": "flowering; the ending of all four pauris", "p": 3},
+    {"g": "ਸੁਰਤਿ", "e": "the reach of awareness", "p": 4},
+    {"g": "ਸਾਲਾਹ", "e": "praise that does not claim possession", "p": 4},
+    {"g": "ਅੰਤੁ", "e": "the end that is not reached", "p": 5}
+  ],
+  "pages": [
+    {
+      "s": "Tension", "t": "Hearing changes the hearer; praise never reaches the end", "g": "ਸੁਣਿਐ",
+      "prompt": "Before reading on: think of a time hearing changed you. Did you understand more, or did you stop needing to have understood everything? Try to say which.",
+      "parts": [
+        {"lead": true, "paras": [0, 0], "skip": true},
+        {"lead": true, "paras": [1, 1], "until": "what is it that remains beyond my measure?"},
+        {"facing": [
+          {"verse": "Pauri 11", "h": "Four pauris say what hearing brings", "hl": ["ਸੁਣਿਐ"]},
+          {"verse": "Pauri 23", "h": "Then praise meets a limit", "hl": ["ਸੁਰਤਿ"]}
+        ]},
+        {"md": "Primary textual units", "skip": true}
+      ]
+    },
+    {
+      "s": "Hinge", "t": "Pauri 5 holds both in one breath", "g": "ਗਾਵੀਐ ਸੁਣੀਐ",
+      "prompt": "Pauri 5 says ਕਹਣਾ ਕਥਨੁ ਨ ਜਾਈ and, in the next line, asks ਗੁਰਾ ਇਕ ਦੇਹਿ ਬੁਝਾਈ. What is being asked for, if it is not the power to say it all?",
+      "parts": [
+        {"verse": "Pauri 5", "hl": ["ਗਾਵੀਐ", "ਸੁਣੀਐ", "ਬੁਝਾਈ"], "small": true},
+        {"md": "The internal hinge: pauri 5"}
+      ]
+    },
+    {
+      "s": "Hearing", "t": "Four pauris of ਸੁਣਿਐ, one ending", "g": "ਸਦਾ ਵਿਗਾਸੁ",
+      "prompt": "All four pauris end on the same two lines. If you had only that ending to go by, what would you say ਸੁਣਿਐ gives?",
+      "parts": [
+        {"facing": [
+          {"verse": "Pauri 8", "hl": ["ਸੁਣਿਐ"]},
+          {"verse": "Pauri 9, opening", "join": "Pauri 9, closing", "hl": ["ਸੁਣਿਐ"]},
+          {"verse": "Pauri 10", "hl": ["ਸੁਣਿਐ"]},
+          {"verse": "Pauri 11", "hl": ["ਸੁਣਿਐ"]}
+        ]},
+        {"md": "How the hearing cluster builds"},
+        {"grammar": [0, 3], "h2": "Readings kept open in these pauris"},
+        {"deep": "sun"}
+      ]
+    },
+    {
+      "s": "River", "t": "Pauri 23: rivers into the sea", "g": "ਨ ਜਾਣੀਅਹਿ",
+      "prompt": "ਨ ਜਾਣੀਅਹਿ can be read as “are no longer told apart” or as “do not know”. Stay with each for a moment: what does each ask of the one who praises?",
+      "parts": [
+        {"verse": "Pauri 23"},
+        {"md": "The river: pauri 23"},
+        {"grammar": [1, 2], "h2": "Readings kept open in pauri 23"}
+      ]
+    },
+    {
+      "s": "No end", "t": "Pauri 24: no end, and still a gift", "g": "ਅੰਤੁ ਨ",
+      "prompt": "The pauri denies ਅੰਤੁ again and again, then ends ਨਾਨਕ ਨਦਰੀ ਕਰਮੀ ਦਾਤਿ. What is given, if the end is not?",
+      "parts": [
+        {"verse": "Pauri 24", "hl": ["ਅੰਤੁ", "ਅੰਤ"], "small": true},
+        {"md": "Pauri 24: the limit is not the futility of hearing"},
+        {"grammar": [4], "h2": "A reading kept open"},
+        {"deep": "ant"},
+        {"md": "Voice, agency and mood"},
+        {"voice": "all", "h2": ""}
+      ]
+    },
+    {
+      "s": "Objections", "t": "Three places where the two seem to collide", "g": "ਹਾਥ ਹੋਵੈ ਅਸਗਾਹੁ",
+      "lede": "Try each objection yourself before opening the study’s reply.",
+      "prompt": "“What if hearing has not removed my pain?” How would you answer a friend who asked you this, without blaming them and without giving up the line?",
+      "parts": [
+        {"objections": "all", "h2": "Three objections, in brief"},
+        {"md": "Distinguishing the apparent contradictions", "h2": "The same three, at length"},
+        {"misreads": "all"}
+      ]
+    },
+    {
+      "s": "Present", "t": "Present understanding: drinking without measuring the sea", "g": "ਬੁਝਾਈ",
+      "prompt": "",
+      "parts": [
+        {"resolve": [
+          {"lead": true, "paras": [1, 1], "since": "My initial reading", "h2": "The present reading"},
+          {"md": "Present understanding and scribing reflection", "paras": [0, 0], "notitle": true}
+        ]},
+        {"deps": true, "h2": "How the passages lean on each other"},
+        {"figure": true},
+        {"md": "Living distinctions (contextual, not dictionary equations)", "h2": "Words as they are used here"},
+        {"md": "Present understanding and scribing reflection", "paras": [1, 1], "h2": "As a scribe"},
+        {"remaining": true},
+        {"notes": true},
+        {"status": true}
+      ]
+    }
+  ]
+}

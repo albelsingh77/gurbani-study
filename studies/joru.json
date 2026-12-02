@@ -1,0 +1,98 @@
+{
+  "question_id": "AQ-35e29cd0c991c86c4d1a8d75",
+  "slug": "joru",
+  "short": "Power and answerability",
+  "source": "Jap, pauris 33, 37 and 38, with the closing salok",
+  "lines": ["ਜੋਰੁ ਨ ਜੁਗਤੀ ਛੁਟੈ ਸੰਸਾਰੁ ॥", "ਜਿਨੀ ਨਾਮੁ ਧਿਆਇਆ ਗਏ ਮਸਕਤਿ ਘਾਲਿ ॥"],
+  "replace": [
+    ["it is not a completed theory of freedom or a user-approved resolution.", "it is not a completed theory of freedom."],
+    [" No claim of settled resolution or user agreement is made.", ""],
+    [" Their full Gurmukhi is retained in the evidence records.", ""]
+  ],
+  "unused": ["Text verification"],
+  "terms": [
+    {"g": "ਜੋਰੁ", "e": "power: denied, located, then named", "p": 2},
+    {"g": "ਉਤਮੁ ਨੀਚੁ", "e": "high and low", "p": 2},
+    {"g": "ਕਾਰ", "e": "work, in step with Hukam", "p": 4},
+    {"g": "ਧੀਰਜੁ", "e": "patience, seated as the goldsmith", "p": 4},
+    {"g": "ਨਦਰਿ", "e": "the gracious glance", "p": 4},
+    {"g": "ਕਰਮੀ", "e": "by conduct, each their own", "p": 5},
+    {"g": "ਮਸਕਤਿ ਘਾਲਿ", "e": "labour undertaken", "p": 5}
+  ],
+  "pages": [
+    {
+      "s": "Tension", "t": "Power is denied, and conduct is still weighed", "g": "ਜੋਰੁ ਨ",
+      "lede": "Pauri 33 says ਜੋਰੁ ਨ line after line. The closing salok of the same bani has conduct read out and labour named. Both stand in Jap.",
+      "prompt": "Pauri 33 repeats ਜੋਰੁ ਨ. Before reading on: what do you think is being denied, the doing itself or something claimed about the doing?",
+      "parts": [
+        {"facing": [
+          {"verse": "Pauri 33", "h": "Pauri 33 denies", "hl": ["ਜੋਰੁ"]},
+          {"verse": "Closing salok", "lines": [4, 7], "h": "The closing salok still weighs", "hl": ["ਕਰਮੀ", "ਮਸਕਤਿ", "ਘਾਲਿ"]}
+        ]},
+        {"lead": true, "paras": [1, 1], "h2": "A word the question adds"},
+        {"md": "Keep the whole movement in view"}
+      ]
+    },
+    {
+      "s": "Pauri 33", "t": "Pauri 33 examines who holds the power", "g": "ਜਿਸੁ ਹਥਿ ਜੋਰੁ",
+      "prompt": "The first clause, ਆਖਣਿ ਜੋਰੁ, carries no ਨ. How would you read it, and what in the pauri would you test your reading against?",
+      "parts": [
+        {"md": "Pauri 33 examines the ownership of power"},
+        {"grammar": [0, 1, 2, 3], "h2": "Readings kept open in pauri 33"},
+        {"deep": "count"}
+      ]
+    },
+    {
+      "s": "Pauri 37", "t": "Pauri 37 names strength with approval", "g": "ਬਾਣੀ ਜੋਰੁ",
+      "prompt": "Strength is denied in pauri 33 and named in pauri 37. In your own words, what is different about the two settings?",
+      "parts": [
+        {"md": "Pauri 37 does not present weakness as the goal"},
+        {"grammar": [4, 5], "h2": "Readings kept open in pauri 37"}
+      ]
+    },
+    {
+      "s": "Workshop", "t": "The workshop keeps work and gift in one sentence", "g": "ਨਦਰਿ ਕਰਮੁ",
+      "prompt": "When something goes well, which comes to you first: “I worked for this” or “this was given”? What does ਜਿਨ ਕਉ ਨਦਰਿ ਕਰਮੁ ਤਿਨ ਕਾਰ do to that choice?",
+      "parts": [
+        {"md": "The workshop keeps effort and receivedness together"},
+        {"grammar": [7, 8, 6], "h2": "Readings kept open in pauri 38"},
+        {"deep": "workshop"}
+      ]
+    },
+    {
+      "s": "Salok", "t": "The salok keeps conduct answerable", "g": "ਕਰਮੀ ਆਪੋ ਆਪਣੀ",
+      "prompt": "The salok names air, water, earth, day and night before it mentions anyone’s conduct. Why might that order matter for how you hold yourself answerable?",
+      "parts": [
+        {"md": "The salok preserves answerability within dependence"},
+        {"grammar": [9, 10, 11], "h2": "Readings kept open in the salok"},
+        {"voice": "all", "h2": "Who speaks, and who acts, in the four passages"}
+      ]
+    },
+    {
+      "s": "Objections", "t": "Five objections, taken one at a time", "g": "ਉਤਮੁ ਨੀਚੁ ਨ ਕੋਇ",
+      "lede": "Try answering each one yourself before opening the study’s reply.",
+      "prompt": "Which of these objections is closest to something you actually say to yourself? Write it in your own words.",
+      "parts": [
+        {"md": "The strongest objections", "style": "ask"},
+        {"misreads": "all"}
+      ]
+    },
+    {
+      "s": "Present", "t": "Present understanding, and what stays open", "g": "ਮਸਕਤਿ ਘਾਲਿ",
+      "prompt": "",
+      "parts": [
+        {"resolve": [
+          {"lead": true, "paras": [0, 0], "h2": "The present reading"},
+          {"md": "Present understanding and its limits", "notitle": true}
+        ]},
+        {"figure": true},
+        {"md": "First-person application while scribing"},
+        {"glossary": "all"},
+        {"remaining": true},
+        {"kids": true},
+        {"notes": true},
+        {"status": true}
+      ]
+    }
+  ]
+}

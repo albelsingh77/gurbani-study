@@ -11,8 +11,34 @@ Live site: https://albelsingh77.github.io/gurbani-study/
 - `assets/site.js`: shared behaviour (route of pages, pause notes kept in the browser, the Hukam field drawing, the scribe's page, the red ॥ marks, verse-to-table highlighting).
 - `assets/site.css`: the shared look.
 - `q/<id>/1.html … n.html`: the pages of one question, as full HTML documents.
+- `assets/lib-studies.js`: written by the builder. Adds the studies from the database to the same index.
+- `tools/build_studies.py`: the builder. Reads the question-studies database and writes the pages.
+- `studies/<slug>.json`: the page plan for one study. `studies/<slug>.<name>.html`: a Deeper study panel for it.
 
-## Adding a question
+## Adding studies from the database
+
+The "Akhar Independent Question Studies" database holds the full list of questions and one study for each question answered so far. The builder turns every answered study into pages. Question 1 (`hukam`) is hand-built and the builder leaves it alone.
+
+```bash
+python3 tools/build_studies.py "/path/to/akhar_question_studies_….sqlite"
+```
+
+- The database is opened read-only and is never copied into this folder. `.gitignore` keeps `*.sqlite` out of the public repository.
+- Study text and Gurbani come from the database as they stand. Nothing is retyped. Evidence checksums are verified on every build.
+- A study with a plan in `studies/` gets the page flow written there. A study with no plan is cut into pages at its headings and is named `gat-00N`, so new studies appear on the site straight away. Write a plan for it later to give it a proper inquiry flow.
+- Numbering: a central question takes its number from the source list (GAT-002 is Question 2). Its follow-ups are 2.1, 2.2 and so on, and sit under it on the home page.
+- Sentences that only describe the study workflow are trimmed through the plan's `replace` list. The build stops if a listed sentence is no longer in the study, so a revised study gets a second look.
+- Internal sections (text verification, comparison with archived studies, review notes) are not published. The build warns about any study text that no page uses.
+- Deeper study panels are checked at build time: every Gurmukhi word must occur in the database text and every full line must match a line there. Lines checked by hand elsewhere go in the plan's `checked_lines`.
+- The study drawings are redrawn in the site's colours so they follow light and dark mode.
+
+To see what a study contains before planning its pages:
+
+```bash
+python3 tools/build_studies.py "/path/to/database.sqlite" --outline
+```
+
+## Adding a question by hand
 
 1. Create `q/<id>/` with one HTML file per page, copied from an existing page. Set `data-q="<id>"` and `data-p="<page number>"` on `<body>`.
 2. Add the question to `questions` in `assets/lib.js`, with one entry per page (`s` short label, `t` title, `g` Gurmukhi key, `prompt` for the pause; leave `prompt` empty on the last page).
@@ -23,6 +49,8 @@ Live site: https://albelsingh77.github.io/gurbani-study/
 
 - Gurbani is copied exactly from the source material. Each verse gets its pauri and Ang, plus a link to the Ang on srigranth.org.
 - The user's own discussion is the main text. Claude's additions go in `<div class="deep">` panels marked "Deeper study", to be checked against a teeka.
+- A study is shown as a provisional reading with its revision number until it is agreed as resolved in the database.
+- Summary tables that give the answer away belong on the last page, not the first.
 - Pages run in order: the tension first, the resolution last. Each page except the last ends with a pause prompt.
 - No personal salutations, so the pages can be shared.
 

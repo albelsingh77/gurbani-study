@@ -1,2 +1,6 @@
 .DS_Store
 .claude/
+*.sqlite
+*.sqlite-*
+*.db
+__pycache__/
