@@ -174,4 +174,26 @@ PICS = {
     "swim": ("A swimmer's head and arm above the moving sea",
              '<circle class="f an an-bob" cx="60" cy="34" r="6"/><path class="an an-bob" d="M68 40c6-8 14-8 18-2"/>'
              f'<path class="a an an-wave" d="M-20 50{WAVE}"/><path class="a an an-wave" style="--i:1" d="M-50 64{WAVE}"/>'),
+    "sum": ("A slate with a sum in strokes: two and two, with five strokes written as the answer and crossed",
+            '<rect x="16" y="10" width="88" height="60" rx="4"/>'
+            '<path d="M27 26v16M32 26v16M39 34h8M43 30v8M54 26v16M59 26v16M66 31h8M66 37h8"/>'
+            + "".join(f'<path class="a an an-seq" style="--i:{i}" d="M{80 + 4 * i} 26v16"/>' for i in range(5)) +
+            '<path class="a" stroke-width="2.5" d="M83 50l10 10M93 50l-10 10"/>'),
+    "sign": ("A warning sign standing at the edge of the road it warns about",
+             '<path d="M6 48h108M6 70h108"/><path class="an an-march" stroke-dasharray="6 6" d="M8 59h104"/>'
+             '<path d="M84 48V32"/><path class="b" d="M84 6l15 26H69z"/>'
+             '<path class="a" stroke-width="2.5" d="M84 15v8"/><circle class="f an an-pulse" cx="84" cy="27" r="2"/>'),
+    "train": ("One railway carriage with two passengers at its windows: one asleep, one awake and looking out",
+              '<rect x="12" y="18" width="96" height="40" rx="6"/>'
+              '<rect class="s" x="22" y="26" width="30" height="20" rx="2"/><rect class="s" x="68" y="26" width="30" height="20" rx="2"/>'
+              '<circle class="b" cx="35" cy="39" r="5.5"/><path d="M32 40h6"/>'
+              '<path class="an an-rise" d="M43 31h4l-4 4h4"/>'
+              '<circle class="b" cx="83" cy="38" r="5.5"/><circle class="k an an-look" cx="84" cy="37" r="1.7"/>'
+              '<circle class="b" cx="32" cy="62" r="6"/><circle class="b" cx="88" cy="62" r="6"/>'
+              '<path class="a an an-march" stroke-dasharray="6 6" d="M4 72h112"/>'),
+    "pin": ("A folded map with a marker dropped on one spot",
+            '<path d="M14 20l30-8 32 8 30-8v50l-30 8-32-8-30 8z"/><path d="M44 12v50M76 20v50" opacity=".4"/>'
+            '<ellipse class="a" cx="60" cy="52" rx="7" ry="2.5"/>'
+            '<g class="an an-drop"><path class="f" d="M60 50c-8-10-11-14-11-19a11 11 0 0 1 22 0c0 5-3 9-11 19z"/>'
+            '<circle class="b" cx="60" cy="31" r="4" stroke="none"/></g>'),
 }

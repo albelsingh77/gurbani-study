@@ -18,7 +18,7 @@ Live site: https://albelsingh77.github.io/gurbani-study/
 
 ## Adding studies from the database
 
-The "Akhar Independent Question Studies" database holds the full list of questions and one study for each question answered so far. The builder turns every answered study into pages. Question 1 (`hukam`) is hand-built and the builder leaves it alone.
+The "Akhar Independent Question Studies" database holds the full list of questions and one study for each question answered so far. The builder turns every answered study into pages. Question 1 (`hukam`) is hand-built: the builder leaves its text alone and only fills its figure slots (see "Pictures and movement").
 
 ```bash
 python3 tools/build_studies.py "/path/to/akhar_question_studies_….sqlite"
@@ -53,6 +53,8 @@ Every built study page gets two things with no work in the plan: the highlighted
 - `map`: where something falls across Jap (the opening salok, pauris 1 to 38, the closing salok) or across an ashtpadi. `{"map": {"of": "jap", "title": "…", "sets": [{"k": "…"}], "marks": [{"at": 25 | "16-19" | "s1" | "s2", "set": 0, "g": "Gurmukhi phrase", "t": "note"}]}}`. Up to three sets, told apart by fill, ring and dot as well as by colour, and every mark is also listed in words.
 - `tally`: a count shown as one mark for each line. `{"tally": {"title": "…", "rows": [{"label": "…", "n": 5, "t": "where"}], "sum": "…"}}`.
 - `examples`: everyday comparisons, each with a small drawing from `tools/pictograms.py`. `{"examples": {"title": "…", "items": [{"pic": "<name>", "h": "…", "t": "…", "stops": "where the comparison stops fitting"}]}}`. The panel is headed "Examples" and says it was added by Claude. Every card must say where it stops fitting.
+
+Hand-built pages take the same figures. Put an empty slot, `<!-- fig:name --><!-- /fig:name -->`, where a figure should go in `q/hukam/N.html`, and describe the figure under `"figures": {"name": {"walk": {…}}}` in `studies/hukam.json`. Every build fills the slots again from the plan and touches nothing else on the page. The build stops if a slot has no figure, and warns if a figure has no slot. On a `walk` or `align`, `"note"` replaces the line saying who wrote the steps; use it for a figure inside a Deeper study panel.
 
 All text in these figures passes the same Gurmukhi check as the Deeper study panels. The figures are complete without movement: with JavaScript off, or with "reduce motion" set on the device, everything is shown at once and nothing plays. Step captions, maps, counts and examples are Claude's additions and say so on the page.
 

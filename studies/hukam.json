@@ -2,5 +2,743 @@
   "question_id": "AQ-59b6fdb13619ecf09d080c3f",
   "slug": "hukam",
   "skip": true,
-  "note": "Question 1 was built by hand in q/hukam from the original discussion; the builder leaves it alone."
+  "note": "Question 1 was built by hand in q/hukam from the original discussion; the builder leaves its text alone. It only fills the figure slots (<!-- fig:name --> … <!-- /fig:name -->) on those pages from \"figures\" below.",
+  "figures": {
+    "p1-map": {
+      "map": {
+        "of": "jap",
+        "title": "Where the two lines stand",
+        "intro": "The two lines are near neighbours. One closes the first pauri; the other comes a line before the close of the second.",
+        "sets": [
+          {
+            "k": "asks for walking in Hukam"
+          },
+          {
+            "k": "says no one is outside Hukam"
+          }
+        ],
+        "marks": [
+          {
+            "at": 1,
+            "set": 0,
+            "g": "ਹੁਕਮਿ ਰਜਾਈ ਚਲਣਾ ਨਾਨਕ ਲਿਖਿਆ ਨਾਲਿ",
+            "t": "The last line of the pauri, in answer to its question."
+          },
+          {
+            "at": 2,
+            "set": 1,
+            "g": "ਹੁਕਮੈ ਅੰਦਰਿ ਸਭੁ ਕੋ ਬਾਹਰਿ ਹੁਕਮ ਨ ਕੋਇ",
+            "t": "The fifth of the pauri’s six lines."
+          }
+        ]
+      }
+    },
+    "p1-question": {
+      "walk": {
+        "verse": "Pauri 1, final two lines",
+        "by": "word",
+        "title": "The question and its answer, a step at a time",
+        "steps": [
+          {
+            "k": "ਕਿਵ … ਕਿਵ",
+            "t": "The first line asks “how” twice.",
+            "hl": [
+              "ਕਿਵ"
+            ]
+          },
+          {
+            "k": "ਸਚਿਆਰਾ ਹੋਈਐ",
+            "t": "The first how: becoming ਸਚਿਆਰਾ. Our manner of being and living comes under examination.",
+            "hl": [
+              "ਸਚਿਆਰਾ",
+              "ਹੋਈਐ"
+            ]
+          },
+          {
+            "k": "ਕੂੜੈ ਤੁਟੈ ਪਾਲਿ",
+            "t": "The second how: the breaking of ਕੂੜੈ ਪਾਲਿ. The obstruction that goes with falsehood comes under examination.",
+            "hl": [
+              "ਕੂੜੈ",
+              "ਤੁਟੈ",
+              "ਪਾਲਿ"
+            ]
+          },
+          {
+            "k": "ਚਲਣਾ",
+            "t": "The next line answers with a walking. ਚਲਣਾ answers ਕਿਵ: it says how.",
+            "hl": [
+              "ਚਲਣਾ",
+              "ਕਿਵ"
+            ]
+          },
+          {
+            "k": "ਹੁਕਮਿ ਰਜਾਈ",
+            "t": "The walking is placed in Hukam. Neither line asks how someone outside might get in.",
+            "hl": [
+              "ਹੁਕਮਿ",
+              "ਰਜਾਈ"
+            ]
+          }
+        ]
+      }
+    },
+    "p2-forms": {
+      "walk": {
+        "verse": "Pauri 2, opening four lines",
+        "join": "Pauri 2, final two lines",
+        "by": "word",
+        "title": "The whole pauri, form by form",
+        "note": "Steps written by Claude, as part of this panel.",
+        "steps": [
+          {
+            "k": "ਹੁਕਮੁ",
+            "t": "Once, in line 1: Hukam itself, which cannot be told.",
+            "hl": [
+              "ਹੁਕਮੁ"
+            ]
+          },
+          {
+            "k": "ਹੁਕਮੀ",
+            "t": "Five times, all in the first four lines: by Hukam come forms, beings, high and low, blessing and wandering.",
+            "hl": [
+              "ਹੁਕਮੀ"
+            ]
+          },
+          {
+            "k": "ਹੁਕਮਿ",
+            "t": "Twice, in lines 2 and 3: in Hukam greatness is received, and pain and pleasure are written.",
+            "hl": [
+              "ਹੁਕਮਿ"
+            ]
+          },
+          {
+            "k": "ਅੰਦਰਿ, ਬਾਹਰਿ",
+            "t": "Line 5, the space no one leaves: ਹੁਕਮੈ with ਅੰਦਰਿ, within, and the bare ਹੁਕਮ with ਬਾਹਰਿ, outside.",
+            "at": [
+              [
+                5,
+                1
+              ],
+              [
+                5,
+                2
+              ],
+              [
+                5,
+                5
+              ],
+              [
+                5,
+                6
+              ]
+            ]
+          },
+          {
+            "k": "ਜੇ ਬੁਝੈ",
+            "t": "Line 6, the eleventh and last: Hukam as something a person may understand. Only this one carries ਜੇ, if.",
+            "at": [
+              [
+                6,
+                2
+              ],
+              [
+                6,
+                3
+              ],
+              [
+                6,
+                4
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    "p2-salok": {
+      "walk": {
+        "verse": "Opening salok",
+        "by": "word",
+        "title": "ਸਚੁ, four times",
+        "steps": [
+          {
+            "k": "ਸਚੁ",
+            "t": "ਸਚੁ comes four times in two short lines.",
+            "hl": [
+              "ਸਚੁ"
+            ]
+          },
+          {
+            "k": "ਆਦਿ, ਜੁਗਾਦਿ",
+            "t": "Before anything of ours: from the beginning, and from the beginning of the ages.",
+            "hl": [
+              "ਆਦਿ",
+              "ਜੁਗਾਦਿ"
+            ]
+          },
+          {
+            "k": "ਹੈ ਭੀ",
+            "t": "Now: is, even now.",
+            "at": [
+              [
+                2,
+                1
+              ],
+              [
+                2,
+                2
+              ]
+            ]
+          },
+          {
+            "k": "ਹੋਸੀ ਭੀ",
+            "t": "Ahead: will be, too.",
+            "at": [
+              [
+                2,
+                5
+              ],
+              [
+                2,
+                6
+              ]
+            ]
+          },
+          {
+            "k": "No “if”",
+            "t": "All four stand without a condition. Set this beside ਜੇ ਬੁਝੈ above, which does carry an “if”.",
+            "hl": [
+              "ਸਚੁ"
+            ]
+          }
+        ]
+      }
+    },
+    "p3-four": {
+      "walk": {
+        "verse": "Pauri 1, opening four lines",
+        "by": "line",
+        "title": "Four attempts, one at a time",
+        "steps": [
+          {
+            "k": "ਸੋਚੈ ਸੋਚਿ",
+            "t": "ਸੋਚ, taken up ਲਖ ਵਾਰ, a hundred thousand times. ਨ ਹੋਵਈ: it does not come about.",
+            "ln": 1,
+            "hl": [
+              "ਲਖ",
+              "ਵਾਰ"
+            ]
+          },
+          {
+            "k": "ਚੁਪੈ ਚੁਪ",
+            "t": "ਚੁਪ, kept up in one unbroken stretch, ਲਿਵ ਤਾਰ. Again ਨ ਹੋਵਈ.",
+            "ln": 2,
+            "hl": [
+              "ਲਿਵ",
+              "ਤਾਰ"
+            ]
+          },
+          {
+            "k": "ਭੁਖਿਆ ਭੁਖ",
+            "t": "Abundance piled up, ਪੁਰੀਆ ਭਾਰ. ਨ ਉਤਰੀ: the hunger does not lift.",
+            "ln": 3,
+            "hl": [
+              "ਪੁਰੀਆ",
+              "ਭਾਰ"
+            ]
+          },
+          {
+            "k": "ਸਿਆਣਪਾ",
+            "t": "Cleverness multiplied, ਸਹਸ and then ਲਖ: a thousand, a hundred thousand. ਇਕ ਨ ਚਲੈ ਨਾਲਿ: not one goes along.",
+            "ln": 4,
+            "hl": [
+              "ਸਹਸ",
+              "ਲਖ"
+            ]
+          },
+          {
+            "k": "ਨ, four times",
+            "t": "Every line turns on ਨ. Four attempts, each multiplied, and none secures what is sought. The study calls this insufficiency, not uselessness.",
+            "ln": [
+              1,
+              4
+            ],
+            "hl": [
+              "ਨ"
+            ]
+          }
+        ]
+      }
+    },
+    "p3-align": {
+      "align": {
+        "title": "Three lines built the same way",
+        "note": "Steps written by Claude, as part of this panel.",
+        "slots": [
+          {
+            "k": "Named first",
+            "t": "ਸੋਚੈ and ਚੁਪੈ name the means: by ਸੋਚ, by ਚੁਪ. ਭੁਖਿਆ names the hungry."
+          },
+          {
+            "k": "Named again",
+            "t": "The same word returns at once, now as what is sought or what should end: ਸੋਚਿ, ਚੁਪ, ਭੁਖ."
+          },
+          {
+            "k": "ਨ",
+            "t": "ਨ ਹੋਵਈ twice, then ਨ ਉਤਰੀ: it does not come about; it does not lift."
+          },
+          {
+            "k": "ਜੇ …",
+            "t": "Each line closes with ਜੇ, even if, and an amount: a hundred thousand times, one unbroken stretch, piled-up loads."
+          }
+        ],
+        "rows": [
+          {
+            "verse": "Pauri 1, opening four lines",
+            "line": 1,
+            "cut": [
+              1,
+              2,
+              4
+            ]
+          },
+          {
+            "verse": "Pauri 1, opening four lines",
+            "line": 2,
+            "cut": [
+              1,
+              2,
+              4
+            ]
+          },
+          {
+            "verse": "Pauri 1, opening four lines",
+            "line": 3,
+            "cut": [
+              1,
+              2,
+              4
+            ]
+          }
+        ]
+      }
+    },
+    "p4-examples": {
+      "examples": {
+        "title": "Two everyday pictures",
+        "items": [
+          {
+            "pic": "sum",
+            "h": "A wrong sum, really written",
+            "t": "A child writes that two and two make five. The chalk is real, the slate is real, and the sum is really there. None of that makes it right. In the same way, a claim of independence can really occur within Hukam without the independence being real.",
+            "stops": "A sum is checked against a rule we already hold in full. Of Hukam the pauri says ਨ ਕਹਿਆ ਜਾਈ, it cannot be told, so no one holds the answer sheet. And a wrong sum on a slate harms no one, while the study says a mistaken self-claim has real consequences."
+          },
+          {
+            "pic": "sign",
+            "h": "A warning sign on the same road",
+            "t": "A sign that says the bridge is out stands on the very road it warns about. It did not have to come from outside the road to change how the journey goes. Instruction, listening and correction can likewise occur within Hukam and still make a difference there.",
+            "stops": "A driver reads the sign and decides alone. The study does not say that. It leaves open how any choice arises, and it keeps ਗੁਰ ਪ੍ਰਸਾਦਿ in view: recognition is received, not manufactured by one’s own powers."
+          }
+        ]
+      }
+    },
+    "p4-twenty": {
+      "walk": {
+        "verse": "Pauri 20",
+        "by": "word",
+        "title": "Doing, consequence and Hukam, side by side",
+        "steps": [
+          {
+            "k": "ਕਰਿ ਕਰਿ",
+            "t": "Doing, said twice over.",
+            "hl": [
+              "ਕਰਿ"
+            ]
+          },
+          {
+            "k": "ਲਿਖਿ ਲੈ ਜਾਹੁ",
+            "t": "What is done is written, and carried along.",
+            "at": [
+              [
+                2,
+                4
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                2,
+                6
+              ]
+            ]
+          },
+          {
+            "k": "ਬੀਜਿ, ਖਾਹੁ",
+            "t": "Sowing and eating: the one who sows is the one who eats.",
+            "hl": [
+              "ਆਪੇ",
+              "ਬੀਜਿ",
+              "ਖਾਹੁ"
+            ]
+          },
+          {
+            "k": "ਹੁਕਮੀ",
+            "t": "And in the very next line, Hukam: coming and going are by Hukam.",
+            "hl": [
+              "ਹੁਕਮੀ"
+            ]
+          },
+          {
+            "k": "Together",
+            "t": "Doing, its consequence and Hukam stand within three lines of each other. Naming Hukam does not cancel the significance of conduct.",
+            "hl": [
+              "ਕਰਿ",
+              "ਬੀਜਿ",
+              "ਖਾਹੁ",
+              "ਹੁਕਮੀ"
+            ]
+          }
+        ]
+      }
+    },
+    "p4-scope": {
+      "walk": {
+        "verse": "Pauri 2, opening four lines",
+        "by": "word",
+        "title": "What the four lines place with Hukam",
+        "steps": [
+          {
+            "k": "ਆਕਾਰ",
+            "t": "Forms come to be by Hukam.",
+            "at": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                3
+              ]
+            ]
+          },
+          {
+            "k": "ਜੀਅ",
+            "t": "Living beings come to be by Hukam.",
+            "at": [
+              [
+                2,
+                1
+              ],
+              [
+                2,
+                3
+              ]
+            ]
+          },
+          {
+            "k": "ਵਡਿਆਈ",
+            "t": "Greatness is received in Hukam.",
+            "at": [
+              [
+                2,
+                4
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                2,
+                6
+              ]
+            ]
+          },
+          {
+            "k": "ਉਤਮੁ ਨੀਚੁ",
+            "t": "High and low.",
+            "at": [
+              [
+                3,
+                1
+              ],
+              [
+                3,
+                2
+              ],
+              [
+                3,
+                3
+              ]
+            ]
+          },
+          {
+            "k": "ਦੁਖ ਸੁਖ",
+            "t": "Pain and pleasure.",
+            "at": [
+              [
+                3,
+                4
+              ],
+              [
+                3,
+                6
+              ],
+              [
+                3,
+                7
+              ]
+            ]
+          },
+          {
+            "k": "ਬਖਸੀਸ",
+            "t": "Blessing, for some.",
+            "at": [
+              [
+                4,
+                1
+              ],
+              [
+                4,
+                2
+              ],
+              [
+                4,
+                3
+              ]
+            ]
+          },
+          {
+            "k": "ਭਵਾਈਅਹਿ",
+            "t": "Wandering, for others. Even this stands with ਹੁਕਮੀ.",
+            "at": [
+              [
+                4,
+                4
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "k": "ਨ ਕਹਿਆ ਜਾਈ",
+            "t": "And a restraint, back in the first line: Hukam cannot be told. The scope is named; a full explanation is not handed over.",
+            "at": [
+              [
+                1,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                1,
+                6
+              ],
+              [
+                1,
+                7
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    "p5-jor": {
+      "walk": {
+        "verse": "Pauri 33",
+        "by": "word",
+        "title": "ਜੋਰੁ ਨ, twice",
+        "steps": [
+          {
+            "k": "ਜੋਰੁ ਨ",
+            "t": "Both lines open the same way: ਜੋਰੁ ਨ.",
+            "hl": [
+              "ਜੋਰੁ",
+              "ਨ"
+            ]
+          },
+          {
+            "k": "ਸੁਰਤੀ ਗਿਆਨਿ ਵੀਚਾਰਿ",
+            "t": "Awareness, knowledge, reflection: even understanding and discernment are brought under the examination of ਜੋਰੁ.",
+            "hl": [
+              "ਸੁਰਤੀ",
+              "ਗਿਆਨਿ",
+              "ਵੀਚਾਰਿ"
+            ]
+          },
+          {
+            "k": "ਜੁਗਤੀ ਛੁਟੈ ਸੰਸਾਰੁ",
+            "t": "So is the way of release from the world. Recognition is not forced into existence as my possession.",
+            "hl": [
+              "ਜੁਗਤੀ",
+              "ਛੁਟੈ",
+              "ਸੰਸਾਰੁ"
+            ]
+          }
+        ]
+      }
+    },
+    "p5-mint": {
+      "walk": {
+        "verse": "Pauri 38",
+        "by": "word",
+        "title": "Formation, work and grace in three lines",
+        "steps": [
+          {
+            "k": "ਘੜੀਐ",
+            "t": "Formation: the Shabad is fashioned, in a true mint.",
+            "hl": [
+              "ਘੜੀਐ",
+              "ਸਬਦੁ",
+              "ਸਚੀ",
+              "ਟਕਸਾਲ"
+            ]
+          },
+          {
+            "k": "ਕਾਰ",
+            "t": "Activity: there is work.",
+            "hl": [
+              "ਕਾਰ"
+            ]
+          },
+          {
+            "k": "ਨਦਰਿ, ਨਦਰੀ",
+            "t": "Grace: the glance is named three times in the last two lines.",
+            "hl": [
+              "ਨਦਰਿ",
+              "ਨਦਰੀ"
+            ]
+          },
+          {
+            "k": "Together",
+            "t": "Formation, activity and grace remain together. The study resists both self-sufficient achievement and passive postponement.",
+            "hl": [
+              "ਘੜੀਐ",
+              "ਕਾਰ",
+              "ਨਦਰਿ",
+              "ਨਦਰੀ"
+            ]
+          }
+        ]
+      }
+    },
+    "p6-map": {
+      "map": {
+        "of": "jap",
+        "title": "Where the lines of this question stand in Jap",
+        "intro": "Every passage read on these pages, set in its place. The preamble, read on page 2, stands before the opening salok and has no square here.",
+        "sets": [
+          {
+            "k": "the two lines in question"
+          },
+          {
+            "k": "read alongside them"
+          },
+          {
+            "k": "brought in by the Deeper study panels"
+          }
+        ],
+        "marks": [
+          {
+            "at": "s1",
+            "set": 1,
+            "g": "ਆਦਿ ਸਚੁ ਜੁਗਾਦਿ ਸਚੁ",
+            "t": "Truth is already so. Page 2."
+          },
+          {
+            "at": 1,
+            "set": 1,
+            "g": "ਸੋਚੈ ਸੋਚਿ ਨ ਹੋਵਈ ਜੇ ਸੋਚੀ ਲਖ ਵਾਰ",
+            "t": "Four attempts that do not secure the result. Page 3."
+          },
+          {
+            "at": 1,
+            "set": 0,
+            "g": "ਹੁਕਮਿ ਰਜਾਈ ਚਲਣਾ ਨਾਨਕ ਲਿਖਿਆ ਨਾਲਿ",
+            "t": "The answer to the pauri’s question. Page 1, and word by word on page 3."
+          },
+          {
+            "at": 2,
+            "set": 1,
+            "g": "ਹੁਕਮੀ ਹੋਵਨਿ ਆਕਾਰ ਹੁਕਮੁ ਨ ਕਹਿਆ ਜਾਈ",
+            "t": "The scope of Hukam, wandering included. Page 4."
+          },
+          {
+            "at": 2,
+            "set": 0,
+            "g": "ਹੁਕਮੈ ਅੰਦਰਿ ਸਭੁ ਕੋ ਬਾਹਰਿ ਹੁਕਮ ਨ ਕੋਇ",
+            "t": "No one is outside; then ਜੇ ਬੁਝੈ in the line after it. Page 2."
+          },
+          {
+            "at": 4,
+            "set": 2,
+            "g": "ਕਰਮੀ ਆਵੈ ਕਪੜਾ ਨਦਰੀ ਮੋਖੁ ਦੁਆਰੁ",
+            "t": "ਕਰਮੀ beside ਨਦਰੀ. Page 5."
+          },
+          {
+            "at": 20,
+            "set": 1,
+            "g": "ਆਪੇ ਬੀਜਿ ਆਪੇ ਹੀ ਖਾਹੁ",
+            "t": "Doing and its consequence, beside Hukam. Page 4."
+          },
+          {
+            "at": 27,
+            "set": 2,
+            "g": "ਨਾਨਕ ਰਹਣੁ ਰਜਾਈ",
+            "t": "ਰਜਾਈ again, this time with remaining. Page 3."
+          },
+          {
+            "at": 33,
+            "set": 1,
+            "g": "ਜੋਰੁ ਨ ਸੁਰਤੀ ਗਿਆਨਿ ਵੀਚਾਰਿ",
+            "t": "Understanding is not forced into being. Page 5."
+          },
+          {
+            "at": 33,
+            "set": 2,
+            "g": "ਆਖਣਿ ਜੋਰੁ ਚੁਪੈ ਨਹ ਜੋਰੁ",
+            "t": "ਚੁਪੈ returns from pauri 1. Page 5."
+          },
+          {
+            "at": 38,
+            "set": 1,
+            "g": "ਜਿਨ ਕਉ ਨਦਰਿ ਕਰਮੁ ਤਿਨ ਕਾਰ",
+            "t": "Formation, work and grace together. Page 5."
+          }
+        ]
+      }
+    },
+    "p6-examples": {
+      "examples": {
+        "title": "Three everyday pictures to carry away",
+        "items": [
+          {
+            "pic": "train",
+            "h": "Asleep and awake on the same train",
+            "t": "Two passengers ride in one carriage. One sleeps; one is awake. Both are carried, and waking does not put anyone on board. It changes how the journey is lived: the one awake can read the stations, give up a seat, help with a bag.",
+            "stops": "A train keeps a timetable and has a last stop, and a passenger can get off. The study warns against reading ਲਿਖਿਆ ਨਾਲਿ as a fixed script for every event, and no one steps out of Hukam. It also adds a caution the picture lacks: insight gives no ground for feeling superior to the one still asleep."
+          },
+          {
+            "pic": "pin",
+            "h": "Finding “you are here”",
+            "t": "On the map at a park gate, the mark does not move you. You were standing there before you found it. What changes is how you walk on from there.",
+            "stops": "The person at the map looks down on the whole park. No one looks down on the whole of Hukam: the pauri says ਹੁਕਮੁ ਨ ਕਹਿਆ ਜਾਈ. The study keeps recognising our condition apart from holding a complete account of it."
+          },
+          {
+            "pic": "sail",
+            "h": "Sail and wind",
+            "t": "A sailor sets the sail, holds the rope and watches the water. All of it is real work, and none of it makes the wind. Effort stays. What comes under examination is the claim to command the result.",
+            "stops": "Sailor and wind are two separate things, and the skill is the sailor’s own. The study places the listening and the correcting within Hukam as well, and it leaves open how effort and grace relate."
+          }
+        ]
+      }
+    }
+  }
 }

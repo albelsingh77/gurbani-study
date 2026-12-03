@@ -108,7 +108,7 @@ def walk(H, st, spec, env):
         if d:
             body += f'&nbsp;<i class="d">{H.esc(d)}</i>'
         ps.append(f"<p{ds(line_steps[n])}>{body}</p>")
-    cap = cap_with(H.caption(where, env["comps"]), BY_WALK)
+    cap = cap_with(H.caption(where, env["comps"]), spec.get("note", BY_WALK))
     cls = "vis walk" + (" long" if len(shown) > 8 else "")
     mode = "pick" if spec.get("mode") == "readings" else "steps"
     return (intro(H, st, env, spec, "walk intro") +
@@ -153,7 +153,7 @@ def align(H, st, spec, env):
     return (intro(H, st, env, spec, "align intro") +
             f'<figure class="vis walk al" data-by="col" data-mode="{"pick" if spec.get("mode") == "readings" else "steps"}">{head(H, spec)}'
             f'<div class="scroll"><div class="alg" style="--n:{n}">{cells}</div></div>'
-            f'{steps_html(H, st, env, slots, "align")}<figcaption><small>{BY_WALK}</small></figcaption></figure>')
+            f'{steps_html(H, st, env, slots, "align")}<figcaption><small>{spec.get("note", BY_WALK)}</small></figcaption></figure>')
 
 
 # ---------------------------------------------------------------- map

@@ -858,6 +858,34 @@ def render_part(st, part, env, plan, inside=False):
     return body, ("raw" if inside else "sec")
 
 
+FIG_RE = re.compile(r"(<!-- fig:([\w-]+) -->).*?(<!-- /fig:\2 -->)", re.S)
+
+
+def place_figures(st, plan, env):
+    """Hand-built pages: fill each <!-- fig:name --> … <!-- /fig:name --> slot from the plan's "figures"."""
+    figs, seen = plan["figures"], set()
+
+    def sub(m):
+        name = m.group(2)
+        if name not in figs:
+            raise SystemExit(f"{st.slug}: a page has a slot for the figure {name!r}, and the plan has no such figure")
+        part = figs[name]
+        kind = next((k for k in visuals.KINDS if k in part), None)
+        if not kind:
+            raise SystemExit(f"{st.slug}: figure {name!r} is not one of {sorted(visuals.KINDS)}")
+        seen.add(name)
+        return f"{m.group(1)}\n{visuals.KINDS[kind](sys.modules[__name__], st, part[kind], env)}\n{m.group(3)}"
+
+    for f in sorted((ROOT / "q" / st.slug).glob("*.html")):
+        text = f.read_text(encoding="utf-8")
+        made = FIG_RE.sub(sub, text)
+        if made != text:
+            f.write_text(made, encoding="utf-8")
+    for name in figs:
+        if name not in seen:
+            warn(f"{st.slug}: the figure {name!r} has no slot on any page")
+
+
 def status_text(st):
     if st.status == "resolved" and st.agreed:
         return f"Agreed reading, revision {st.rev}"
@@ -1044,6 +1072,9 @@ def main():
     written = 0
     for st in studies:
         if st.skip:
+            if st.plan.get("figures"):
+                place_figures(st, st.plan, {"studies": studies, "canon": canon, "comps": comps, "vocab": vocab, "used": {},
+                                            "extra_vocab": set(st.plan.get("extra_vocab", [])), "lines": all_lines})
             continue
         plan = st.plan
         md = st.md
