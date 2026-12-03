@@ -62,12 +62,17 @@ def intro(H, st, env, spec, where):
 def walk(H, st, spec, env):
     """One line, or a passage, lit step by step with a caption for each step."""
     u = H.find_unit(st, spec["verse"])
-    a, b = spec.get("lines", [1, len(u["lines"])])
+    all_lines, where = list(u["lines"]), [(u["label"], u["ang"], u["comp"])]
+    if "join" in spec:
+        u2 = H.find_unit(st, spec["join"])
+        all_lines += u2["lines"]
+        where.append((u2["label"], u2["ang"], u2["comp"]))
+    a, b = spec.get("lines", [1, len(all_lines)])
     shown = list(range(a, b + 1))
-    if not shown or b > len(u["lines"]):
+    if not shown or b > len(all_lines):
         raise SystemExit(f"{st.slug}: walk: line range {a}-{b} is outside {u['label']!r}")
     by = spec.get("by", "word")
-    toks = {n: split_line(u["lines"][n - 1]) for n in shown}
+    toks = {n: split_line(all_lines[n - 1]) for n in shown}
     line_steps = {n: [] for n in shown}
     word_steps = {}
     for si, s in enumerate(spec["steps"]):
@@ -103,7 +108,7 @@ def walk(H, st, spec, env):
         if d:
             body += f'&nbsp;<i class="d">{H.esc(d)}</i>'
         ps.append(f"<p{ds(line_steps[n])}>{body}</p>")
-    cap = cap_with(H.caption([(u["label"], u["ang"], u["comp"])], env["comps"]), BY_WALK)
+    cap = cap_with(H.caption(where, env["comps"]), BY_WALK)
     cls = "vis walk" + (" long" if len(shown) > 8 else "")
     mode = "pick" if spec.get("mode") == "readings" else "steps"
     return (intro(H, st, env, spec, "walk intro") +

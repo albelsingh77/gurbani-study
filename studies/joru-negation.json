@@ -1,80 +1,422 @@
 {
-  "question_id": "AQ-6f577c12508932d42cdb6274",
-  "slug": "joru-negation",
-  "short": "What ਜੋਰੁ ਨ denies",
-  "source": "Jap, pauri 33, read with pauris 31, 32, 34 and 37",
-  "lines": ["ਜੋਰੁ ਨ ਮੰਗਣਿ ਦੇਣਿ ਨ ਜੋਰੁ ॥", "ਜਿਸੁ ਹਥਿ ਜੋਰੁ ਕਰਿ ਵੇਖੈ ਸੋਇ ॥"],
-  "replace": [
-    ["Status: provisional; no user approval claimed. ", ""],
-    [" All eight lines were checked against the Ang 7 primary-text transcription at SriGranth on 2 December 2026.", ""]
+ "question_id": "AQ-6f577c12508932d42cdb6274",
+ "slug": "joru-negation",
+ "short": "What ਜੋਰੁ ਨ denies",
+ "source": "Jap, pauri 33, read with pauris 31, 32, 34 and 37",
+ "lines": [
+  "ਜੋਰੁ ਨ ਮੰਗਣਿ ਦੇਣਿ ਨ ਜੋਰੁ ॥",
+  "ਜਿਸੁ ਹਥਿ ਜੋਰੁ ਕਰਿ ਵੇਖੈ ਸੋਇ ॥"
+ ],
+ "replace": [
+  [
+   "Status: provisional; no user approval claimed. ",
+   ""
   ],
-  "terms": [
-    {"g": "ਜਿਸੁ ਹਥਿ ਜੋਰੁ", "e": "in whose hand power is", "p": 4},
-    {"g": "ਮਨਿ ਸੋਰੁ", "e": "clamour in the mind", "p": 3},
-    {"g": "ਕਰਿ ਵੇਖੈ", "e": "having made, sees", "p": 4}
-  ],
-  "pages": [
-    {
-      "s": "Tension", "t": "A noun is negated; nobody is told to stop", "g": "ਜੋਰੁ ਨ",
-      "lede": "Six lines say ਜੋਰੁ ਨ. None of them is a command, and none of them says whose power it is.",
-      "prompt": "Read the six negative lines again. For each one ask: whose ਜੋਰੁ? Does the line itself say?",
-      "parts": [
-        {"md": "Primary text and reading anchor", "h2": "The whole pauri, read from its ending"}
-      ]
-    },
-    {
-      "s": "Grammar", "t": "What the negative attaches to", "g": "ਨ / ਨਹ",
-      "prompt": "ਆਖਣਿ ਜੋਰੁ stands without ਨ. Which of the two readings do you find stronger, and what would change your mind?",
-      "parts": [
-        {"md": "The grammatical distinction: negation of a noun, not a command to cease acting"},
-        {"grammar": [0, 1, 2]},
-        {"deep": "lines"}
-      ]
-    },
-    {
-      "s": "Domains", "t": "Six domains, one at a time", "g": "ਮੰਗਣਿ ਦੇਣਿ",
-      "prompt": "Which of the six domains is the one where you most readily assume the power is yours?",
-      "parts": [
-        {"verse": "Pauri 33", "lines": [1, 6]},
-        {"md": "Follow each domain rather than repeating a single slogan"},
-        {"figure": true},
-        {"grammar": [3, 4, 5], "h2": "Readings kept open in lines 4 to 6"}
-      ]
-    },
-    {
-      "s": "Possessor", "t": "Who has the power? The turn in line seven", "g": "ਜਿਸੁ ਹਥਿ",
-      "prompt": "The line does not name the one in whose hand power is. What do you lose, and what do you gain, when you supply a name?",
-      "parts": [
-        {"md": "Who has the power? The relative-correlative turn"},
-        {"voice": "all", "h2": "Who speaks, who acts"},
-        {"grammar": [6, 7], "h2": "Readings kept open in the last two lines"},
-        {"deep": "karivekhai"}
-      ]
-    },
-    {
-      "s": "Tests", "t": "Tests from the surrounding pauris", "g": "ਨਦਰੀ ਪਾਈਐ",
-      "lede": "Try each objection yourself before opening the study’s reply.",
-      "prompt": "Take the strong counter-reading seriously: that pauri 33 denies real human efficacy. Which line elsewhere in Jap do you think answers it best?",
-      "parts": [
-        {"md": "Contextual tests and strongest objections"},
-        {"objections": "all", "h2": "Three objections, in brief"},
-        {"misreads": "all"}
-      ]
-    },
-    {
-      "s": "Present", "t": "Present understanding: acting, capacity and authorship", "g": "ਕਰਿ ਵੇਖੈ ਸੋਇ",
-      "prompt": "",
-      "parts": [
-        {"resolve": [
-          {"md": "Present understanding and first-person application", "paras": [0, 0], "h2": "The present reading"}
-        ]},
-        {"deps": true, "h2": "How the lines lean on each other"},
-        {"md": "Living distinction: acting, capacity and authorship"},
-        {"md": "Present understanding and first-person application", "paras": [1, 2], "h2": "As a scribe"},
-        {"remaining": true},
-        {"notes": true},
-        {"status": true}
-      ]
-    }
+  [
+   " All eight lines were checked against the Ang 7 primary-text transcription at SriGranth on 2 December 2026.",
+   ""
   ]
+ ],
+ "terms": [
+  {
+   "g": "ਜਿਸੁ ਹਥਿ ਜੋਰੁ",
+   "e": "in whose hand power is",
+   "p": 4
+  },
+  {
+   "g": "ਮਨਿ ਸੋਰੁ",
+   "e": "clamour in the mind",
+   "p": 3
+  },
+  {
+   "g": "ਕਰਿ ਵੇਖੈ",
+   "e": "having made, sees",
+   "p": 4
+  }
+ ],
+ "pages": [
+  {
+   "s": "Tension",
+   "t": "A noun is negated; nobody is told to stop",
+   "g": "ਜੋਰੁ ਨ",
+   "lede": "Six lines say ਜੋਰੁ ਨ. None of them is a command, and none of them says whose power it is.",
+   "prompt": "Read the six negative lines again. For each one ask: whose ਜੋਰੁ? Does the line itself say?",
+   "parts": [
+    {
+     "md": "Primary text and reading anchor",
+     "h2": "The whole pauri, read from its ending"
+    }
+   ]
+  },
+  {
+   "s": "Grammar",
+   "t": "What the negative attaches to",
+   "g": "ਨ / ਨਹ",
+   "prompt": "ਆਖਣਿ ਜੋਰੁ stands without ਨ. Which of the two readings do you find stronger, and what would change your mind?",
+   "parts": [
+    {
+     "md": "The grammatical distinction: negation of a noun, not a command to cease acting"
+    },
+    {
+     "grammar": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "deep": "lines"
+    }
+   ]
+  },
+  {
+   "s": "Domains",
+   "t": "Six domains, one at a time",
+   "g": "ਮੰਗਣਿ ਦੇਣਿ",
+   "prompt": "Which of the six domains is the one where you most readily assume the power is yours?",
+   "parts": [
+    {
+     "walk": {
+      "verse": "Pauri 33",
+      "lines": [
+       1,
+       6
+      ],
+      "by": "line",
+      "title": "Six lines, six places where power is looked for",
+      "steps": [
+       {
+        "k": "Speech, silence",
+        "ln": 1,
+        "hl": [
+         "ਆਖਣਿ",
+         "ਚੁਪੈ"
+        ],
+        "t": "I may speak or keep quiet. Neither shows that the power is mine to hold at will. The line is not a verdict against language."
+       },
+       {
+        "k": "Asking, giving",
+        "ln": 2,
+        "hl": [
+         "ਮੰਗਣਿ",
+         "ਦੇਣਿ"
+        ],
+        "t": "The one who asks cannot compel the receiving. The one who gives did not make the means of giving. The two roles differ, and neither is an exception."
+       },
+       {
+        "k": "Living, dying",
+        "ln": 3,
+        "hl": [
+         "ਜੀਵਣਿ",
+         "ਮਰਣਿ"
+        ],
+        "t": "I take part in keeping life going and cannot command its whole course. Care and treatment are not made pointless by that."
+       },
+       {
+        "k": "Rule, wealth",
+        "ln": 4,
+        "hl": [
+         "ਰਾਜਿ",
+         "ਮਾਲਿ",
+         "ਮਨਿ",
+         "ਸੋਰੁ"
+        ],
+        "t": "Rule and wealth can be there without their holder being their source. ਮਨਿ ਸੋਰੁ, the clamour in the mind, turns the line inward."
+       },
+       {
+        "k": "Knowing",
+        "ln": 5,
+        "hl": [
+         "ਸੁਰਤੀ",
+         "ਗਿਆਨਿ",
+         "ਵੀਚਾਰਿ"
+        ],
+        "t": "Attention, knowledge and reflection come under the same question. Even “I understand the limit of my power” can be made into a possession."
+       },
+       {
+        "k": "Method",
+        "ln": 6,
+        "hl": [
+         "ਜੁਗਤੀ",
+         "ਛੁਟੈ",
+         "ਸੰਸਾਰੁ"
+        ],
+        "t": "Release itself cannot be commanded by a method. Practice is not made useless. Its working is kept apart from a right to the result."
+       }
+      ]
+     }
+    },
+    {
+     "md": "Follow each domain rather than repeating a single slogan"
+    },
+    {
+     "figure": true
+    },
+    {
+     "grammar": [
+      3,
+      4,
+      5
+     ],
+     "h2": "Readings kept open in lines 4 to 6"
+    }
+   ]
+  },
+  {
+   "s": "Possessor",
+   "t": "Who has the power? The turn in line seven",
+   "g": "ਜਿਸੁ ਹਥਿ",
+   "prompt": "The line does not name the one in whose hand power is. What do you lose, and what do you gain, when you supply a name?",
+   "parts": [
+    {
+     "walk": {
+      "verse": "Pauri 33",
+      "lines": [
+       7,
+       8
+      ],
+      "h2": "Who has the power? The relative-correlative turn",
+      "title": "Line 7, a word at a time",
+      "steps": [
+       {
+        "k": "ਜਿਸੁ",
+        "ln": 7,
+        "hl": [
+         "ਜਿਸੁ"
+        ],
+        "t": "Whose. A relative word: it opens a clause and waits for its answer later in the line."
+       },
+       {
+        "k": "ਹਥਿ",
+        "ln": 7,
+        "hl": [
+         "ਹਥਿ"
+        ],
+        "t": "In the hand. The line gives power a place where it is held."
+       },
+       {
+        "k": "ਜੋਰੁ",
+        "ln": 7,
+        "hl": [
+         "ਜੋਰੁ"
+        ],
+        "t": "The same noun as in the six lines above, now with no negative beside it."
+       },
+       {
+        "k": "ਕਰਿ ਵੇਖੈ",
+        "ln": 7,
+        "hl": [
+         "ਕਰਿ",
+         "ਵੇਖੈ"
+        ],
+        "t": "Having done, sees. ਕਰਿ most likely leans on ਵੇਖੈ, a verb said of a third person. It is not an order given to the reader."
+       },
+       {
+        "k": "ਸੋਇ",
+        "ln": 7,
+        "hl": [
+         "ਸੋਇ"
+        ],
+        "t": "That one. It answers ਜਿਸੁ. The line itself gives no name. Jap’s ਕਰਤਾ ਪੁਰਖੁ and ਸਿਰਜਣਹਾਰੁ support reading the One here, as an inference from the wider text."
+       },
+       {
+        "k": "ਨ ਕੋਇ",
+        "ln": 8,
+        "hl": [
+         "ਉਤਮੁ",
+         "ਨੀਚੁ",
+         "ਨ",
+         "ਕੋਇ"
+        ],
+        "t": "No one high, no one low. With power placed in that hand, no person ranks above another by holding it."
+       }
+      ]
+     }
+    },
+    {
+     "md": "Who has the power? The relative-correlative turn",
+     "paras": [
+      1,
+      2
+     ],
+     "notitle": true
+    },
+    {
+     "md": "Who has the power? The relative-correlative turn",
+     "paras": [
+      0,
+      0
+     ],
+     "skip": true
+    },
+    {
+     "voice": "all",
+     "h2": "Who speaks, who acts"
+    },
+    {
+     "grammar": [
+      6,
+      7
+     ],
+     "h2": "Readings kept open in the last two lines"
+    },
+    {
+     "deep": "karivekhai"
+    }
+   ]
+  },
+  {
+   "s": "Tests",
+   "t": "Tests from the surrounding pauris",
+   "g": "ਨਦਰੀ ਪਾਈਐ",
+   "lede": "Try each objection yourself before opening the study’s reply.",
+   "prompt": "Take the strong counter-reading seriously: that pauri 33 denies real human efficacy. Which line elsewhere in Jap do you think answers it best?",
+   "parts": [
+    {
+     "md": "Contextual tests and strongest objections"
+    },
+    {
+     "map": {
+      "h2": "Where the tests come from",
+      "title": "Jap, pauri by pauri",
+      "intro": "The study tests its reading of pauri 33 against lines elsewhere in Jap. Touch a marked square, or a line in the list, to see where it sits.",
+      "sets": [
+       {
+        "k": "lines the reading is tested against"
+       },
+       {
+        "k": "the one who does and sees"
+       }
+      ],
+      "marks": [
+       {
+        "at": 19,
+        "set": 0,
+        "g": "ਅਖਰੀ ਲਿਖਣੁ ਬੋਲਣੁ ਬਾਣਿ",
+        "t": "writing and speaking are kept"
+       },
+       {
+        "at": 32,
+        "set": 0,
+        "g": "ਨਦਰੀ ਪਾਈਐ",
+        "t": "the pauri just before: what is sought is received"
+       },
+       {
+        "at": 34,
+        "set": 0,
+        "g": "ਕਰਮੀ ਕਰਮੀ ਹੋਇ ਵੀਚਾਰੁ",
+        "t": "the pauri just after: conduct is weighed"
+       },
+       {
+        "at": 37,
+        "set": 0,
+        "g": "ਕਰਮ ਖੰਡ ਕੀ ਬਾਣੀ ਜੋਰੁ",
+        "t": "strength is named"
+       },
+       {
+        "at": 38,
+        "set": 0,
+        "g": "ਜਿਨ ਕਉ ਨਦਰਿ ਕਰਮੁ ਤਿਨ ਕਾਰ",
+        "t": "work stays"
+       },
+       {
+        "at": "s2",
+        "set": 0,
+        "g": "ਗਏ ਮਸਕਤਿ ਘਾਲਿ",
+        "t": "labour is named"
+       },
+       {
+        "at": 31,
+        "set": 1,
+        "g": "ਕਰਿ ਕਰਿ ਵੇਖੈ ਸਿਰਜਣਹਾਰੁ",
+        "t": "the one who does and sees is named"
+       },
+       {
+        "at": 33,
+        "set": 1,
+        "g": "ਜਿਸੁ ਹਥਿ ਜੋਰੁ ਕਰਿ ਵੇਖੈ ਸੋਇ",
+        "t": "no name in the line"
+       },
+       {
+        "at": 37,
+        "set": 1,
+        "g": "ਕਰਿ ਕਰਿ ਵੇਖੈ ਨਦਰਿ ਨਿਹਾਲ",
+        "t": "the line before it names ਨਿਰੰਕਾਰੁ"
+       }
+      ]
+     }
+    },
+    {
+     "objections": "all",
+     "h2": "Three objections, in brief"
+    },
+    {
+     "misreads": "all"
+    }
+   ]
+  },
+  {
+   "s": "Present",
+   "t": "Present understanding: acting, capacity and authorship",
+   "g": "ਕਰਿ ਵੇਖੈ ਸੋਇ",
+   "prompt": "",
+   "parts": [
+    {
+     "resolve": [
+      {
+       "md": "Present understanding and first-person application",
+       "paras": [
+        0,
+        0
+       ],
+       "h2": "The present reading"
+      }
+     ]
+    },
+    {
+     "deps": true,
+     "h2": "How the lines lean on each other"
+    },
+    {
+     "md": "Living distinction: acting, capacity and authorship"
+    },
+    {
+     "examples": {
+      "title": "Two pictures the study itself uses",
+      "items": [
+       {
+        "pic": "pen",
+        "h": "A scribe guiding a pen",
+        "t": "A scribe can guide a pen without having made their own sight, hand, ink or paper, or the Sabad being written. The writing is real and it calls for care. The claim to be the whole source of the event is too large.",
+        "stops": "The study calls this its own illustration. It is not a verse, and it is not a proof that everything is fixed beforehand."
+       },
+       {
+        "pic": "string",
+        "h": "A musician playing one note",
+        "t": "The act can be pointed to: this player, this note. It also rests on abilities and conditions the player did not make alone. The note is real, and it is not proof of sole ownership.",
+        "stops": "A listener could list a musician’s conditions: the instrument, the teacher, the air. Line 7 lists none. It says ਜਿਸੁ ਹਥਿ ਜੋਰੁ, in whose hand the power is, and leaves that one unnamed in the line."
+       }
+      ]
+     }
+    },
+    {
+     "md": "Present understanding and first-person application",
+     "paras": [
+      1,
+      2
+     ],
+     "h2": "As a scribe"
+    },
+    {
+     "remaining": true
+    },
+    {
+     "notes": true
+    },
+    {
+     "status": true
+    }
+   ]
+  }
+ ]
 }

@@ -1,86 +1,429 @@
 {
-  "question_id": "AQ-02ec3f90fe1127f85a82d124",
-  "slug": "near-karmi",
-  "short": "Near and far: by conduct?",
-  "source": "Jap, closing salok, tested against Dhanaasaree Mahala 5 (Ang 680) and pauris 2, 34 and 38",
-  "lines": ["ਜਾਨਤ ਦੂਰਿ ਤੁਮਹਿ ਪ੍ਰਭ ਨੇਰਿ ॥"],
-  "replace": [
-    [" Source: https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=8&g=1&h=0&k=0&p=0&r=0&t=0", ""],
-    ["Ang 680; source: https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=680&g=1&h=0&k=0&p=0&r=0&t=0", "Ang 680"],
-    [" No user acceptance is asserted.", ""]
+ "question_id": "AQ-02ec3f90fe1127f85a82d124",
+ "slug": "near-karmi",
+ "short": "Near and far: by conduct?",
+ "source": "Jap, closing salok, tested against Dhanaasaree Mahala 5 (Ang 680) and pauris 2, 34 and 38",
+ "lines": [
+  "ਜਾਨਤ ਦੂਰਿ ਤੁਮਹਿ ਪ੍ਰਭ ਨੇਰਿ ॥"
+ ],
+ "replace": [
+  [
+   " Source: https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=8&g=1&h=0&k=0&p=0&r=0&t=0",
+   ""
   ],
-  "terms": [
-    {"g": "ਕਰਮੀ", "e": "in the salok: each one’s own conduct, brought into account", "p": 2},
-    {"g": "ਜਾਨਤ ਦੂਰਿ", "e": "taking the One to be far", "p": 3},
-    {"g": "ਪ੍ਰਭ ਨੇਰਿ", "e": "the One, near", "p": 3}
+  [
+   "Ang 680; source: https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=680&g=1&h=0&k=0&p=0&r=0&t=0",
+   "Ang 680"
   ],
-  "pages": [
-    {
-      "s": "Tension", "t": "By conduct, or by something else?", "g": "ਕਰਮੀ ਆਪੋ ਆਪਣੀ",
-      "lede": "The salok sets near and far beside ਕਰਮੀ. Is conduct the whole of the distinction, and what in Gurbani itself could settle it?",
-      "prompt": "The question asks for a test from Gurbani. Before reading on: what kind of line, if you found it, would count as evidence one way or the other?",
-      "parts": [
-        {"lead": true, "paras": [0, 0], "skip": true},
-        {"md": "Read the complete salok first"}
-      ]
-    },
-    {
-      "s": "Conduct", "t": "What ਕਰਮੀ establishes, and what it does not", "g": "ਕਰਮੀ",
-      "prompt": "“In accordance with conduct” and “produced by conduct alone” are different claims. Which does the line make, and which do people usually hear?",
-      "parts": [
-        {"verse": "Closing salok", "lines": [4, 5], "hl": ["ਚੰਗਿਆਈਆ", "ਬੁਰਿਆਈਆ", "ਕਰਮੀ"]},
-        {"md": "What exactly does ਕਰਮੀ establish?"},
-        {"grammar": [0, 1], "h2": "Readings kept open"}
-      ]
-    },
-    {
-      "s": "Test", "t": "A test from Gurbani: ਜਾਨਤ ਦੂਰਿ ਤੁਮਹਿ ਪ੍ਰਭ ਨੇਰਿ", "g": "ਜਾਨਤ ਦੂਰਿ",
-      "prompt": "In this sabad a person takes the One to be far, and the One is near. Does that show every ਦੂਰਿ in Gurbani is a mistake of perception? What does the study say it shows, and what does it say it does not?",
-      "parts": [
-        {"md": "Gurbani's own test: the Rahao of Dhanaasaree M5", "h2": "The Rahao of Dhanaasaree Mahala 5"},
-        {"grammar": [2], "h2": "The reading of the Rahao line"},
-        {"deep": "rahao"}
-      ]
-    },
-    {
-      "s": "Jap", "t": "The check inside Jap: pauris 34, 38 and 2", "g": "ਕਰਮੀ ਕਰਮੀ ਹੋਇ ਵੀਚਾਰੁ",
-      "prompt": "Pauri 38 puts ਨਦਰਿ ਕਰਮੁ and ਕਾਰ in one sentence and does not say which comes first. How does that guard the reading of ਕਰਮੀ in the salok?",
-      "parts": [
-        {"facing": [
-          {"verse": "Pauri 34", "lines": [6, 9], "h": "Pauri 34", "hl": ["ਕਰਮੀ", "ਦਰਬਾਰੁ", "ਪਰਵਾਣੁ", "ਨਦਰੀ", "ਕਰਮਿ"]},
-          {"verse": "Pauri 38", "lines": [6, 7], "h": "Pauri 38", "hl": ["ਨਦਰਿ", "ਕਰਮੁ", "ਕਾਰ"]},
-          {"verse": "Pauri 2", "lines": [5, 6], "h": "Pauri 2", "hl": ["ਅੰਦਰਿ", "ਬਾਹਰਿ", "ਬੁਝੈ"]}
-        ]},
-        {"md": "The internal check: pauri 34 and pauri 38", "h2": "The internal check"},
-        {"voice": "all", "h2": "Who speaks, and who acts, in each passage"}
-      ]
-    },
-    {
-      "s": "Readings", "t": "Four readings, and what would decide between them", "g": "ਨੇੜੈ / ਦੂਰਿ",
-      "prompt": "Readings B and C are both strongly supported. Describe one thing you might find in a complete sabad that would favour C over B.",
-      "parts": [
-        {"md": "Competing readings and what evidence would decide them", "h2": "The four readings"},
-        {"md": "Living glossary, guards and scribing", "paras": [1, 1], "h2": "Three objections"},
-        {"misreads": "all"}
-      ]
-    },
-    {
-      "s": "Present", "t": "Present understanding: a relation under examination", "g": "ਹਦੂਰਿ",
-      "prompt": "",
-      "parts": [
-        {"resolve": [
-          {"lead": true, "paras": [1, 1], "since": "The salok most strongly supports", "h2": "The proposal"},
-          {"md": "Present understanding", "h2": "The present reading"}
-        ]},
-        {"figure": true},
-        {"glossary": "all"},
-        {"md": "Living glossary, guards and scribing", "paras": [0, 0], "skip": true},
-        {"md": "Living glossary, guards and scribing", "paras": [2, 3], "h2": "As a scribe"},
-        {"deps": true, "h2": "How the passages lean on each other"},
-        {"remaining": true},
-        {"notes": true},
-        {"status": true}
-      ]
-    }
+  [
+   " No user acceptance is asserted.",
+   ""
   ]
+ ],
+ "terms": [
+  {
+   "g": "ਕਰਮੀ",
+   "e": "in the salok: each one’s own conduct, brought into account",
+   "p": 2
+  },
+  {
+   "g": "ਜਾਨਤ ਦੂਰਿ",
+   "e": "taking the One to be far",
+   "p": 3
+  },
+  {
+   "g": "ਪ੍ਰਭ ਨੇਰਿ",
+   "e": "the One, near",
+   "p": 3
+  }
+ ],
+ "pages": [
+  {
+   "s": "Tension",
+   "t": "By conduct, or by something else?",
+   "g": "ਕਰਮੀ ਆਪੋ ਆਪਣੀ",
+   "lede": "The salok sets near and far beside ਕਰਮੀ. Is conduct the whole of the distinction, and what in Gurbani itself could settle it?",
+   "prompt": "The question asks for a test from Gurbani. Before reading on: what kind of line, if you found it, would count as evidence one way or the other?",
+   "parts": [
+    {
+     "lead": true,
+     "paras": [
+      0,
+      0
+     ],
+     "skip": true
+    },
+    {
+     "md": "Read the complete salok first"
+    }
+   ]
+  },
+  {
+   "s": "Conduct",
+   "t": "What ਕਰਮੀ establishes, and what it does not",
+   "g": "ਕਰਮੀ",
+   "prompt": "“In accordance with conduct” and “produced by conduct alone” are different claims. Which does the line make, and which do people usually hear?",
+   "parts": [
+    {
+     "verse": "Closing salok",
+     "lines": [
+      4,
+      5
+     ],
+     "hl": [
+      "ਚੰਗਿਆਈਆ",
+      "ਬੁਰਿਆਈਆ",
+      "ਕਰਮੀ"
+     ]
+    },
+    {
+     "md": "What exactly does ਕਰਮੀ establish?"
+    },
+    {
+     "grammar": [
+      0,
+      1
+     ],
+     "h2": "Readings kept open"
+    }
+   ]
+  },
+  {
+   "s": "Test",
+   "t": "A test from Gurbani: ਜਾਨਤ ਦੂਰਿ ਤੁਮਹਿ ਪ੍ਰਭ ਨੇਰਿ",
+   "g": "ਜਾਨਤ ਦੂਰਿ",
+   "prompt": "In this sabad a person takes the One to be far, and the One is near. Does that show every ਦੂਰਿ in Gurbani is a mistake of perception? What does the study say it shows, and what does it say it does not?",
+   "parts": [
+    {
+     "walk": {
+      "verse": "Complete sabad",
+      "lines": [
+       2,
+       7
+      ],
+      "by": "line",
+      "h2": "The Rahao of Dhanaasaree Mahala 5",
+      "title": "The sabad, line by line",
+      "steps": [
+       {
+        "k": "Deceiving",
+        "ln": 2,
+        "hl": [
+         "ਡਹਕਾਵੈ",
+         "ਅੰਤਰਜਾਮੀ",
+         "ਜਾਨੈ"
+        ],
+        "t": "A person takes pains to deceive other people. That one, the knower of what is within, knows."
+       },
+       {
+        "k": "Denying",
+        "ln": 3,
+        "hl": [
+         "ਪਾਪ",
+         "ਮੂਕਰਿ",
+         "ਭੇਖ"
+        ],
+        "t": "Does wrong and then denies it, and puts on an outward guise. The first verse is about conduct: deceit, denial and dress."
+       },
+       {
+        "k": "Rahao",
+        "ln": 4,
+        "hl": [
+         "ਜਾਨਤ",
+         "ਦੂਰਿ",
+         "ਨੇਰਿ"
+        ],
+        "t": "The centre of the sabad, and the voice turns to speak to the One directly: they take you to be far, and you, ਪ੍ਰਭ, are near. Nothing in the line moves. The ‘far’ is in the person’s taking."
+       },
+       {
+        "k": "Looking about",
+        "ln": 5,
+        "hl": [
+         "ਤਾਕੈ",
+         "ਪੇਖੈ",
+         "ਲੋਭੀ"
+        ],
+        "t": "The second Rahao line turns to the greedy one, who looks there, and there, and comes round again."
+       },
+       {
+        "k": "Until",
+        "ln": 6,
+        "hl": [
+         "ਜਬ",
+         "ਤਬ",
+         "ਭਰਮਾ",
+         "ਮੁਕਤੁ"
+        ],
+        "t": "As long as the mind’s ਭਰਮਾ is not broken, no one is free. The sabad sets the mistaken ‘far’ beside this, and beside the conduct of the first verse."
+       },
+       {
+        "k": "The close",
+        "ln": 7,
+        "hl": [
+         "ਦਇਆਲ",
+         "ਸੁਆਮੀ",
+         "ਸੰਤੁ",
+         "ਭਗਤੁ"
+        ],
+        "t": "The sabad ends with ਦਇਆਲ ਸੁਆਮੀ, the merciful Master, and ਸੰਤੁ ਭਗਤੁ ਜਨੁ ਸੋਈ. The study notes that conduct, misrecognition and mercy are all kept in view together."
+       }
+      ]
+     }
+    },
+    {
+     "md": "Gurbani's own test: the Rahao of Dhanaasaree M5",
+     "paras": [
+      2,
+      3
+     ],
+     "notitle": true
+    },
+    {
+     "md": "Gurbani's own test: the Rahao of Dhanaasaree M5",
+     "paras": [
+      0,
+      1
+     ],
+     "skip": true
+    },
+    {
+     "grammar": [
+      2
+     ],
+     "h2": "The reading of the Rahao line"
+    },
+    {
+     "deep": "rahao"
+    }
+   ]
+  },
+  {
+   "s": "Jap",
+   "t": "The check inside Jap: pauris 34, 38 and 2",
+   "g": "ਕਰਮੀ ਕਰਮੀ ਹੋਇ ਵੀਚਾਰੁ",
+   "prompt": "Pauri 38 puts ਨਦਰਿ ਕਰਮੁ and ਕਾਰ in one sentence and does not say which comes first. How does that guard the reading of ਕਰਮੀ in the salok?",
+   "parts": [
+    {
+     "facing": [
+      {
+       "verse": "Pauri 34",
+       "lines": [
+        6,
+        9
+       ],
+       "h": "Pauri 34",
+       "hl": [
+        "ਕਰਮੀ",
+        "ਦਰਬਾਰੁ",
+        "ਪਰਵਾਣੁ",
+        "ਨਦਰੀ",
+        "ਕਰਮਿ"
+       ]
+      },
+      {
+       "verse": "Pauri 38",
+       "lines": [
+        6,
+        7
+       ],
+       "h": "Pauri 38",
+       "hl": [
+        "ਨਦਰਿ",
+        "ਕਰਮੁ",
+        "ਕਾਰ"
+       ]
+      },
+      {
+       "verse": "Pauri 2",
+       "lines": [
+        5,
+        6
+       ],
+       "h": "Pauri 2",
+       "hl": [
+        "ਅੰਦਰਿ",
+        "ਬਾਹਰਿ",
+        "ਬੁਝੈ"
+       ]
+      }
+     ]
+    },
+    {
+     "md": "The internal check: pauri 34 and pauri 38",
+     "h2": "The internal check"
+    },
+    {
+     "voice": "all",
+     "h2": "Who speaks, and who acts, in each passage"
+    }
+   ]
+  },
+  {
+   "s": "Readings",
+   "t": "Four readings, and what would decide between them",
+   "g": "ਨੇੜੈ / ਦੂਰਿ",
+   "prompt": "Readings B and C are both strongly supported. Describe one thing you might find in a complete sabad that would favour C over B.",
+   "parts": [
+    {
+     "walk": {
+      "verse": "Closing salok",
+      "lines": [
+       4,
+       7
+      ],
+      "mode": "readings",
+      "h2": "The four readings",
+      "title": "Four ways of taking near and far",
+      "intro": "Choose a reading to see which words it leans on. The study’s own account of each follows below.",
+      "steps": [
+       {
+        "k": "A. How it feels",
+        "ln": 5,
+        "hl": [
+         "ਨੇੜੈ",
+         "ਦੂਰਿ"
+        ],
+        "t": "Near and far are only how each person feels. Against it: the salok has no verb of seeming or seeing, and it sets the two words inside an examination of conduct. The sabad on Ang 680 shows such a feeling exists. It is not enough for this line."
+       },
+       {
+        "k": "B. By conduct",
+        "ln": [
+         4,
+         5
+        ],
+        "hl": [
+         "ਚੰਗਿਆਈਆ",
+         "ਬੁਰਿਆਈਆ",
+         "ਕਰਮੀ",
+         "ਆਪੋ",
+         "ਆਪਣੀ"
+        ],
+        "t": "A difference between people, in keeping with each one’s own conduct. Strongly supported by these two lines together and by pauri 34. Its risk is turning Naam, favour and acceptance into a moral score."
+       },
+       {
+        "k": "C. Accepted",
+        "ln": [
+         4,
+         7
+        ],
+        "hl": [
+         "ਹਦੂਰਿ",
+         "ਮੁਖ",
+         "ਉਜਲੇ"
+        ],
+        "t": "Standing in the presence, as accepted or not. Also strongly supported: ਹਦੂਰਿ, the bright faces, and the accepted ones of pauri 34. It may go together with B, not against it."
+       },
+       {
+        "k": "D. Two places",
+        "ln": [
+         5,
+         6
+        ],
+        "hl": [
+         "ਨੇੜੈ",
+         "ਦੂਰਿ",
+         "ਗਏ"
+        ],
+        "t": "Two separate places, or fixed ranks after death. The words can carry place, and ਗਏ, went, should not be explained away. But the line names no destination, and Ang 680 shows that ‘far’ need not be about place."
+       }
+      ]
+     }
+    },
+    {
+     "md": "Competing readings and what evidence would decide them",
+     "notitle": true
+    },
+    {
+     "md": "Living glossary, guards and scribing",
+     "paras": [
+      1,
+      1
+     ],
+     "h2": "Three objections"
+    },
+    {
+     "misreads": "all"
+    }
+   ]
+  },
+  {
+   "s": "Present",
+   "t": "Present understanding: a relation under examination",
+   "g": "ਹਦੂਰਿ",
+   "prompt": "",
+   "parts": [
+    {
+     "resolve": [
+      {
+       "lead": true,
+       "paras": [
+        1,
+        1
+       ],
+       "since": "The salok most strongly supports",
+       "h2": "The proposal"
+      },
+      {
+       "md": "Present understanding",
+       "h2": "The present reading"
+      }
+     ]
+    },
+    {
+     "figure": true
+    },
+    {
+     "examples": {
+      "title": "Two everyday pictures for near, far and being weighed",
+      "items": [
+       {
+        "pic": "glasses",
+        "h": "Looking for the glasses you are wearing",
+        "t": "You search the house for glasses that are on your face. They were never far. Your taking them to be far was the whole of the distance. The Rahao on Ang 680 has this shape: ਜਾਨਤ ਦੂਰਿ, they take you to be far, and ਪ੍ਰਭ ਨੇਰਿ, you are near.",
+        "stops": "Losing your glasses is an innocent slip. In the sabad the mistaken ‘far’ comes with deceit and denial. And the salok has no word for ‘taking’ at all. It says some near, some far, beside conduct."
+       },
+       {
+        "pic": "scale",
+        "h": "Marking your own paper",
+        "t": "A student who marks their own paper can give it any mark they like. The mark means something only when someone else reads the paper. In the salok conduct is read out, ਵਾਚੈ ਧਰਮੁ ਹਦੂਰਿ, and pauri 34 says raw and ripe are told apart there, not by oneself.",
+        "stops": "An examiner gives a number. The salok gives no scale and no count, and the study says conduct is not a price. Pauris 34 and 38 keep ਨਦਰਿ beside the weighing, a regard that no one awards to themselves."
+       }
+      ]
+     }
+    },
+    {
+     "glossary": "all"
+    },
+    {
+     "md": "Living glossary, guards and scribing",
+     "paras": [
+      0,
+      0
+     ],
+     "skip": true
+    },
+    {
+     "md": "Living glossary, guards and scribing",
+     "paras": [
+      2,
+      3
+     ],
+     "h2": "As a scribe"
+    },
+    {
+     "deps": true,
+     "h2": "How the passages lean on each other"
+    },
+    {
+     "remaining": true
+    },
+    {
+     "notes": true
+    },
+    {
+     "status": true
+    }
+   ]
+  }
+ ]
 }

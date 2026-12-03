@@ -1,95 +1,326 @@
 {
-  "question_id": "AQ-399f3b1e15a22f09eb36eebf",
-  "slug": "near-far",
-  "short": "Who is near, who is far",
-  "source": "Jap, closing salok, read with pauris 2, 3, 30 and 34",
-  "lines": ["ਕਰਮੀ ਆਪੋ ਆਪਣੀ ਕੇ ਨੇੜੈ ਕੇ ਦੂਰਿ ॥"],
-  "replace": [
-    ["The next queued question examines", "The next follow-up examines"]
-  ],
-  "unused": ["Comparison and provenance"],
-  "checked_lines": [
-    {"text": "ਕੇਤੇ ਬਰਮੇ ਘਾੜਤਿ ਘੜੀਅਹਿ ਰੂਪ ਰੰਗ ਕੇ ਵੇਸ ॥", "ang": 7, "checked": "srigranth.org, 2026-12-02"}
-  ],
-  "terms": [
-    {"g": "ਕੇ", "e": "in the salok: some, others; people, not “of”", "p": 2},
-    {"g": "ਨੇੜੈ", "e": "near: a standing said of people, with no verb of seeing", "p": 3},
-    {"g": "ਹਦੂਰਿ", "e": "before, in presence: where conduct is read", "p": 4}
-  ],
-  "pages": [
-    {
-      "s": "Tension", "t": "Near to what? Far from what?", "g": "ਕੇ ਨੇੜੈ ਕੇ ਦੂਰਿ",
-      "lede": "The line has no verb, and it does not say what anyone is near to or far from.",
-      "prompt": "Before reading on: put ਕਰਮੀ ਆਪੋ ਆਪਣੀ ਕੇ ਨੇੜੈ ਕੇ ਦੂਰਿ into your own words. Then mark every word you had to add.",
-      "parts": [
-        {"md": "Textual unit and pivot", "h2": "The salok, read from its ending"}
-      ]
-    },
-    {
-      "s": "Who", "t": "Two small clauses: who are ਕੇ and ਕੇ?", "g": "ਕੇ … ਕੇ",
-      "prompt": "In ਤਿਨ ਕੇ ਨਾਮ the word ਕੇ means “of”. Here the study reads it as “some”. What in the line makes “of” hard to fit?",
-      "parts": [
-        {"verse": "Closing salok", "lines": [5, 5], "hl": ["ਕੇ"]},
-        {"md": "The sentence has two small parallel clauses", "paras": [0, 1]},
-        {"grammar": [0], "h2": "The reading of ਕੇ"},
-        {"deep": "ke"}
-      ]
-    },
-    {
-      "s": "Near, far", "t": "ਨੇੜੈ and ਦੂਰਿ are said of people, and nobody is said to see", "g": "ਨੇੜੈ / ਦੂਰਿ",
-      "prompt": "Pauri 3 has ਜਾਪੈ, ਦਿਸੈ and ਵੇਖੈ. The salok’s line has none of them. What changes when you stop reading “near” as “feels near”?",
-      "parts": [
-        {"md": "The sentence has two small parallel clauses", "paras": [2, 3], "h2": "What the two words do, and what frames them"},
-        {"grammar": [1, 2], "h2": "Readings kept open"},
-        {"facing": [
-          {"verse": "Pauri 3, first portion", "lines": [7, 7], "h": "Pauri 3: a singer reports", "hl": ["ਜਾਪੈ", "ਦਿਸੈ"]},
-          {"verse": "Pauri 3, conclusion", "lines": [1, 1], "h": "Pauri 3: the next line", "hl": ["ਵੇਖੈ"]},
-          {"verse": "Pauri 30", "lines": [4, 4], "h": "Pauri 30: the One sees", "hl": ["ਵੇਖੈ", "ਨਦਰਿ"]}
-        ], "h2": "Lines that do have a verb of seeing"},
-        {"md": "Do not import the observer from a different sentence", "notitle": true}
-      ]
-    },
-    {
-      "s": "Anchor", "t": "The unstated anchor: ਹਦੂਰਿ, and the court of pauri 34", "g": "ਹਦੂਰਿ",
-      "prompt": "The study allows two emphases: near to the One, or near in the frame of truthful acceptance. Do they come apart for you anywhere, or are they one thing said twice?",
-      "parts": [
-        {"md": "What is the unstated reference point?"},
-        {"grammar": [3], "h2": "The reading of the anchor"},
-        {"deep": "court"}
-      ]
-    },
-    {
-      "s": "Hukam", "t": "All within Hukam, and still some near, some far", "g": "ਹੁਕਮੈ ਅੰਦਰਿ",
-      "prompt": "“Inclusion does not mean that every relationship or action is identical.” Where have you seen inclusion used to wave a real difference away?",
-      "parts": [
-        {"verse": "Pauri 2", "lines": [5, 6], "hl": ["ਅੰਦਰਿ", "ਬਾਹਰਿ", "ਬੁਝੈ"]},
-        {"md": "Presence and differentiation within Hukam"},
-        {"md": "Objections and guards"},
-        {"misreads": "all", "h2": "Four guards, in brief"}
-      ]
-    },
-    {
-      "s": "Words", "t": "Four words, held apart", "g": "ਹਦੂਰਿ",
-      "prompt": "Each word comes with a picture from the scribe’s page. Which picture helps you most, and where does it stop fitting?",
-      "parts": [
-        {"md": "Living distinctions", "style": "words", "h2": "Words as they are used here"},
-        {"md": "Voice, agent and dependencies", "h2": "Who speaks, and who acts"}
-      ]
-    },
-    {
-      "s": "Present", "t": "Present understanding: people, set near and far, with the anchor unsaid", "g": "ਕੇ",
-      "prompt": "",
-      "parts": [
-        {"resolve": [
-          {"md": "Present understanding", "h2": "The present reading"}
-        ]},
-        {"figure": true},
-        {"md": "First-person scribing reflection", "h2": "As a scribe"},
-        {"remaining": true},
-        {"md": "Remaining inquiry", "notitle": true},
-        {"notes": true},
-        {"status": true}
-      ]
-    }
+ "question_id": "AQ-399f3b1e15a22f09eb36eebf",
+ "slug": "near-far",
+ "short": "Who is near, who is far",
+ "source": "Jap, closing salok, read with pauris 2, 3, 30 and 34",
+ "lines": [
+  "ਕਰਮੀ ਆਪੋ ਆਪਣੀ ਕੇ ਨੇੜੈ ਕੇ ਦੂਰਿ ॥"
+ ],
+ "replace": [
+  [
+   "The next queued question examines",
+   "The next follow-up examines"
   ]
+ ],
+ "unused": [
+  "Comparison and provenance"
+ ],
+ "checked_lines": [
+  {
+   "text": "ਕੇਤੇ ਬਰਮੇ ਘਾੜਤਿ ਘੜੀਅਹਿ ਰੂਪ ਰੰਗ ਕੇ ਵੇਸ ॥",
+   "ang": 7,
+   "checked": "srigranth.org, 2026-12-02"
+  }
+ ],
+ "terms": [
+  {
+   "g": "ਕੇ",
+   "e": "in the salok: some, others; people, not “of”",
+   "p": 2
+  },
+  {
+   "g": "ਨੇੜੈ",
+   "e": "near: a standing said of people, with no verb of seeing",
+   "p": 3
+  },
+  {
+   "g": "ਹਦੂਰਿ",
+   "e": "before, in presence: where conduct is read",
+   "p": 4
+  }
+ ],
+ "pages": [
+  {
+   "s": "Tension",
+   "t": "Near to what? Far from what?",
+   "g": "ਕੇ ਨੇੜੈ ਕੇ ਦੂਰਿ",
+   "lede": "The line has no verb, and it does not say what anyone is near to or far from.",
+   "prompt": "Before reading on: put ਕਰਮੀ ਆਪੋ ਆਪਣੀ ਕੇ ਨੇੜੈ ਕੇ ਦੂਰਿ into your own words. Then mark every word you had to add.",
+   "parts": [
+    {
+     "md": "Textual unit and pivot",
+     "h2": "The salok, read from its ending"
+    }
+   ]
+  },
+  {
+   "s": "Who",
+   "t": "Two small clauses: who are ਕੇ and ਕੇ?",
+   "g": "ਕੇ … ਕੇ",
+   "prompt": "In ਤਿਨ ਕੇ ਨਾਮ the word ਕੇ means “of”. Here the study reads it as “some”. What in the line makes “of” hard to fit?",
+   "parts": [
+    {
+     "walk": {
+      "verse": "Closing salok",
+      "lines": [
+       4,
+       5
+      ],
+      "title": "The line, and the line before it",
+      "steps": [
+       {
+        "k": "The line before",
+        "ln": 4,
+        "hl": [
+         "ਚੰਗਿਆਈਆ",
+         "ਬੁਰਿਆਈਆ",
+         "ਵਾਚੈ"
+        ],
+        "t": "The line before says good deeds and bad are read out. It supplies the people the next line speaks of: those whose conduct is examined."
+       },
+       {
+        "k": "ਕਰਮੀ ਆਪੋ ਆਪਣੀ",
+        "ln": 5,
+        "hl": [
+         "ਕਰਮੀ",
+         "ਆਪੋ",
+         "ਆਪਣੀ"
+        ],
+        "t": "The frame for the two halves that follow: by conduct, each one’s own."
+       },
+       {
+        "k": "ਕੇ … ਕੇ",
+        "ln": 5,
+        "hl": [
+         "ਕੇ"
+        ],
+        "t": "The same small word twice, in the same position, just before each of the two opposites. Here it stands for people: some, others. It is not the ‘of’ in ਤਿਨ ਕੇ ਨਾਮ, and it does not ask how many."
+       },
+       {
+        "k": "ਨੇੜੈ",
+        "ln": 5,
+        "hl": [
+         "ਨੇੜੈ"
+        ],
+        "t": "Near. One of two opposite words, each with its own ਕੇ in front."
+       },
+       {
+        "k": "ਦੂਰਿ",
+        "ln": 5,
+        "hl": [
+         "ਦੂਰਿ"
+        ],
+        "t": "Far. Neither half has a verb, and neither says near to what or far from what. An ‘are’ can be supplied when explaining the line. ‘From God’ cannot be written into it."
+       }
+      ]
+     }
+    },
+    {
+     "md": "The sentence has two small parallel clauses",
+     "paras": [
+      0,
+      1
+     ]
+    },
+    {
+     "grammar": [
+      0
+     ],
+     "h2": "The reading of ਕੇ"
+    },
+    {
+     "deep": "ke"
+    }
+   ]
+  },
+  {
+   "s": "Near, far",
+   "t": "ਨੇੜੈ and ਦੂਰਿ are said of people, and nobody is said to see",
+   "g": "ਨੇੜੈ / ਦੂਰਿ",
+   "prompt": "Pauri 3 has ਜਾਪੈ, ਦਿਸੈ and ਵੇਖੈ. The salok’s line has none of them. What changes when you stop reading “near” as “feels near”?",
+   "parts": [
+    {
+     "md": "The sentence has two small parallel clauses",
+     "paras": [
+      2,
+      3
+     ],
+     "h2": "What the two words do, and what frames them"
+    },
+    {
+     "grammar": [
+      1,
+      2
+     ],
+     "h2": "Readings kept open"
+    },
+    {
+     "facing": [
+      {
+       "verse": "Pauri 3, first portion",
+       "lines": [
+        7,
+        7
+       ],
+       "h": "Pauri 3: a singer reports",
+       "hl": [
+        "ਜਾਪੈ",
+        "ਦਿਸੈ"
+       ]
+      },
+      {
+       "verse": "Pauri 3, conclusion",
+       "lines": [
+        1,
+        1
+       ],
+       "h": "Pauri 3: the next line",
+       "hl": [
+        "ਵੇਖੈ"
+       ]
+      },
+      {
+       "verse": "Pauri 30",
+       "lines": [
+        4,
+        4
+       ],
+       "h": "Pauri 30: the One sees",
+       "hl": [
+        "ਵੇਖੈ",
+        "ਨਦਰਿ"
+       ]
+      }
+     ],
+     "h2": "Lines that do have a verb of seeing"
+    },
+    {
+     "md": "Do not import the observer from a different sentence",
+     "notitle": true
+    }
+   ]
+  },
+  {
+   "s": "Anchor",
+   "t": "The unstated anchor: ਹਦੂਰਿ, and the court of pauri 34",
+   "g": "ਹਦੂਰਿ",
+   "prompt": "The study allows two emphases: near to the One, or near in the frame of truthful acceptance. Do they come apart for you anywhere, or are they one thing said twice?",
+   "parts": [
+    {
+     "md": "What is the unstated reference point?"
+    },
+    {
+     "grammar": [
+      3
+     ],
+     "h2": "The reading of the anchor"
+    },
+    {
+     "deep": "court"
+    }
+   ]
+  },
+  {
+   "s": "Hukam",
+   "t": "All within Hukam, and still some near, some far",
+   "g": "ਹੁਕਮੈ ਅੰਦਰਿ",
+   "prompt": "“Inclusion does not mean that every relationship or action is identical.” Where have you seen inclusion used to wave a real difference away?",
+   "parts": [
+    {
+     "verse": "Pauri 2",
+     "lines": [
+      5,
+      6
+     ],
+     "hl": [
+      "ਅੰਦਰਿ",
+      "ਬਾਹਰਿ",
+      "ਬੁਝੈ"
+     ]
+    },
+    {
+     "md": "Presence and differentiation within Hukam"
+    },
+    {
+     "md": "Objections and guards"
+    },
+    {
+     "misreads": "all",
+     "h2": "Four guards, in brief"
+    }
+   ]
+  },
+  {
+   "s": "Words",
+   "t": "Four words, held apart",
+   "g": "ਹਦੂਰਿ",
+   "prompt": "Each word comes with a picture from the scribe’s page. Which picture helps you most, and where does it stop fitting?",
+   "parts": [
+    {
+     "md": "Living distinctions",
+     "style": "words",
+     "h2": "Words as they are used here"
+    },
+    {
+     "md": "Voice, agent and dependencies",
+     "h2": "Who speaks, and who acts"
+    }
+   ]
+  },
+  {
+   "s": "Present",
+   "t": "Present understanding: people, set near and far, with the anchor unsaid",
+   "g": "ਕੇ",
+   "prompt": "",
+   "parts": [
+    {
+     "resolve": [
+      {
+       "md": "Present understanding",
+       "h2": "The present reading"
+      }
+     ]
+    },
+    {
+     "figure": true
+    },
+    {
+     "md": "First-person scribing reflection",
+     "h2": "As a scribe"
+    },
+    {
+     "examples": {
+      "title": "Two pictures the study itself uses",
+      "items": [
+       {
+        "pic": "ruled",
+        "h": "Lines on one page",
+        "t": "The study’s picture for ਕੇ: different lines on one manuscript may be more or less faithful to the exemplar. Being on the same page does not make their accuracy the same.",
+        "stops": "A written line cannot change, and its accuracy can be counted letter by letter. The study says the salok gives no classes and no grades, and it ends with many released alongside."
+       },
+       {
+        "pic": "stroke",
+        "h": "A stroke that has left the guiding line",
+        "t": "The study’s picture for ਨੇੜੈ and ਦੂਰਿ: one stroke lies faithfully on the guiding line and another has strayed from it. The guide did not move toward the first or away from the second. Both are still on the page.",
+        "stops": "The study says the image is illustrative, and not a literal account of how anyone is weighed. A scribe can also see their own stray stroke. The study warns against awarding oneself the title of being near."
+       }
+      ]
+     }
+    },
+    {
+     "remaining": true
+    },
+    {
+     "md": "Remaining inquiry",
+     "notitle": true
+    },
+    {
+     "notes": true
+    },
+    {
+     "status": true
+    }
+   ]
+  }
+ ]
 }

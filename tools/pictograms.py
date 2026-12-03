@@ -117,4 +117,61 @@ PICS = {
               '<circle cx="60" cy="40" r="28"/><path d="M60 15v5M60 60v5M35 40h5M80 40h5M42 22l3 3M75 55l3 3M78 22l-3 3M45 55l-3 3"/>'
               '<circle class="k" cx="60" cy="40" r="2.5"/>'
               '<path class="a an an-spin" style="transform-origin:50% 100%" stroke-dasharray="3 5" d="M60 40V20"/>'),
+    "pen": ("A pen writing a line across a page",
+            '<rect x="12" y="12" width="96" height="58" rx="3"/>'
+            '<path class="a an an-draw" pathLength="1" stroke-width="2.5" d="M22 54c7-12 12 6 20-4s12 8 20-2 8 2 12 0"/>'
+            '<g class="an an-bob"><path class="b" d="M78 46l16-28 8 5-16 28z"/><path class="k" d="M78 46l-2 9 10-4z"/></g>'),
+    "stroke": ("A straight stroke drawn beside a shaky one",
+               '<rect x="12" y="10" width="96" height="60" rx="3"/><path d="M22 60h76" opacity=".4"/>'
+               '<path d="M34 60c5-9-3-12 3-19s-2-11 5-19"/>'
+               '<path class="a an an-draw" pathLength="1" stroke-width="3" d="M70 60l18-38"/>'),
+    "string": ("A plucked string, with its sound going out",
+               '<path d="M16 62V34M104 62V34M10 62h100"/>'
+               '<path class="a an an-flick" stroke-width="2.5" d="M16 42c30-10 58 10 88 0"/>'
+               '<path class="an an-rise" style="--i:0" d="M44 26c4-5 12-5 16 0"/>'
+               '<path class="an an-rise" style="--i:1" d="M60 17c4-5 12-5 16 0"/>'
+               '<path class="an an-rise" style="--i:2" d="M36 12c4-5 12-5 16 0"/>'),
+    "tune": ("Evenly spaced beats, and a line of melody rising and falling over them",
+             '<path d="M12 64h96M22 64v-7M38 64v-7M54 64v-7M70 64v-7M86 64v-7M102 64v-7"/>'
+             '<path class="a an an-draw" pathLength="1" stroke-width="2.5" d="M22 42c6-22 10-22 16 0s10 12 16-6 10-14 16 2 10 10 16-4 10-8 16 2"/>'),
+    "gift": ("A parcel tied with ribbon, beside a bill with its lines of charges",
+             '<rect x="14" y="36" width="42" height="34" rx="2"/><path d="M14 47h42"/><path class="a" stroke-width="2.5" d="M35 36v34"/>'
+             '<path class="a an an-tilt" d="M35 36c-12-14-20-2-11 0zM35 36c12-14 20-2 11 0z"/>'
+             '<rect x="72" y="18" width="34" height="52" rx="2"/><path d="M78 29h22M78 38h22M78 47h22"/>'
+             '<path class="an an-seq" stroke-width="2.5" d="M78 60h22"/>'),
+    "ring": ("One circle, with points inside it at different distances from the middle",
+             '<circle cx="60" cy="40" r="33"/><circle class="f an an-pulse" cx="60" cy="40" r="5"/>'
+             '<circle class="k" cx="71" cy="33" r="2.5"/><circle class="k" cx="45" cy="49" r="2.5"/><circle class="k" cx="78" cy="58" r="2.5"/>'
+             '<circle class="k" cx="40" cy="25" r="2.5"/><circle class="k" cx="85" cy="29" r="2.5"/>'
+             '<path class="a an an-march" stroke-dasharray="5 7" d="M60 40l25-11"/>'),
+    "glasses": ("A pair of glasses being worn, the eyes looking from side to side",
+                '<circle cx="42" cy="40" r="15"/><circle cx="78" cy="40" r="15"/><path d="M57 38c2-3 4-3 6 0M27 36L12 28M93 36l15-8"/>'
+                '<circle class="k an an-look" cx="42" cy="41" r="3.5"/><circle class="k an an-look" cx="78" cy="41" r="3.5"/>'),
+    "mirror": ("A round mirror catching a beam of light and sending it on",
+               '<circle cx="76" cy="38" r="21"/><path d="M76 59v12M62 71h28"/>'
+               '<circle class="f an an-pulse" cx="16" cy="14" r="6"/>'
+               '<path class="a an an-march" stroke-dasharray="5 7" d="M22 18l42 16"/>'
+               '<path class="a an an-march" stroke-dasharray="5 7" d="M64 34L22 64"/>'),
+    "basin": ("Water falling into a basin, beside a page with one word crossed",
+              '<path d="M10 48h48c0 13-9 22-24 22S10 61 10 48z"/>'
+              '<path class="a an an-fall" d="M34 10v6"/><path class="a an an-fall" style="animation-delay:.8s" d="M25 14v6"/>'
+              '<path class="a an an-fall" style="animation-delay:1.6s" d="M43 14v6"/>'
+              '<rect x="72" y="14" width="36" height="56" rx="2"/><path d="M78 26h24M78 36h24M78 60h16"/>'
+              '<path class="a" stroke-width="2.5" d="M79 44l8 8M87 44l-8 8"/>'),
+    "key": ("A key beside two locks; it is cut for one of them",
+            '<circle cx="24" cy="40" r="10"/><path d="M34 40h30M54 40v8M62 40v6"/>'
+            '<rect x="80" y="10" width="26" height="24" rx="3"/><circle class="f an an-pulse" cx="93" cy="19" r="3.5"/><path class="a" d="M93 22v6"/>'
+            '<rect x="80" y="46" width="26" height="24" rx="3"/><circle class="k" cx="93" cy="55" r="3"/><path d="M93 58v6"/>'
+            '<path class="a an an-march" stroke-dasharray="5 7" d="M66 36l12-12"/>'),
+    "dye": ("A cloth going down into a vat of dye and taking the colour",
+            '<path class="f" d="M31 52h58l-4 20H35z"/><path d="M26 48h68l-6 26H32z"/><path d="M38 8h44"/>'
+            '<g class="an an-bucket"><path class="b" d="M48 8h24v32H48z"/><path class="f" d="M48 26h24v14H48z"/><path d="M48 8v32h24V8"/></g>'),
+    "anvil": ("A hammer over an anvil, with sparks",
+              '<path d="M36 50h50v8H74l5 14H43l5-14H36z"/><path d="M36 50c-10 0-17 2-22 6 7 0 15 0 22 2"/>'
+              '<g class="an an-tilt" style="transform-origin:100% 100%"><path d="M100 44L78 24"/><path class="b" d="M66 22l10-10 10 10-10 10z"/></g>'
+              '<path class="a an an-seq" style="--i:0" d="M58 44l-5-9"/><path class="a an an-seq" style="--i:1" d="M66 42v-9"/>'
+              '<path class="a an an-seq" style="--i:2" d="M50 46l-9-5"/>'),
+    "swim": ("A swimmer's head and arm above the moving sea",
+             '<circle class="f an an-bob" cx="60" cy="34" r="6"/><path class="an an-bob" d="M68 40c6-8 14-8 18-2"/>'
+             f'<path class="a an an-wave" d="M-20 50{WAVE}"/><path class="a an an-wave" style="--i:1" d="M-50 64{WAVE}"/>'),
 }

@@ -1,106 +1,667 @@
 {
-  "question_id": "AQ-0a4ba3f7529679f1d2d02f4e",
-  "slug": "bathing",
-  "short": "Bathing questioned, bathing kept",
-  "source": "Jap, pauris 1, 6, 10, 20 and 21",
-  "lines": ["ਸੁਣਿਐ ਅਠਸਠਿ ਕਾ ਇਸਨਾਨੁ ॥", "ਅੰਤਰਗਤਿ ਤੀਰਥਿ ਮਲਿ ਨਾਉ ॥"],
-  "replace": [
-    ["ਮਤਿ/pਾਪ/ਨਾਵੈ ਕੈ ਰੰਗਿ", "ਮਤਿ/ਪਾਪ/ਨਾਵੈ ਕੈ ਰੰਗਿ"]
-  ],
-  "unused": ["Grammar, voice, living glossary and safeguards", "Remaining questions"],
-  "checked_lines": [
-    {"text": "ਗਾਵਨਿ ਰਤਨ ਉਪਾਏ ਤੇਰੇ ਅਠਸਠਿ ਤੀਰਥ ਨਾਲੇ ॥", "ang": 6, "checked": "srigranth.org, 2026-12-02"},
-    {"text": "ਤਿਥੈ ਘੜੀਐ ਸੁਰਤਿ ਮਤਿ ਮਨਿ ਬੁਧਿ ॥", "ang": 8, "checked": "srigranth.org, 2026-12-02"}
-  ],
-  "terms": [
-    {"g": "ਤੀਰਥਿ", "e": "at a tirath, a place of bathing", "p": 2},
-    {"g": "ਭਾਣਾ", "e": "what pleases the One: the condition set on the bath", "p": 2},
-    {"g": "ਇਸਨਾਨੁ", "e": "bath: in pauri 10, among the fruits of hearing", "p": 3},
-    {"g": "ਮਤਿ", "e": "discernment: what pauri 20 says is soiled, and washed", "p": 4},
-    {"g": "ਨਾਵੈ ਕੈ ਰੰਗਿ", "e": "in the colour, or the love, of the Name", "p": 4},
-    {"g": "ਅੰਤਰਗਤਿ ਤੀਰਥਿ", "e": "at the tirath within", "p": 5}
-  ],
-  "pages": [
-    {
-      "s": "Tension", "t": "Bathing is questioned in pauri 6 and counted as a gain in pauri 10", "g": "ਤੀਰਥਿ ਨਾਵਾ",
-      "lede": "One composition asks what a bath at a tirath achieves, then counts the bath of the sixty-eight among the fruits of hearing, then speaks of washing a third time.",
-      "prompt": "Before reading on: if one voice questions a bath in one place and praises a bath in another, what do you think has changed between the two?",
-      "parts": [
-        {"lead": true, "skip": true},
-        {"facing": [
-          {"verse": "Pauri 6", "lines": [1, 1], "h": "Pauri 6 asks", "hl": ["ਤੀਰਥਿ", "ਨਾਵਾ", "ਨਾਇ"]},
-          {"verse": "Pauri 10", "lines": [1, 2], "h": "Pauri 10 affirms", "hl": ["ਇਸਨਾਨੁ"]}
-        ]},
-        {"verse": "Pauri 1", "h2": "Where the question starts: pauri 1", "hl": ["ਸੋਚੈ", "ਸੋਚਿ", "ਸੋਚੀ", "ਸਚਿਆਰਾ"]},
-        {"md": "The question is not whether water works", "paras": [2, 2], "notitle": true}
-      ]
-    },
-    {
-      "s": "Pauri 6", "t": "Pauri 6: a bath with a condition", "g": "ਜੇ ਤਿਸੁ ਭਾਵਾ",
-      "prompt": "The pauri begins with a place to bathe and ends asking not to forget the one giver. Trace the steps between. Where does the subject change from the body to ਮਤਿ?",
-      "parts": [
-        {"md": "Pauri 6: A conditional rather than a prohibition", "h2": "A conditional, not a prohibition"},
-        {"grammar": [0, 1], "h2": "Readings kept open in the first line"},
-        {"deep": "petition"}
-      ]
-    },
-    {
-      "s": "Pauri 10", "t": "Pauri 10: the bath returns, inside hearing", "g": "ਅਠਸਠਿ ਕਾ ਇਸਨਾਨੁ",
-      "prompt": "ਸੁਣਿਐ ਅਠਸਠਿ ਕਾ ਇਸਨਾਨੁ has no verb. Supply one in two different ways, and notice what each does to the line.",
-      "parts": [
-        {"md": "Pauri 10: Why preserve the image?", "h2": "Why keep the image?"},
-        {"grammar": [2], "h2": "A reading kept open"},
-        {"deep": "athsath"}
-      ]
-    },
-    {
-      "s": "Pauri 20", "t": "Pauri 20: three things soiled, three ways of washing", "g": "ਧੋਪੈ ਨਾਵੈ ਕੈ ਰੰਗਿ",
-      "prompt": "Water takes off dust; soap washes cloth. What would it be to try to wash ਮਤਿ with water? Have you seen that tried, or tried it?",
-      "parts": [
-        {"md": "Pauri 20: the analogy is explicit", "paras": [0, 2], "h2": "The analogy is explicit"},
-        {"figure": true},
-        {"md": "Pauri 20: the analogy is explicit", "paras": [3, 6], "notitle": true},
-        {"grammar": [3, 4], "h2": "Readings kept open in lines 1 to 6"},
-        {"deep": "ohu"}
-      ]
-    },
-    {
-      "s": "Pauri 21", "t": "Pauri 21: the tirath within", "g": "ਅੰਤਰਗਤਿ ਤੀਰਥਿ",
-      "prompt": "Straight after the inward bath comes ਸਭਿ ਗੁਣ ਤੇਰੇ ਮੈ ਨਾਹੀ ਕੋਇ. Why might that line be needed exactly there?",
-      "parts": [
-        {"md": "Pauri 21: Guru Nanak names an inward bath", "h2": "An inward bath is named"},
-        {"grammar": [5, 6], "h2": "Readings kept open"},
-        {"deep": "words"}
-      ]
-    },
-    {
-      "s": "Limits", "t": "What the image does not promise", "g": "ਕਰਿ ਕਰਿ ਕਰਣਾ",
-      "lede": "Try each objection yourself before opening the study’s reply.",
-      "prompt": "“A second danger is merely replacing the physical procedure with a mental one that I now claim to control.” What would that look like in your own practice?",
-      "parts": [
-        {"md": "The strongest interpretation and its limits", "paras": [0, 1], "h2": "The strongest interpretation, and its limits"},
-        {"md": "The strongest interpretation and its limits", "paras": [2, 2], "skip": true},
-        {"objections": "all", "h2": "Four objections"},
-        {"misreads": "all"},
-        {"voice": "all", "h2": "Who speaks, and who acts, in each pauri"}
-      ]
-    },
-    {
-      "s": "Present", "t": "Present understanding: the wash has to reach what is soiled", "g": "ਮਤਿ",
-      "prompt": "",
-      "parts": [
-        {"resolve": [
-          {"md": "The question is not whether water works", "paras": [0, 1]},
-          {"md": "Present understanding", "h2": "The present reading"}
-        ]},
-        {"deps": true, "h2": "How the passages lean on each other"},
-        {"glossary": "all"},
-        {"md": "As a scribe"},
-        {"remaining": true},
-        {"kids": true},
-        {"notes": true},
-        {"status": true}
-      ]
-    }
+ "question_id": "AQ-0a4ba3f7529679f1d2d02f4e",
+ "slug": "bathing",
+ "short": "Bathing questioned, bathing kept",
+ "source": "Jap, pauris 1, 6, 10, 20 and 21",
+ "lines": [
+  "ਸੁਣਿਐ ਅਠਸਠਿ ਕਾ ਇਸਨਾਨੁ ॥",
+  "ਅੰਤਰਗਤਿ ਤੀਰਥਿ ਮਲਿ ਨਾਉ ॥"
+ ],
+ "replace": [
+  [
+   "ਮਤਿ/pਾਪ/ਨਾਵੈ ਕੈ ਰੰਗਿ",
+   "ਮਤਿ/ਪਾਪ/ਨਾਵੈ ਕੈ ਰੰਗਿ"
   ]
+ ],
+ "unused": [
+  "Grammar, voice, living glossary and safeguards",
+  "Remaining questions"
+ ],
+ "checked_lines": [
+  {
+   "text": "ਗਾਵਨਿ ਰਤਨ ਉਪਾਏ ਤੇਰੇ ਅਠਸਠਿ ਤੀਰਥ ਨਾਲੇ ॥",
+   "ang": 6,
+   "checked": "srigranth.org, 2026-12-02"
+  },
+  {
+   "text": "ਤਿਥੈ ਘੜੀਐ ਸੁਰਤਿ ਮਤਿ ਮਨਿ ਬੁਧਿ ॥",
+   "ang": 8,
+   "checked": "srigranth.org, 2026-12-02"
+  }
+ ],
+ "terms": [
+  {
+   "g": "ਤੀਰਥਿ",
+   "e": "at a tirath, a place of bathing",
+   "p": 2
+  },
+  {
+   "g": "ਭਾਣਾ",
+   "e": "what pleases the One: the condition set on the bath",
+   "p": 2
+  },
+  {
+   "g": "ਇਸਨਾਨੁ",
+   "e": "bath: in pauri 10, among the fruits of hearing",
+   "p": 3
+  },
+  {
+   "g": "ਮਤਿ",
+   "e": "discernment: what pauri 20 says is soiled, and washed",
+   "p": 4
+  },
+  {
+   "g": "ਨਾਵੈ ਕੈ ਰੰਗਿ",
+   "e": "in the colour, or the love, of the Name",
+   "p": 4
+  },
+  {
+   "g": "ਅੰਤਰਗਤਿ ਤੀਰਥਿ",
+   "e": "at the tirath within",
+   "p": 5
+  }
+ ],
+ "pages": [
+  {
+   "s": "Tension",
+   "t": "Bathing is questioned in pauri 6 and counted as a gain in pauri 10",
+   "g": "ਤੀਰਥਿ ਨਾਵਾ",
+   "lede": "One composition asks what a bath at a tirath achieves, then counts the bath of the sixty-eight among the fruits of hearing, then speaks of washing a third time.",
+   "prompt": "Before reading on: if one voice questions a bath in one place and praises a bath in another, what do you think has changed between the two?",
+   "parts": [
+    {
+     "lead": true,
+     "skip": true
+    },
+    {
+     "facing": [
+      {
+       "verse": "Pauri 6",
+       "lines": [
+        1,
+        1
+       ],
+       "h": "Pauri 6 asks",
+       "hl": [
+        "ਤੀਰਥਿ",
+        "ਨਾਵਾ",
+        "ਨਾਇ"
+       ]
+      },
+      {
+       "verse": "Pauri 10",
+       "lines": [
+        1,
+        2
+       ],
+       "h": "Pauri 10 affirms",
+       "hl": [
+        "ਇਸਨਾਨੁ"
+       ]
+      }
+     ]
+    },
+    {
+     "verse": "Pauri 1",
+     "h2": "Where the question starts: pauri 1",
+     "hl": [
+      "ਸੋਚੈ",
+      "ਸੋਚਿ",
+      "ਸੋਚੀ",
+      "ਸਚਿਆਰਾ"
+     ]
+    },
+    {
+     "md": "The question is not whether water works",
+     "paras": [
+      2,
+      2
+     ],
+     "notitle": true
+    }
+   ]
+  },
+  {
+   "s": "Pauri 6",
+   "t": "Pauri 6: a bath with a condition",
+   "g": "ਜੇ ਤਿਸੁ ਭਾਵਾ",
+   "prompt": "The pauri begins with a place to bathe and ends asking not to forget the one giver. Trace the steps between. Where does the subject change from the body to ਮਤਿ?",
+   "parts": [
+    {
+     "walk": {
+      "verse": "Pauri 6",
+      "h2": "A conditional, not a prohibition",
+      "title": "Pauri 6, a step at a time",
+      "steps": [
+       {
+        "k": "“I”",
+        "ln": [
+         1,
+         3
+        ],
+        "hl": [
+         "ਨਾਵਾ",
+         "ਭਾਵਾ",
+         "ਵੇਖਾ",
+         "ਸੁਣੀ"
+        ],
+        "t": "The study reads these verbs as first person: I bathe, I please, I see, I heard. A seeker is speaking of their own act. It is not a narrator announcing a ban."
+       },
+       {
+        "k": "ਜੇ",
+        "ln": 1,
+        "hl": [
+         "ਜੇ",
+         "ਤਿਸੁ",
+         "ਭਾਵਾ"
+        ],
+        "t": "If I am pleasing to that One. The bath is put under an ‘if’, and the ‘if’ is not about what the bather prefers."
+       },
+       {
+        "k": "ਵਿਣੁ ਭਾਣੇ",
+        "ln": 1,
+        "hl": [
+         "ਵਿਣੁ",
+         "ਭਾਣੇ",
+         "ਕਿ",
+         "ਨਾਇ",
+         "ਕਰੀ"
+        ],
+        "t": "Without that, what would I do by bathing? A question, not a prohibition. It tests whether the bath is enough."
+       },
+       {
+        "k": "ਵਿਣੁ ਕਰਮਾ",
+        "ln": 2,
+        "hl": [
+         "ਵਿਣੁ",
+         "ਕਰਮਾ",
+         "ਮਿਲੈ"
+        ],
+        "t": "The same shape again, now across all of creation: without ਕਰਮਾ, what is received? The study leaves ਕਰਮਾ open between deeds and favour."
+       },
+       {
+        "k": "ਮਤਿ ਵਿਚਿ",
+        "ln": 3,
+        "hl": [
+         "ਮਤਿ",
+         "ਵਿਚਿ",
+         "ਰਤਨ",
+         "ਜਵਾਹਰ",
+         "ਮਾਣਿਕ"
+        ],
+        "t": "The focus moves. The jewels are placed in ਮਤਿ, the understanding. The question has gone from where the body goes to what becomes available within."
+       },
+       {
+        "k": "ਸਿਖ ਸੁਣੀ",
+        "ln": 3,
+        "hl": [
+         "ਗੁਰ",
+         "ਸਿਖ",
+         "ਸੁਣੀ"
+        ],
+        "t": "A second ‘if’: if one teaching of the Guru is heard. Hearing comes in at the point where the bath was questioned."
+       },
+       {
+        "k": "The asking",
+        "ln": [
+         4,
+         5
+        ],
+        "hl": [
+         "ਦੇਹਿ",
+         "ਬੁਝਾਈ",
+         "ਦਾਤਾ"
+        ],
+        "t": "The pauri ends by asking for one understanding: not to forget the one giver of all. It does not end with a certificate of having bathed."
+       }
+      ]
+     }
+    },
+    {
+     "md": "Pauri 6: A conditional rather than a prohibition",
+     "paras": [
+      1,
+      3
+     ],
+     "notitle": true
+    },
+    {
+     "md": "Pauri 6: A conditional rather than a prohibition",
+     "paras": [
+      0,
+      0
+     ],
+     "skip": true
+    },
+    {
+     "grammar": [
+      0,
+      1
+     ],
+     "h2": "Readings kept open in the first line"
+    },
+    {
+     "deep": "petition"
+    }
+   ]
+  },
+  {
+   "s": "Pauri 10",
+   "t": "Pauri 10: the bath returns, inside hearing",
+   "g": "ਅਠਸਠਿ ਕਾ ਇਸਨਾਨੁ",
+   "prompt": "ਸੁਣਿਐ ਅਠਸਠਿ ਕਾ ਇਸਨਾਨੁ has no verb. Supply one in two different ways, and notice what each does to the line.",
+   "parts": [
+    {
+     "md": "Pauri 10: Why preserve the image?",
+     "h2": "Why keep the image?"
+    },
+    {
+     "grammar": [
+      2
+     ],
+     "h2": "A reading kept open"
+    },
+    {
+     "deep": "athsath"
+    }
+   ]
+  },
+  {
+   "s": "Pauri 20",
+   "t": "Pauri 20: three things soiled, three ways of washing",
+   "g": "ਧੋਪੈ ਨਾਵੈ ਕੈ ਰੰਗਿ",
+   "prompt": "Water takes off dust; soap washes cloth. What would it be to try to wash ਮਤਿ with water? Have you seen that tried, or tried it?",
+   "parts": [
+    {
+     "walk": {
+      "verse": "Pauri 20",
+      "by": "line",
+      "h2": "The analogy is explicit",
+      "title": "Pauri 20, in five movements",
+      "steps": [
+       {
+        "k": "Body, water",
+        "ln": [
+         1,
+         2
+        ],
+        "hl": [
+         "ਹਥੁ",
+         "ਪੈਰੁ",
+         "ਤਨੁ",
+         "ਖੇਹ",
+         "ਪਾਣੀ"
+        ],
+        "t": "Hands, feet and body get covered in dust, and water washes it off. The pauri says so plainly. Water works."
+       },
+       {
+        "k": "Cloth, soap",
+        "ln": [
+         3,
+         4
+        ],
+        "hl": [
+         "ਕਪੜੁ",
+         "ਸਾਬੂਣੁ",
+         "ਧੋਇ"
+        ],
+        "t": "A fouled cloth is washed with soap. A second real cleaning, with a different thing soiled and a different means."
+       },
+       {
+        "k": "ਮਤਿ",
+        "ln": [
+         5,
+         6
+        ],
+        "hl": [
+         "ਮਤਿ",
+         "ਪਾਪਾ",
+         "ਸੰਗਿ",
+         "ਧੋਪੈ",
+         "ਨਾਵੈ",
+         "ਰੰਗਿ"
+        ],
+        "t": "The third pair changes both sides. What is soiled is ਮਤਿ, through its company with ਪਾਪਾ. It is washed ਨਾਵੈ ਕੈ ਰੰਗਿ: in the ਰੰਗਿ, the colour or love, of Naam."
+       },
+       {
+        "k": "Not by name",
+        "ln": [
+         7,
+         8
+        ],
+        "hl": [
+         "ਪੁੰਨੀ",
+         "ਪਾਪੀ",
+         "ਆਖਣੁ",
+         "ਕਰਣਾ"
+        ],
+        "t": "The pauri does not stop at washing. ‘Virtuous’ and ‘sinner’ are not just things to say. What is done, again and again, is what is written and carried."
+       },
+       {
+        "k": "Sown, eaten",
+        "ln": [
+         9,
+         10
+        ],
+        "hl": [
+         "ਬੀਜਿ",
+         "ਖਾਹੁ",
+         "ਹੁਕਮੀ"
+        ],
+        "t": "What you sow yourself, you eat yourself, and coming and going are by Hukam. The study adds a restraint: none of this is a licence to read another person’s trouble as moral impurity."
+       }
+      ]
+     }
+    },
+    {
+     "md": "Pauri 20: the analogy is explicit",
+     "paras": [
+      1,
+      2
+     ],
+     "notitle": true
+    },
+    {
+     "md": "Pauri 20: the analogy is explicit",
+     "paras": [
+      0,
+      0
+     ],
+     "skip": true
+    },
+    {
+     "figure": true
+    },
+    {
+     "md": "Pauri 20: the analogy is explicit",
+     "paras": [
+      3,
+      6
+     ],
+     "notitle": true
+    },
+    {
+     "grammar": [
+      3,
+      4
+     ],
+     "h2": "Readings kept open in lines 1 to 6"
+    },
+    {
+     "deep": "ohu"
+    }
+   ]
+  },
+  {
+   "s": "Pauri 21",
+   "t": "Pauri 21: the tirath within",
+   "g": "ਅੰਤਰਗਤਿ ਤੀਰਥਿ",
+   "prompt": "Straight after the inward bath comes ਸਭਿ ਗੁਣ ਤੇਰੇ ਮੈ ਨਾਹੀ ਕੋਇ. Why might that line be needed exactly there?",
+   "parts": [
+    {
+     "md": "Pauri 21: Guru Nanak names an inward bath",
+     "h2": "An inward bath is named"
+    },
+    {
+     "walk": {
+      "verse": "Pauri 21, opening",
+      "lines": [
+       1,
+       6
+      ],
+      "title": "The first six lines, a step at a time",
+      "steps": [
+       {
+        "k": "Four practices",
+        "ln": 1,
+        "hl": [
+         "ਤੀਰਥੁ",
+         "ਤਪੁ",
+         "ਦਇਆ",
+         "ਦਤੁ",
+         "ਦਾਨੁ"
+        ],
+        "t": "Pilgrimage, austerity, compassion, giving. The line gathers practices people count on."
+       },
+       {
+        "k": "ਤਿਲ ਕਾ ਮਾਨੁ",
+        "ln": 2,
+        "hl": [
+         "ਤਿਲ",
+         "ਮਾਨੁ"
+        ],
+        "t": "If anyone gets honour by them, it is a sesame seed’s worth. Small, and not nothing: the line does not call them worthless."
+       },
+       {
+        "k": "ਸੁਣਿਆ ਮੰਨਿਆ",
+        "ln": 3,
+        "hl": [
+         "ਸੁਣਿਆ",
+         "ਮੰਨਿਆ",
+         "ਭਾਉ"
+        ],
+        "t": "Heard, accepted, and love held in the mind. Three things are named, just before the bath."
+       },
+       {
+        "k": "ਅੰਤਰਗਤਿ",
+        "ln": 4,
+        "hl": [
+         "ਅੰਤਰਗਤਿ",
+         "ਤੀਰਥਿ"
+        ],
+        "t": "Within, at the bathing place. The ਤੀਰਥੁ of line 1 comes back as ਤੀਰਥਿ, and its place is now within."
+       },
+       {
+        "k": "ਮਲਿ ਨਾਉ",
+        "ln": 4,
+        "hl": [
+         "ਮਲਿ",
+         "ਨਾਉ"
+        ],
+        "t": "The words of the bath itself. Whether the line describes a bath or urges one, the study leaves open. It warns against reading ਨਾਉ as the noun Naam just from its spelling."
+       },
+       {
+        "k": "ਸਭਿ ਗੁਣ ਤੇਰੇ",
+        "ln": [
+         5,
+         6
+        ],
+        "hl": [
+         "ਗੁਣ",
+         "ਤੇਰੇ",
+         "ਮੈ",
+         "ਨਾਹੀ"
+        ],
+        "t": "All virtues are yours; I have none. The inward bath is not turned into a new thing to own. The next line still asks for ਗੁਣ: without them there is no ਭਗਤਿ."
+       }
+      ]
+     }
+    },
+    {
+     "grammar": [
+      5,
+      6
+     ],
+     "h2": "Readings kept open"
+    },
+    {
+     "deep": "words"
+    }
+   ]
+  },
+  {
+   "s": "Limits",
+   "t": "What the image does not promise",
+   "g": "ਕਰਿ ਕਰਿ ਕਰਣਾ",
+   "lede": "Try each objection yourself before opening the study’s reply.",
+   "prompt": "“A second danger is merely replacing the physical procedure with a mental one that I now claim to control.” What would that look like in your own practice?",
+   "parts": [
+    {
+     "md": "The strongest interpretation and its limits",
+     "paras": [
+      0,
+      1
+     ],
+     "h2": "The strongest interpretation, and its limits"
+    },
+    {
+     "md": "The strongest interpretation and its limits",
+     "paras": [
+      2,
+      2
+     ],
+     "skip": true
+    },
+    {
+     "objections": "all",
+     "h2": "Four objections"
+    },
+    {
+     "misreads": "all"
+    },
+    {
+     "voice": "all",
+     "h2": "Who speaks, and who acts, in each pauri"
+    }
+   ]
+  },
+  {
+   "s": "Present",
+   "t": "Present understanding: the wash has to reach what is soiled",
+   "g": "ਮਤਿ",
+   "prompt": "",
+   "parts": [
+    {
+     "resolve": [
+      {
+       "md": "The question is not whether water works",
+       "paras": [
+        0,
+        1
+       ]
+      },
+      {
+       "md": "Present understanding",
+       "h2": "The present reading"
+      }
+     ]
+    },
+    {
+     "map": {
+      "h2": "Where Jap speaks of bathing",
+      "title": "Jap, pauri by pauri",
+      "intro": "Looking back over the passages. In three of the four pauris that speak of bathing, hearing is named in the same pauri. Touch a marked square, or a line in the list, to see where it sits.",
+      "sets": [
+       {
+        "k": "bathing and washing"
+       },
+       {
+        "k": "hearing, in the same pauri"
+       },
+       {
+        "k": "where the question starts"
+       }
+      ],
+      "marks": [
+       {
+        "at": 1,
+        "set": 2,
+        "g": "ਸੋਚੈ ਸੋਚਿ ਨ ਹੋਵਈ",
+        "t": "done a lakh of times, and still not its result"
+       },
+       {
+        "at": 6,
+        "set": 0,
+        "g": "ਤੀਰਥਿ ਨਾਵਾ ਜੇ ਤਿਸੁ ਭਾਵਾ",
+        "t": "the bath is put under an ‘if’"
+       },
+       {
+        "at": 6,
+        "set": 1,
+        "g": "ਜੇ ਇਕ ਗੁਰ ਕੀ ਸਿਖ ਸੁਣੀ",
+        "t": "if one teaching of the Guru is heard"
+       },
+       {
+        "at": 10,
+        "set": 0,
+        "g": "ਅਠਸਠਿ ਕਾ ਇਸਨਾਨੁ",
+        "t": "the bath of the sixty-eight, among the fruits of hearing"
+       },
+       {
+        "at": 10,
+        "set": 1,
+        "g": "ਸੁਣਿਐ",
+        "t": "the word that opens five of its six lines"
+       },
+       {
+        "at": 20,
+        "set": 0,
+        "g": "ਓਹੁ ਧੋਪੈ ਨਾਵੈ ਕੈ ਰੰਗਿ",
+        "t": "body, cloth, and then ਮਤਿ: three washings"
+       },
+       {
+        "at": 21,
+        "set": 0,
+        "g": "ਅੰਤਰਗਤਿ ਤੀਰਥਿ ਮਲਿ ਨਾਉ",
+        "t": "the bathing place is now within"
+       },
+       {
+        "at": 21,
+        "set": 1,
+        "g": "ਸੁਣਿਆ ਮੰਨਿਆ ਮਨਿ ਕੀਤਾ ਭਾਉ",
+        "t": "heard, accepted, loved: the line before the bath"
+       }
+      ]
+     }
+    },
+    {
+     "deps": true,
+     "h2": "How the passages lean on each other"
+    },
+    {
+     "glossary": "all"
+    },
+    {
+     "md": "As a scribe"
+    },
+    {
+     "examples": {
+      "title": "Three everyday pictures of a wash that fits what is soiled",
+      "items": [
+       {
+        "pic": "basin",
+        "h": "Washed hands and a miscopied word",
+        "t": "This picture is the study’s own. I wash my hands before scribing, and the care is real. When I copy a word wrongly, the water has not corrected it. And if I hide the mistake to protect my name, the trouble has reached my judgment.",
+        "stops": "It is the study’s reflection, not Gurbani. A scribe can put a miscopied word right alone. Pauri 6 asks for the understanding to be given: ਗੁਰਾ ਇਕ ਦੇਹਿ ਬੁਝਾਈ."
+       },
+       {
+        "pic": "key",
+        "h": "A key cut for one lock",
+        "t": "A key that opens the front door does nothing in the cupboard lock. The key is not at fault, and the cupboard is not locked for ever. Pauri 20 gives each soiled thing its own means: water for dust, soap for a fouled cloth, and for ਮਤਿ, ਨਾਵੈ ਕੈ ਰੰਗਿ.",
+        "stops": "A key works every time, for whoever holds it. Pauri 6 puts even the bath under ਜੇ ਤਿਸੁ ਭਾਵਾ, and pauri 21 says ਸਭਿ ਗੁਣ ਤੇਰੇ. Nothing here is a tool that works on demand."
+       },
+       {
+        "pic": "dye",
+        "h": "Cloth in the dyer’s vat",
+        "t": "The study’s picture for ਨਾਵੈ ਕੈ ਰੰਗਿ: a cloth taking on colour all the way through, not a label fixed to its surface. Washing takes something off. Dyeing changes the cloth itself.",
+        "stops": "ਰੰਗਿ may carry colour, affection or absorption, and the study settles on no single English word. A dyer also chooses the colour and does the dyeing. The line names no dyer. It says ਓਹੁ ਧੋਪੈ, it is washed."
+       }
+      ]
+     }
+    },
+    {
+     "remaining": true
+    },
+    {
+     "kids": true
+    },
+    {
+     "notes": true
+    },
+    {
+     "status": true
+    }
+   ]
+  }
+ ]
 }

@@ -1,102 +1,607 @@
 {
-  "question_id": "AQ-6067e37e0cb49554d44fd029",
-  "slug": "seeing",
-  "short": "Who sees, and who is far",
-  "source": "Jap, pauris 3 and 30 and the closing salok, with pauris 2 and 31",
-  "lines": ["ਗਾਵੈ ਕੋ ਜਾਪੈ ਦਿਸੈ ਦੂਰਿ ॥", "ਗਾਵੈ ਕੋ ਵੇਖੈ ਹਾਦਰਾ ਹਦੂਰਿ ॥"],
-  "replace": [
-    ["This is a newly authored reflection, not Gurbani or user speech.", "This is a newly authored reflection, not Gurbani."]
-  ],
-  "unused": ["Comparison with prior research", "Living glossary", "Grammatical alternatives", "Voice and agency", "Remaining questions"],
-  "terms": [
-    {"g": "ਦੂਰਿ", "e": "far: how the One appears to one singer, and where some stand in the salok", "p": 2},
-    {"g": "ਹਾਦਰਾ ਹਦੂਰਿ", "e": "present, right here", "p": 2},
-    {"g": "ਵੇਖੈ", "e": "sees: who sees has to be read line by line", "p": 3},
-    {"g": "ਨੇੜੈ", "e": "near: said of people, beside conduct", "p": 4}
-  ],
-  "pages": [
-    {
-      "s": "Tension", "t": "Far to one singer, present to another: who is looking?", "g": "ਦੂਰਿ / ਹਦੂਰਿ",
-      "lede": "Jap speaks of the One as seen far off, as seen present, as seeing without being seen, and of people as near and far. Who is looking in each case?",
-      "prompt": "Before reading on: in each of the three passages, who is doing the seeing, and who or what is far or near? Note where the line itself does not say.",
-      "parts": [
-        {"md": "Question and method", "paras": [0, 0], "until": "separately before comparing their language.", "notitle": true},
-        {"facing": [
-          {"verse": "Pauri 3, opening", "join": "Pauri 3, continuation", "lines": [7, 8], "h": "Pauri 3: two singers", "hl": ["ਦਿਸੈ", "ਦੂਰਿ", "ਵੇਖੈ", "ਹਦੂਰਿ"]},
-          {"verse": "Pauri 30", "lines": [4, 4], "h": "Pauri 30: one who sees", "hl": ["ਵੇਖੈ", "ਨਦਰਿ"]},
-          {"verse": "Closing salok", "lines": [4, 5], "h": "Closing salok: near and far", "hl": ["ਹਦੂਰਿ", "ਨੇੜੈ", "ਦੂਰਿ"]}
-        ]},
-        {"md": "Question and method", "paras": [1, 12], "skip": true}
-      ]
-    },
-    {
-      "s": "Pauri 3", "t": "Pauri 3: what the singers report", "g": "ਗਾਵੈ ਕੋ",
-      "prompt": "Take ਗਾਵੈ ਕੋ ਵੇਖੈ ਹਾਦਰਾ ਹਦੂਰਿ both ways: the singer sees the One present; or the One, ever present, sees. What in the line pulls you one way?",
-      "parts": [
-        {"verse": "Pauri 3, opening", "join": "Pauri 3, continuation", "hl": ["ਦਿਸੈ", "ਦੂਰਿ", "ਵੇਖੈ", "ਹਦੂਰਿ"]},
-        {"md": "Pauri 3: reported seeing, not a report of the One moving", "h2": "Reported seeing, not a report of the One moving"},
-        {"grammar": [0, 1, 2], "h2": "Readings kept open in pauri 3"},
-        {"deep": "singers"}
-      ]
-    },
-    {
-      "s": "Pauri 30", "t": "Pauri 30: seeing that is not returned", "g": "ਓਹੁ ਵੇਖੈ",
-      "prompt": "ਬਹੁਤਾ ਏਹੁ ਵਿਡਾਣੁ: the pauri calls this a great wonder. What exactly is the wonder: that the One sees, or that those who are directed do not see the One?",
-      "parts": [
-        {"verse": "Pauri 30", "hl": ["ਓਹੁ", "ਓਨਾ", "ਵੇਖੈ", "ਨਦਰਿ"]},
-        {"md": "Pauri 30: the asymmetry of seeing", "paras": [0, 0], "h2": "The asymmetry of seeing"},
-        {"verse": "Pauri 31", "h": "The next pauri names the one who sees", "hl": ["ਵੇਖੈ", "ਸਿਰਜਣਹਾਰੁ"]},
-        {"md": "Pauri 30: the asymmetry of seeing", "paras": [1, 1], "notitle": true},
-        {"grammar": [3], "h2": "The reading of the line"},
-        {"deep": "vekhai"}
-      ]
-    },
-    {
-      "s": "Salok", "t": "The closing salok: near and far beside conduct", "g": "ਕੇ ਨੇੜੈ ਕੇ ਦੂਰਿ",
-      "prompt": "The salok’s line has no verb of seeing or feeling. If near and far here are not what someone perceives, what are they?",
-      "parts": [
-        {"verse": "Closing salok", "hl": ["ਹਦੂਰਿ", "ਕਰਮੀ", "ਨੇੜੈ", "ਦੂਰਿ"]},
-        {"md": "Closing salok: distance that touches conduct", "h2": "Distance that touches conduct"},
-        {"grammar": [4, 5, 6], "h2": "Readings kept open in the salok"},
-        {"deep": "rhyme"}
-      ]
-    },
-    {
-      "s": "Hukam", "t": "No one outside Hukam, and still near and far", "g": "ਹੁਕਮੈ ਅੰਦਰਿ",
-      "prompt": "“The absence of an outside does not entail the absence of every internal distinction.” Think of something everyone is inside. Do all stand in the same relation to it?",
-      "parts": [
-        {"verse": "Pauri 2", "hl": ["ਅੰਦਰਿ", "ਬਾਹਰਿ", "ਬੁਝੈ"]},
-        {"md": "Return to the opening question of Hukam"},
-        {"voice": "all", "h2": "Who speaks, and who acts, in each passage"}
-      ]
-    },
-    {
-      "s": "Objections", "t": "Four hard objections", "g": "ਜੇ ਬੁਝੈ",
-      "lede": "Try each objection yourself before opening the study’s reply.",
-      "prompt": "Which of the five misreadings have you met most often, or held yourself?",
-      "parts": [
-        {"md": "The hard objections and safeguards", "paras": [0, 3], "style": "ask", "h2": "The objections"},
-        {"md": "The hard objections and safeguards", "paras": [4, 4], "h2": "A safeguard"},
-        {"misreads": "all"}
-      ]
-    },
-    {
-      "s": "Present", "t": "Present understanding: three passages, three different claims", "g": "ਵੇਖੈ",
-      "prompt": "",
-      "parts": [
-        {"resolve": [
-          {"md": "The central distinction"},
-          {"md": "Present understanding", "h2": "The present reading"}
-        ]},
-        {"deps": true, "h2": "How the passages lean on each other"},
-        {"figure": true},
-        {"glossary": "all"},
-        {"md": "First-person scribing reflection", "h2": "As a scribe"},
-        {"remaining": true},
-        {"kids": true},
-        {"notes": true},
-        {"status": true}
-      ]
-    }
+ "question_id": "AQ-6067e37e0cb49554d44fd029",
+ "slug": "seeing",
+ "short": "Who sees, and who is far",
+ "source": "Jap, pauris 3 and 30 and the closing salok, with pauris 2 and 31",
+ "lines": [
+  "ਗਾਵੈ ਕੋ ਜਾਪੈ ਦਿਸੈ ਦੂਰਿ ॥",
+  "ਗਾਵੈ ਕੋ ਵੇਖੈ ਹਾਦਰਾ ਹਦੂਰਿ ॥"
+ ],
+ "replace": [
+  [
+   "This is a newly authored reflection, not Gurbani or user speech.",
+   "This is a newly authored reflection, not Gurbani."
   ]
+ ],
+ "unused": [
+  "Comparison with prior research",
+  "Living glossary",
+  "Grammatical alternatives",
+  "Voice and agency",
+  "Remaining questions"
+ ],
+ "terms": [
+  {
+   "g": "ਦੂਰਿ",
+   "e": "far: how the One appears to one singer, and where some stand in the salok",
+   "p": 2
+  },
+  {
+   "g": "ਹਾਦਰਾ ਹਦੂਰਿ",
+   "e": "present, right here",
+   "p": 2
+  },
+  {
+   "g": "ਵੇਖੈ",
+   "e": "sees: who sees has to be read line by line",
+   "p": 3
+  },
+  {
+   "g": "ਨੇੜੈ",
+   "e": "near: said of people, beside conduct",
+   "p": 4
+  }
+ ],
+ "pages": [
+  {
+   "s": "Tension",
+   "t": "Far to one singer, present to another: who is looking?",
+   "g": "ਦੂਰਿ / ਹਦੂਰਿ",
+   "lede": "Jap speaks of the One as seen far off, as seen present, as seeing without being seen, and of people as near and far. Who is looking in each case?",
+   "prompt": "Before reading on: in each of the three passages, who is doing the seeing, and who or what is far or near? Note where the line itself does not say.",
+   "parts": [
+    {
+     "md": "Question and method",
+     "paras": [
+      0,
+      0
+     ],
+     "until": "separately before comparing their language.",
+     "notitle": true
+    },
+    {
+     "facing": [
+      {
+       "verse": "Pauri 3, opening",
+       "join": "Pauri 3, continuation",
+       "lines": [
+        7,
+        8
+       ],
+       "h": "Pauri 3: two singers",
+       "hl": [
+        "ਦਿਸੈ",
+        "ਦੂਰਿ",
+        "ਵੇਖੈ",
+        "ਹਦੂਰਿ"
+       ]
+      },
+      {
+       "verse": "Pauri 30",
+       "lines": [
+        4,
+        4
+       ],
+       "h": "Pauri 30: one who sees",
+       "hl": [
+        "ਵੇਖੈ",
+        "ਨਦਰਿ"
+       ]
+      },
+      {
+       "verse": "Closing salok",
+       "lines": [
+        4,
+        5
+       ],
+       "h": "Closing salok: near and far",
+       "hl": [
+        "ਹਦੂਰਿ",
+        "ਨੇੜੈ",
+        "ਦੂਰਿ"
+       ]
+      }
+     ]
+    },
+    {
+     "md": "Question and method",
+     "paras": [
+      1,
+      12
+     ],
+     "skip": true
+    },
+    {
+     "map": {
+      "h2": "Where the three passages stand",
+      "title": "Jap, pauri by pauri",
+      "intro": "The three passages lie far apart: near the start of Jap, near the end, and in the closing salok. Touch a marked square, or a line in the list, to see where it sits.",
+      "sets": [
+       {
+        "k": "who sees"
+       },
+       {
+        "k": "far, near, present"
+       }
+      ],
+      "marks": [
+       {
+        "at": 3,
+        "set": 0,
+        "g": "ਗਾਵੈ ਕੋ ਵੇਖੈ",
+        "t": "someone sings; who does the seeing is left open"
+       },
+       {
+        "at": 30,
+        "set": 0,
+        "g": "ਓਹੁ ਵੇਖੈ ਓਨਾ ਨਦਰਿ ਨ ਆਵੈ",
+        "t": "that one sees; to them, that one does not appear"
+       },
+       {
+        "at": 3,
+        "set": 1,
+        "g": "ਦਿਸੈ ਦੂਰਿ",
+        "t": "one singer: seems far"
+       },
+       {
+        "at": 3,
+        "set": 1,
+        "g": "ਹਾਦਰਾ ਹਦੂਰਿ",
+        "t": "the next singer: present, right here"
+       },
+       {
+        "at": "s2",
+        "set": 1,
+        "g": "ਵਾਚੈ ਧਰਮੁ ਹਦੂਰਿ",
+        "t": "conduct read out in the presence"
+       },
+       {
+        "at": "s2",
+        "set": 1,
+        "g": "ਕੇ ਨੇੜੈ ਕੇ ਦੂਰਿ",
+        "t": "some near, some far"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "s": "Pauri 3",
+   "t": "Pauri 3: what the singers report",
+   "g": "ਗਾਵੈ ਕੋ",
+   "prompt": "Take ਗਾਵੈ ਕੋ ਵੇਖੈ ਹਾਦਰਾ ਹਦੂਰਿ both ways: the singer sees the One present; or the One, ever present, sees. What in the line pulls you one way?",
+   "parts": [
+    {
+     "walk": {
+      "verse": "Pauri 3, opening",
+      "join": "Pauri 3, continuation",
+      "by": "line",
+      "title": "Pauri 3: eight singers, then the giver",
+      "steps": [
+       {
+        "k": "Power, gift",
+        "ln": [
+         1,
+         2
+        ],
+        "hl": [
+         "ਤਾਣੁ",
+         "ਦਾਤਿ"
+        ],
+        "t": "Each of the first eight lines begins ਗਾਵੈ ਕੋ, someone sings. One sings of power, one of the gift. The repeated opening fixes who the singer is, and nothing more than that."
+       },
+       {
+        "k": "Virtues, learning",
+        "ln": [
+         3,
+         4
+        ],
+        "hl": [
+         "ਗੁਣ",
+         "ਵਿਦਿਆ"
+        ],
+        "t": "One sings of virtues and greatness, one of knowledge that is hard to think through."
+       },
+       {
+        "k": "Making, taking",
+        "ln": [
+         5,
+         6
+        ],
+        "hl": [
+         "ਸਾਜਿ",
+         "ਖੇਹ",
+         "ਜੀਅ"
+        ],
+        "t": "One sings of the body made and turned to dust, one of life taken and given again. Inside these songs the one who makes and takes may be someone other than the singer."
+       },
+       {
+        "k": "ਦਿਸੈ ਦੂਰਿ",
+        "ln": 7,
+        "hl": [
+         "ਜਾਪੈ",
+         "ਦਿਸੈ",
+         "ਦੂਰਿ"
+        ],
+        "t": "One sings: seems, appears, far. The study reads this most naturally as the One appearing remote to some singer."
+       },
+       {
+        "k": "ਹਾਦਰਾ ਹਦੂਰਿ",
+        "ln": 8,
+        "hl": [
+         "ਵੇਖੈ",
+         "ਹਾਦਰਾ",
+         "ਹਦੂਰਿ"
+        ],
+        "t": "One sings: sees, present, right here. Whether the singer sees or the One sees, the line does not settle. The pauri gives no verdict that this singer is right and the last one wrong."
+       },
+       {
+        "k": "No end of telling",
+        "ln": [
+         9,
+         12
+        ],
+        "hl": [
+         "ਕਥਨਾ",
+         "ਤੋਟਿ",
+         "ਦੇਦਾ",
+         "ਲੈਦੇ"
+        ],
+        "t": "After the eight singers: the telling never runs short, and the giver gives while those who take grow tired. The singers’ reports do not use up what they sing of."
+       },
+       {
+        "k": "ਹੁਕਮੀ",
+        "ln": [
+         13,
+         14
+        ],
+        "hl": [
+         "ਹੁਕਮੀ",
+         "ਹੁਕਮੁ",
+         "ਵਿਗਸੈ",
+         "ਵੇਪਰਵਾਹੁ"
+        ],
+        "t": "The ending turns from the singers to the One, who runs the way by Hukam and flourishes, ਵੇਪਰਵਾਹੁ. Nothing here says the One comes nearer or goes farther with a singer’s opinion."
+       }
+      ]
+     }
+    },
+    {
+     "md": "Pauri 3: reported seeing, not a report of the One moving",
+     "h2": "Reported seeing, not a report of the One moving"
+    },
+    {
+     "grammar": [
+      0,
+      1,
+      2
+     ],
+     "h2": "Readings kept open in pauri 3"
+    },
+    {
+     "deep": "singers"
+    }
+   ]
+  },
+  {
+   "s": "Pauri 30",
+   "t": "Pauri 30: seeing that is not returned",
+   "g": "ਓਹੁ ਵੇਖੈ",
+   "prompt": "ਬਹੁਤਾ ਏਹੁ ਵਿਡਾਣੁ: the pauri calls this a great wonder. What exactly is the wonder: that the One sees, or that those who are directed do not see the One?",
+   "parts": [
+    {
+     "walk": {
+      "verse": "Pauri 30",
+      "title": "Line 4, a word at a time",
+      "steps": [
+       {
+        "k": "The three",
+        "ln": [
+         1,
+         2
+        ],
+        "hl": [
+         "ਤਿਨਿ",
+         "ਚੇਲੇ",
+         "ਇਕੁ"
+        ],
+        "t": "The pauri opens with an arrangement of three, each ਇਕੁ with a task. The study calls it a threefold arrangement and names no one."
+       },
+       {
+        "k": "ਤਿਸੁ ਭਾਵੈ",
+        "ln": 3,
+        "hl": [
+         "ਤਿਸੁ",
+         "ਭਾਵੈ",
+         "ਚਲਾਵੈ"
+        ],
+        "t": "As it pleases that One, so that One runs it. The three do the work. Another directs it."
+       },
+       {
+        "k": "ਓਹੁ ਵੇਖੈ",
+        "ln": 4,
+        "hl": [
+         "ਓਹੁ",
+         "ਵੇਖੈ"
+        ],
+        "t": "That one sees. ਓਹੁ is singular, and it is written out as the subject of the verb. Its nearest antecedent is the One who directs."
+       },
+       {
+        "k": "ਓਨਾ",
+        "ln": 4,
+        "hl": [
+         "ਓਨਾ"
+        ],
+        "t": "To them. A plural form, and not the subject of ‘sees’. It points back to the three. How far beyond them it reaches is an inference."
+       },
+       {
+        "k": "ਨਦਰਿ ਨ ਆਵੈ",
+        "ln": 4,
+        "hl": [
+         "ਨਦਰਿ",
+         "ਨ",
+         "ਆਵੈ"
+        ],
+        "t": "Does not come into sight. The One is not apparent to them. Taking part in the work does not show that they recognise where it comes from."
+       },
+       {
+        "k": "ਵਿਡਾਣੁ",
+        "ln": 4,
+        "hl": [
+         "ਬਹੁਤਾ",
+         "ਏਹੁ",
+         "ਵਿਡਾਣੁ"
+        ],
+        "t": "This is the great wonder. What the line marvels at is that the seeing runs one way only."
+       }
+      ]
+     }
+    },
+    {
+     "md": "Pauri 30: the asymmetry of seeing",
+     "paras": [
+      0,
+      0
+     ],
+     "h2": "The asymmetry of seeing"
+    },
+    {
+     "verse": "Pauri 31",
+     "h": "The next pauri names the one who sees",
+     "hl": [
+      "ਵੇਖੈ",
+      "ਸਿਰਜਣਹਾਰੁ"
+     ]
+    },
+    {
+     "md": "Pauri 30: the asymmetry of seeing",
+     "paras": [
+      1,
+      1
+     ],
+     "notitle": true
+    },
+    {
+     "grammar": [
+      3
+     ],
+     "h2": "The reading of the line"
+    },
+    {
+     "deep": "vekhai"
+    }
+   ]
+  },
+  {
+   "s": "Salok",
+   "t": "The closing salok: near and far beside conduct",
+   "g": "ਕੇ ਨੇੜੈ ਕੇ ਦੂਰਿ",
+   "prompt": "The salok’s line has no verb of seeing or feeling. If near and far here are not what someone perceives, what are they?",
+   "parts": [
+    {
+     "verse": "Closing salok",
+     "hl": [
+      "ਹਦੂਰਿ",
+      "ਕਰਮੀ",
+      "ਨੇੜੈ",
+      "ਦੂਰਿ"
+     ]
+    },
+    {
+     "md": "Closing salok: distance that touches conduct",
+     "h2": "Distance that touches conduct"
+    },
+    {
+     "grammar": [
+      4,
+      5,
+      6
+     ],
+     "h2": "Readings kept open in the salok"
+    },
+    {
+     "deep": "rhyme"
+    }
+   ]
+  },
+  {
+   "s": "Hukam",
+   "t": "No one outside Hukam, and still near and far",
+   "g": "ਹੁਕਮੈ ਅੰਦਰਿ",
+   "prompt": "“The absence of an outside does not entail the absence of every internal distinction.” Think of something everyone is inside. Do all stand in the same relation to it?",
+   "parts": [
+    {
+     "walk": {
+      "verse": "Pauri 2",
+      "title": "Pauri 2: all inside, and still told apart",
+      "steps": [
+       {
+        "k": "ਹੁਕਮੀ, ਹੁਕਮਿ",
+        "ln": [
+         1,
+         4
+        ],
+        "hl": [
+         "ਹੁਕਮੀ",
+         "ਹੁਕਮਿ",
+         "ਹੁਕਮੁ"
+        ],
+        "t": "Four lines, each opening on the same word. Forms, beings, standing, pain and ease all come by Hukam."
+       },
+       {
+        "k": "ਉਤਮੁ ਨੀਚੁ",
+        "ln": 3,
+        "hl": [
+         "ਉਤਮੁ",
+         "ਨੀਚੁ",
+         "ਦੁਖ",
+         "ਸੁਖ"
+        ],
+        "t": "High and low, pain and ease. Differences are named, and they are named inside Hukam."
+       },
+       {
+        "k": "ਇਕਨਾ … ਇਕਿ",
+        "ln": 4,
+        "hl": [
+         "ਇਕਨਾ",
+         "ਇਕਿ",
+         "ਬਖਸੀਸ",
+         "ਭਵਾਈਅਹਿ"
+        ],
+        "t": "To some, gifts; some are kept wandering. The pauri itself tells people apart, one line before it says no one is outside."
+       },
+       {
+        "k": "ਅੰਦਰਿ, ਬਾਹਰਿ",
+        "ln": 5,
+        "hl": [
+         "ਅੰਦਰਿ",
+         "ਬਾਹਰਿ",
+         "ਸਭੁ",
+         "ਕੋਇ"
+        ],
+        "t": "Everyone within, no one outside. Whatever ‘far’ means in the other passages, it cannot mean a place beyond Hukam."
+       },
+       {
+        "k": "ਜੇ ਬੁਝੈ",
+        "ln": 6,
+        "hl": [
+         "ਜੇ",
+         "ਬੁਝੈ",
+         "ਹਉਮੈ"
+        ],
+        "t": "If one understands. Being inside is said of everyone. Understanding stands under an ‘if’. Being included is not the same as recognising it."
+       }
+      ]
+     }
+    },
+    {
+     "md": "Return to the opening question of Hukam"
+    },
+    {
+     "voice": "all",
+     "h2": "Who speaks, and who acts, in each passage"
+    }
+   ]
+  },
+  {
+   "s": "Objections",
+   "t": "Four hard objections",
+   "g": "ਜੇ ਬੁਝੈ",
+   "lede": "Try each objection yourself before opening the study’s reply.",
+   "prompt": "Which of the five misreadings have you met most often, or held yourself?",
+   "parts": [
+    {
+     "md": "The hard objections and safeguards",
+     "paras": [
+      0,
+      3
+     ],
+     "style": "ask",
+     "h2": "The objections"
+    },
+    {
+     "md": "The hard objections and safeguards",
+     "paras": [
+      4,
+      4
+     ],
+     "h2": "A safeguard"
+    },
+    {
+     "misreads": "all"
+    }
+   ]
+  },
+  {
+   "s": "Present",
+   "t": "Present understanding: three passages, three different claims",
+   "g": "ਵੇਖੈ",
+   "prompt": "",
+   "parts": [
+    {
+     "resolve": [
+      {
+       "md": "The central distinction"
+      },
+      {
+       "md": "Present understanding",
+       "h2": "The present reading"
+      }
+     ]
+    },
+    {
+     "deps": true,
+     "h2": "How the passages lean on each other"
+    },
+    {
+     "figure": true
+    },
+    {
+     "examples": {
+      "title": "Three everyday pictures of far, near and being seen",
+      "items": [
+       {
+        "pic": "ruled",
+        "h": "A guiding line already on the page",
+        "t": "This picture is the study’s own, for ਦੂਰਿ: a reader looks everywhere for a guiding line that is already on the page, and does not yet recognise it. The line was never far.",
+        "stops": "It pictures not recognising. The salok’s near and far also stand beside ਕਰਮੀ, conduct, which looking harder does not cover. The study warns as well against taking every distress as distance."
+       },
+       {
+        "pic": "sun",
+        "h": "The sun on an overcast day",
+        "t": "On an overcast day the sun seems far, and the day is still lit by it. Nothing about the sun has changed. One of pauri 3’s singers says ਦਿਸੈ ਦੂਰਿ, seems far, and the very next says ਹਾਦਰਾ ਹਦੂਰਿ.",
+        "stops": "The sun does not see. Pauri 30 says ਓਹੁ ਵੇਖੈ, that one sees, and the wonder there is that the seeing runs one way. Clouds also clear by themselves, while the salok speaks of conduct and labour."
+       },
+       {
+        "pic": "ring",
+        "h": "One circle with no outside",
+        "t": "Draw one circle round every point on a page and none is left outside it. Inside, the points still differ: some lie close to the middle and some out at the rim. Pauri 2 says no one is outside Hukam, and the salok still says ਕੇ ਨੇੜੈ ਕੇ ਦੂਰਿ.",
+        "stops": "A circle has a middle you can measure from. The salok gives no measure and names no place, and the study reads near and far as a relation, not a position. A drawn point also cannot act. The salok says ਕਰਮੀ ਆਪੋ ਆਪਣੀ."
+       }
+      ]
+     }
+    },
+    {
+     "glossary": "all"
+    },
+    {
+     "md": "First-person scribing reflection",
+     "h2": "As a scribe"
+    },
+    {
+     "remaining": true
+    },
+    {
+     "kids": true
+    },
+    {
+     "notes": true
+    },
+    {
+     "status": true
+    }
+   ]
+  }
+ ]
 }

@@ -1,87 +1,431 @@
 {
-  "question_id": "AQ-829ddfab7e42e42074277da4",
-  "slug": "keti-chhuti",
-  "short": "Many released alongside",
-  "source": "Jap, closing salok, read with pauris 2, 15, 33, 34 and 38",
-  "lines": ["ਨਾਨਕ ਤੇ ਮੁਖ ਉਜਲੇ ਕੇਤੀ ਛੁਟੀ ਨਾਲਿ ॥੧॥"],
-  "unused": ["Comparison with archived work", "Living glossary and metaphor"],
-  "checked_lines": [
-    {"text": "ਕੇਤੀਆ ਖਾਣੀ ਕੇਤੀਆ ਬਾਣੀ ਕੇਤੇ ਪਾਤ ਨਰਿੰਦ ॥", "ang": 7, "checked": "srigranth.org, 2026-12-02"}
-  ],
-  "terms": [
-    {"g": "ਆਪੋ ਆਪਣੀ", "e": "each one’s own: particular, not isolated", "p": 2},
-    {"g": "ਕੇਤੀ", "e": "many: a wider company than ਤੇ", "p": 3},
-    {"g": "ਛੁਟੀ", "e": "released: the many are its subject", "p": 3},
-    {"g": "ਨਾਲਿ", "e": "alongside, in company", "p": 4},
-    {"g": "ਤਰੈ ਤਾਰੇ", "e": "crosses, and carries across", "p": 4}
-  ],
-  "pages": [
+ "question_id": "AQ-829ddfab7e42e42074277da4",
+ "slug": "keti-chhuti",
+ "short": "Many released alongside",
+ "source": "Jap, closing salok, read with pauris 2, 15, 33, 34 and 38",
+ "lines": [
+  "ਨਾਨਕ ਤੇ ਮੁਖ ਉਜਲੇ ਕੇਤੀ ਛੁਟੀ ਨਾਲਿ ॥੧॥"
+ ],
+ "unused": [
+  "Comparison with archived work",
+  "Living glossary and metaphor"
+ ],
+ "checked_lines": [
+  {
+   "text": "ਕੇਤੀਆ ਖਾਣੀ ਕੇਤੀਆ ਬਾਣੀ ਕੇਤੇ ਪਾਤ ਨਰਿੰਦ ॥",
+   "ang": 7,
+   "checked": "srigranth.org, 2026-12-02"
+  }
+ ],
+ "terms": [
+  {
+   "g": "ਆਪੋ ਆਪਣੀ",
+   "e": "each one’s own: particular, not isolated",
+   "p": 2
+  },
+  {
+   "g": "ਕੇਤੀ",
+   "e": "many: a wider company than ਤੇ",
+   "p": 3
+  },
+  {
+   "g": "ਛੁਟੀ",
+   "e": "released: the many are its subject",
+   "p": 3
+  },
+  {
+   "g": "ਨਾਲਿ",
+   "e": "alongside, in company",
+   "p": 4
+  },
+  {
+   "g": "ਤਰੈ ਤਾਰੇ",
+   "e": "crosses, and carries across",
+   "p": 4
+  }
+ ],
+ "pages": [
+  {
+   "s": "Tension",
+   "t": "The salok tells people apart, then ends with many released alongside",
+   "g": "ਕੇਤੀ ਛੁਟੀ ਨਾਲਿ",
+   "lede": "If near and far were a fixed ranking of persons, the salok could have stopped at the bright faces. It goes on for three more words.",
+   "prompt": "Read only the last three words: ਕੇਤੀ ਛੁਟੀ ਨਾਲਿ. Who is released? Alongside whom? And who, if anyone, is said to release them?",
+   "parts": [
     {
-      "s": "Tension", "t": "The salok tells people apart, then ends with many released alongside", "g": "ਕੇਤੀ ਛੁਟੀ ਨਾਲਿ",
-      "lede": "If near and far were a fixed ranking of persons, the salok could have stopped at the bright faces. It goes on for three more words.",
-      "prompt": "Read only the last three words: ਕੇਤੀ ਛੁਟੀ ਨਾਲਿ. Who is released? Alongside whom? And who, if anyone, is said to release them?",
-      "parts": [
-        {"lead": true, "skip": true},
-        {"md": "Complete primary unit and anchor", "paras": [0, 1], "h2": "The salok, read from its ending"}
-      ]
+     "lead": true,
+     "skip": true
     },
     {
-      "s": "One’s own", "t": "Before the ending: each one’s own conduct, remembrance and labour", "g": "ਆਪੋ ਆਪਣੀ",
-      "prompt": "ਆਪੋ ਆਪਣੀ says the conduct is each one’s own. Does “my own” have to mean “touching no one else”?",
-      "parts": [
-        {"verse": "Closing salok", "lines": [5, 6], "hl": ["ਕਰਮੀ", "ਕੇ", "ਜਿਨੀ", "ਗਏ", "ਘਾਲਿ"]},
-        {"md": "Grammar: from individual conduct to shared release", "paras": [0, 1], "h2": "From ਕੇ to ਜਿਨੀ"},
-        {"grammar": [0, 1, 3], "h2": "The study’s notes on these words"}
-      ]
-    },
-    {
-      "s": "Ending", "t": "The ending changes its subject: ਤੇ, then ਕੇਤੀ", "g": "ਤੇ ਮੁਖ ਉਜਲੇ",
-      "prompt": "The line does not say “they released many”. It says many were released, alongside. What is lost if you translate it the first way?",
-      "parts": [
-        {"verse": "Closing salok", "lines": [7, 7], "hl": ["ਤੇ", "ਕੇਤੀ", "ਛੁਟੀ", "ਨਾਲਿ"]},
-        {"md": "Grammar: from individual conduct to shared release", "paras": [2, 3], "h2": "Bright faces, then many released"},
-        {"grammar": [5, 2, 6], "h2": "The study’s notes on the ending"},
-        {"deep": "keti"}
-      ]
-    },
-    {
-      "s": "Pauri 15", "t": "Jap explains Jap: ਤਰੈ ਤਾਰੇ in pauri 15", "g": "ਤਰੈ ਤਾਰੇ",
-      "prompt": "Pauri 15 names ਗੁਰੁ and ਸਿਖ. The salok names no one after ਨਾਲਿ. What does each passage gain by what it says, and by what it leaves unsaid?",
-      "parts": [
-        {"md": "Jap explains Jap: the earlier shape of shared transformation", "h2": "An earlier shape of the same thing"},
-        {"grammar": [4], "h2": "The study’s note on ਤਰੈ ਤਾਰੇ"},
-        {"deep": "naal"}
-      ]
-    },
-    {
-      "s": "Limits", "t": "What the ending does not prove", "g": "ਉਤਮੁ ਨੀਚੁ ਨ ਕੋਇ",
-      "prompt": "The study says its reading works “as a constraint, not as a formal proof”. What is the difference, and why does it matter here?",
-      "parts": [
-        {"facing": [
-          {"verse": "Pauri 2", "lines": [5, 6], "h": "Pauri 2", "hl": ["ਅੰਦਰਿ", "ਬਾਹਰਿ", "ਹਉਮੈ"]},
-          {"verse": "Pauri 33", "lines": [7, 8], "h": "Pauri 33", "hl": ["ਜੋਰੁ", "ਉਤਮੁ", "ਨੀਚੁ"]}
-        ]},
-        {"md": "The necessary counterweights"},
-        {"objections": "all", "h2": "Three limits, in brief"},
-        {"md": "Guards and application"}
-      ]
-    },
-    {
-      "s": "Present", "t": "Present understanding: one’s own conduct, a shared fruit", "g": "ਨਾਲਿ",
-      "prompt": "",
-      "parts": [
-        {"resolve": [
-          {"md": "Complete primary unit and anchor", "paras": [2, 2], "h2": "Held together"},
-          {"md": "Present understanding and first-person reflection", "paras": [0, 0], "h2": "The present reading"}
-        ]},
-        {"figure": true},
-        {"glossary": "all"},
-        {"md": "Present understanding and first-person reflection", "paras": [1, 1], "h2": "As a scribe"},
-        {"deps": true, "h2": "How the passages lean on each other"},
-        {"remaining": true},
-        {"notes": true},
-        {"status": true}
-      ]
+     "md": "Complete primary unit and anchor",
+     "paras": [
+      0,
+      1
+     ],
+     "h2": "The salok, read from its ending"
     }
-  ]
+   ]
+  },
+  {
+   "s": "One’s own",
+   "t": "Before the ending: each one’s own conduct, remembrance and labour",
+   "g": "ਆਪੋ ਆਪਣੀ",
+   "prompt": "ਆਪੋ ਆਪਣੀ says the conduct is each one’s own. Does “my own” have to mean “touching no one else”?",
+   "parts": [
+    {
+     "verse": "Closing salok",
+     "lines": [
+      5,
+      6
+     ],
+     "hl": [
+      "ਕਰਮੀ",
+      "ਕੇ",
+      "ਜਿਨੀ",
+      "ਗਏ",
+      "ਘਾਲਿ"
+     ]
+    },
+    {
+     "md": "Grammar: from individual conduct to shared release",
+     "paras": [
+      0,
+      1
+     ],
+     "h2": "From ਕੇ to ਜਿਨੀ"
+    },
+    {
+     "grammar": [
+      0,
+      1,
+      3
+     ],
+     "h2": "The study’s notes on these words"
+    }
+   ]
+  },
+  {
+   "s": "Ending",
+   "t": "The ending changes its subject: ਤੇ, then ਕੇਤੀ",
+   "g": "ਤੇ ਮੁਖ ਉਜਲੇ",
+   "prompt": "The line does not say “they released many”. It says many were released, alongside. What is lost if you translate it the first way?",
+   "parts": [
+    {
+     "walk": {
+      "verse": "Closing salok",
+      "lines": [
+       6,
+       7
+      ],
+      "title": "The ending, a word at a time",
+      "steps": [
+       {
+        "k": "ਜਿਨੀ",
+        "ln": 6,
+        "hl": [
+         "ਜਿਨੀ"
+        ],
+        "t": "Those who. A plural, and the doers of the verb that follows. The word waits for its answer in the next line."
+       },
+       {
+        "k": "ਨਾਮੁ ਧਿਆਇਆ",
+        "ln": 6,
+        "hl": [
+         "ਨਾਮੁ",
+         "ਧਿਆਇਆ",
+         "ਮਸਕਤਿ",
+         "ਘਾਲਿ"
+        ],
+        "t": "They attended to Naam, and went having done their labour. ਮਸਕਤਿ is exertion. Nothing here makes it a coin that buys a rank."
+       },
+       {
+        "k": "ਤੇ ਮੁਖ ਉਜਲੇ",
+        "ln": 7,
+        "hl": [
+         "ਤੇ",
+         "ਮੁਖ",
+         "ਉਜਲੇ"
+        ],
+        "t": "Those ones: bright faces. ਤੇ answers ਜਿਨੀ. The brightness is a picture of how they stand. It is not a complexion, and not a badge that others can check."
+       },
+       {
+        "k": "ਕੇਤੀ",
+        "ln": 7,
+        "hl": [
+         "ਕੇਤੀ"
+        ],
+        "t": "So many. Here the sentence takes a new subject. It is no longer the ones with bright faces. No number is given, and the word is not ਸਭੁ, all."
+       },
+       {
+        "k": "ਛੁਟੀ",
+        "ln": 7,
+        "hl": [
+         "ਛੁਟੀ"
+        ],
+        "t": "Were released. The many are the subject of this verb: they are the ones released. The line does not say ‘those ones freed them’."
+       },
+       {
+        "k": "ਨਾਲਿ",
+        "ln": 7,
+        "hl": [
+         "ਨਾਲਿ"
+        ],
+        "t": "Alongside. It most naturally points back to those of ਜਿਨੀ and ਤੇ. It says with whom. It does not say by what means, and it does not say every companion is released."
+       }
+      ]
+     }
+    },
+    {
+     "md": "Grammar: from individual conduct to shared release",
+     "paras": [
+      2,
+      3
+     ],
+     "h2": "Bright faces, then many released"
+    },
+    {
+     "grammar": [
+      5,
+      2,
+      6
+     ],
+     "h2": "The study’s notes on the ending"
+    },
+    {
+     "deep": "keti"
+    }
+   ]
+  },
+  {
+   "s": "Pauri 15",
+   "t": "Jap explains Jap: ਤਰੈ ਤਾਰੇ in pauri 15",
+   "g": "ਤਰੈ ਤਾਰੇ",
+   "prompt": "Pauri 15 names ਗੁਰੁ and ਸਿਖ. The salok names no one after ਨਾਲਿ. What does each passage gain by what it says, and by what it leaves unsaid?",
+   "parts": [
+    {
+     "walk": {
+      "verse": "Pauri 15",
+      "h2": "An earlier shape of the same thing",
+      "title": "Pauri 15, a step at a time",
+      "steps": [
+       {
+        "k": "ਮੰਨੈ",
+        "ln": [
+         1,
+         4
+        ],
+        "hl": [
+         "ਮੰਨੈ"
+        ],
+        "t": "Four lines open on the same word. Each says what comes with ਮੰਨੈ."
+       },
+       {
+        "k": "ਮੋਖੁ ਦੁਆਰੁ",
+        "ln": 1,
+        "hl": [
+         "ਪਾਵਹਿ",
+         "ਮੋਖੁ",
+         "ਦੁਆਰੁ"
+        ],
+        "t": "They find the door of release. Read alone, this could be one person’s gain."
+       },
+       {
+        "k": "ਪਰਵਾਰੈ",
+        "ln": 2,
+        "hl": [
+         "ਪਰਵਾਰੈ",
+         "ਸਾਧਾਰੁ"
+        ],
+        "t": "The very next line brings in the family, ਪਰਵਾਰੈ, and support for it. Release and other people stand in neighbouring lines."
+       },
+       {
+        "k": "ਤਰੈ ਤਾਰੇ",
+        "ln": 3,
+        "hl": [
+         "ਤਰੈ",
+         "ਤਾਰੇ"
+        ],
+        "t": "Crosses, and carries across. Two forms of one verb, side by side: one’s own crossing, and another being helped to cross."
+       },
+       {
+        "k": "ਗੁਰੁ ਸਿਖ",
+        "ln": 3,
+        "hl": [
+         "ਗੁਰੁ",
+         "ਸਿਖ"
+        ],
+        "t": "Here the two sides are written out, ਗੁਰੁ and ਸਿਖ. In the salok’s last line they are not. How the two words share the two verbs, the study leaves for more comparison."
+       },
+       {
+        "k": "The ending",
+        "ln": [
+         5,
+         6
+        ],
+        "hl": [
+         "ਨਾਮੁ",
+         "ਮੰਨਿ",
+         "ਜਾਣੈ"
+        ],
+        "t": "The pauri ends on ਨਾਮੁ, and on one who knows it within. It does not end on a rescuer’s achievement."
+       }
+      ]
+     }
+    },
+    {
+     "md": "Jap explains Jap: the earlier shape of shared transformation",
+     "paras": [
+      2,
+      2
+     ],
+     "notitle": true
+    },
+    {
+     "md": "Jap explains Jap: the earlier shape of shared transformation",
+     "paras": [
+      0,
+      1
+     ],
+     "skip": true
+    },
+    {
+     "grammar": [
+      4
+     ],
+     "h2": "The study’s note on ਤਰੈ ਤਾਰੇ"
+    },
+    {
+     "deep": "naal"
+    }
+   ]
+  },
+  {
+   "s": "Limits",
+   "t": "What the ending does not prove",
+   "g": "ਉਤਮੁ ਨੀਚੁ ਨ ਕੋਇ",
+   "prompt": "The study says its reading works “as a constraint, not as a formal proof”. What is the difference, and why does it matter here?",
+   "parts": [
+    {
+     "facing": [
+      {
+       "verse": "Pauri 2",
+       "lines": [
+        5,
+        6
+       ],
+       "h": "Pauri 2",
+       "hl": [
+        "ਅੰਦਰਿ",
+        "ਬਾਹਰਿ",
+        "ਹਉਮੈ"
+       ]
+      },
+      {
+       "verse": "Pauri 33",
+       "lines": [
+        7,
+        8
+       ],
+       "h": "Pauri 33",
+       "hl": [
+        "ਜੋਰੁ",
+        "ਉਤਮੁ",
+        "ਨੀਚੁ"
+       ]
+      }
+     ]
+    },
+    {
+     "md": "The necessary counterweights"
+    },
+    {
+     "objections": "all",
+     "h2": "Three limits, in brief"
+    },
+    {
+     "md": "Guards and application"
+    }
+   ]
+  },
+  {
+   "s": "Present",
+   "t": "Present understanding: one’s own conduct, a shared fruit",
+   "g": "ਨਾਲਿ",
+   "prompt": "",
+   "parts": [
+    {
+     "resolve": [
+      {
+       "md": "Complete primary unit and anchor",
+       "paras": [
+        2,
+        2
+       ],
+       "h2": "Held together"
+      },
+      {
+       "md": "Present understanding and first-person reflection",
+       "paras": [
+        0,
+        0
+       ],
+       "h2": "The present reading"
+      }
+     ]
+    },
+    {
+     "figure": true
+    },
+    {
+     "examples": {
+      "title": "Three pictures the study itself uses",
+      "items": [
+       {
+        "pic": "pen",
+        "h": "A stroke, and everyone who reads it",
+        "t": "The study’s picture for ਆਪੋ ਆਪਣੀ: a stroke belongs to the hand that writes it, and how clearly it can be read affects everyone who reads the page. What I do is mine to answer for. That does not make it mine alone.",
+        "stops": "It shows one person’s work reaching others. It does not show release, and the study does not say that a careful scribe frees a reader."
+       },
+       {
+        "pic": "mirror",
+        "h": "A polished mirror",
+        "t": "The study’s picture for ਉਜਲੇ: a polished mirror may reflect light, but the reflection is not proof that the mirror made the light. Bright faces are not a certificate the bright can hand to themselves.",
+        "stops": "A mirror can be polished on purpose, in order to be admired. The salok names Naam and labour, and its last verb belongs to the many: ਕੇਤੀ ਛੁਟੀ."
+       },
+       {
+        "pic": "lamp",
+        "h": "One lamp, many readers",
+        "t": "The study’s picture for ਨਾਲਿ: one lamp can make a shared manuscript readable, and each reader still has to attend to the words. The lamp does not own what the readers understand.",
+        "stops": "The study says this is an illustration, not a cause stated in Gurbani, and that it gives no teacher or group a guaranteed authority. The line says alongside. It does not say how."
+       }
+      ]
+     }
+    },
+    {
+     "glossary": "all"
+    },
+    {
+     "md": "Present understanding and first-person reflection",
+     "paras": [
+      1,
+      1
+     ],
+     "h2": "As a scribe"
+    },
+    {
+     "deps": true,
+     "h2": "How the passages lean on each other"
+    },
+    {
+     "remaining": true
+    },
+    {
+     "notes": true
+    },
+    {
+     "status": true
+    }
+   ]
+  }
+ ]
 }

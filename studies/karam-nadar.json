@@ -1,103 +1,689 @@
 {
-  "question_id": "AQ-0ac3bc28b579c0c15833267f",
-  "slug": "karam-nadar",
-  "short": "Conduct, favour and labour",
-  "source": "Jap, pauris 4, 34 and 38, with the closing salok",
-  "lines": ["ਨਦਰੀ ਕਰਮਿ ਪਵੈ ਨੀਸਾਣੁ ॥", "ਜਿਨ ਕਉ ਨਦਰਿ ਕਰਮੁ ਤਿਨ ਕਾਰ ॥"],
-  "replace": [
-    [" The whole text of each unit used is included in the evidence records, not combined into a fictitious single composition.", ""]
-  ],
-  "checked_lines": [
-    {"text": "ਗਿਆਨ ਖੰਡ ਕਾ ਆਖਹੁ ਕਰਮੁ ॥", "ang": 7, "checked": "srigranth.org, 2026-12-02"},
-    {"text": "ਕੇਤੀਆ ਕਰਮ ਭੂਮੀ ਮੇਰ ਕੇਤੇ ਕੇਤੇ ਧੂ ਉਪਦੇਸ ॥", "ang": 7, "checked": "srigranth.org, 2026-12-02"}
-  ],
-  "terms": [
-    {"g": "ਕਰਮੀ", "e": "by conduct, each their own", "p": 2},
-    {"g": "ਮਸਕਤਿ ਘਾਲਿ", "e": "labour undertaken", "p": 2},
-    {"g": "ਕਰਮਿ", "e": "in ਨਦਰੀ ਕਰਮਿ: by favour", "p": 3},
-    {"g": "ਨੀਸਾਣੁ", "e": "the mark that falls", "p": 3},
-    {"g": "ਕਰਮੁ", "e": "favour, beside ਨਦਰਿ", "p": 4},
-    {"g": "ਨਦਰਿ", "e": "the gracious glance", "p": 4},
-    {"g": "ਕਪੜਾ", "e": "garment, or honour: left open", "p": 5}
-  ],
-  "pages": [
-    {
-      "s": "Tension", "t": "One stem, several endings: ਕਰਮੀ, ਕਰਮੁ, ਕਰਮਿ", "g": "ਕਰਮੀ ਕਰਮੁ ਕਰਮਿ",
-      "lede": "The same stem stands beside deeds in one line and beside the gracious glance in another. Does the spelling settle what it means?",
-      "prompt": "Before reading the study: in ਕਰਮੀ ਕਰਮੀ and in ਨਦਰੀ ਕਰਮਿ, would you translate the ਕਰਮ word the same way? Why, or why not?",
-      "parts": [
-        {"lead": true, "skip": true},
-        {"facing": [
-          {"verse": "Pauri 34", "lines": [6, 9], "h": "Pauri 34", "hl": ["ਕਰਮੀ", "ਕਰਮਿ", "ਨਦਰੀ"]},
-          {"verse": "Pauri 38", "lines": [6, 7], "h": "Pauri 38", "hl": ["ਕਰਮੁ", "ਨਦਰਿ", "ਨਦਰੀ"]},
-          {"verse": "Closing salok", "lines": [5, 6], "h": "Closing salok", "hl": ["ਕਰਮੀ", "ਮਸਕਤਿ", "ਘਾਲਿ"]}
-        ]},
-        {"md": "Reading anchor", "paras": [0, 0], "h2": "Where the reading is anchored"},
-        {"md": "Reading anchor", "paras": [1, 14], "skip": true}
-      ]
-    },
-    {
-      "s": "Salok", "t": "The closing salok: conduct and labour", "g": "ਮਸਕਤਿ ਘਾਲਿ",
-      "prompt": "ਗਏ ਮਸਕਤਿ ਘਾਲਿ: they went, having laboured. What kind of labour do you think the line has in view, and what does it leave unsaid about reward?",
-      "parts": [
-        {"verse": "Closing salok", "hl": ["ਕਰਮੀ", "ਮਸਕਤਿ", "ਘਾਲਿ"]},
-        {"md": "The closing salok: labour and discernment"},
-        {"grammar": [0, 5], "h2": "Readings kept open in the salok"}
-      ]
-    },
-    {
-      "s": "Pauri 34", "t": "Pauri 34: conduct is weighed, and a mark is received", "g": "ਨਦਰੀ ਕਰਮਿ",
-      "prompt": "The mark ‘falls’ (ਪਵੈ); nobody is said to make it. What does that verb do to the idea of earning the mark?",
-      "parts": [
-        {"verse": "Pauri 34", "hl": ["ਕਰਮੀ", "ਕਰਮਿ", "ਨਦਰੀ"], "small": true},
-        {"md": "Pauri 34: discernment and marking are not the same construction"},
-        {"grammar": [1, 3], "h2": "Readings kept open in pauri 34"}
-      ]
-    },
-    {
-      "s": "Pauri 38", "t": "Pauri 38: favour and work in one sentence", "g": "ਨਦਰਿ ਕਰਮੁ",
-      "prompt": "The sentence joins ਨਦਰਿ ਕਰਮੁ and ਕਾਰ without saying which comes first. What do you tend to add to it when you read it?",
-      "parts": [
-        {"verse": "Pauri 38", "hl": ["ਨਦਰਿ", "ਕਰਮੁ", "ਕਾਰ", "ਨਦਰੀ"]},
-        {"md": "Pauri 38: grace and work in the same sentence"},
-        {"grammar": [4, 6], "h2": "Readings kept open in pauri 38"}
-      ]
-    },
-    {
-      "s": "Pauri 4", "t": "Pauri 4: the same form in another frame", "g": "ਕਰਮੀ ਆਵੈ ਕਪੜਾ",
-      "prompt": "In pauri 4 the giver gives (ਦਾਤਿ ਕਰੇ ਦਾਤਾਰੁ) before ਕਰਮੀ is mentioned. Does that setting tilt how you hear ਕਰਮੀ there?",
-      "parts": [
-        {"verse": "Pauri 4", "hl": ["ਕਰਮੀ", "ਨਦਰੀ", "ਦਾਤਿ"]},
-        {"md": "Pauri 4 is a necessary grammatical safeguard"},
-        {"grammar": [2], "h2": "A reading kept open"},
-        {"deep": "forms"}
-      ]
-    },
-    {
-      "s": "Words", "t": "Four words, held apart", "g": "ਨਦਰਿ",
-      "prompt": "Which of the four refused readings is closest to how you were first taught these words?",
-      "parts": [
-        {"md": "The apparent tension: no independent ਜੋਰੁ, yet actual labour"},
-        {"md": "Voice and agency", "h2": "Who speaks, and who acts, passage by passage"},
-        {"md": "Grammatical alternatives and confidence", "skip": true},
-        {"md": "Objections and safeguards", "skip": true},
-        {"misreads": "all", "h2": "Four readings the study refuses"}
-      ]
-    },
-    {
-      "s": "Present", "t": "Present understanding: taking part, without sovereignty", "g": "ਤਿਨ ਕਾਰ",
-      "prompt": "",
-      "parts": [
-        {"resolve": [
-          {"md": "Present understanding", "h2": "The present reading"}
-        ]},
-        {"deps": true, "h2": "What each passage brings"},
-        {"figure": true},
-        {"md": "First-person scribing reflection", "h2": "As a scribe"},
-        {"md": "Questions retained", "h2": "What this study leaves open"},
-        {"notes": true},
-        {"status": true}
-      ]
-    }
+ "question_id": "AQ-0ac3bc28b579c0c15833267f",
+ "slug": "karam-nadar",
+ "short": "Conduct, favour and labour",
+ "source": "Jap, pauris 4, 34 and 38, with the closing salok",
+ "lines": [
+  "ਨਦਰੀ ਕਰਮਿ ਪਵੈ ਨੀਸਾਣੁ ॥",
+  "ਜਿਨ ਕਉ ਨਦਰਿ ਕਰਮੁ ਤਿਨ ਕਾਰ ॥"
+ ],
+ "replace": [
+  [
+   " The whole text of each unit used is included in the evidence records, not combined into a fictitious single composition.",
+   ""
   ]
+ ],
+ "checked_lines": [
+  {
+   "text": "ਗਿਆਨ ਖੰਡ ਕਾ ਆਖਹੁ ਕਰਮੁ ॥",
+   "ang": 7,
+   "checked": "srigranth.org, 2026-12-02"
+  },
+  {
+   "text": "ਕੇਤੀਆ ਕਰਮ ਭੂਮੀ ਮੇਰ ਕੇਤੇ ਕੇਤੇ ਧੂ ਉਪਦੇਸ ॥",
+   "ang": 7,
+   "checked": "srigranth.org, 2026-12-02"
+  }
+ ],
+ "terms": [
+  {
+   "g": "ਕਰਮੀ",
+   "e": "by conduct, each their own",
+   "p": 2
+  },
+  {
+   "g": "ਮਸਕਤਿ ਘਾਲਿ",
+   "e": "labour undertaken",
+   "p": 2
+  },
+  {
+   "g": "ਕਰਮਿ",
+   "e": "in ਨਦਰੀ ਕਰਮਿ: by favour",
+   "p": 3
+  },
+  {
+   "g": "ਨੀਸਾਣੁ",
+   "e": "the mark that falls",
+   "p": 3
+  },
+  {
+   "g": "ਕਰਮੁ",
+   "e": "favour, beside ਨਦਰਿ",
+   "p": 4
+  },
+  {
+   "g": "ਨਦਰਿ",
+   "e": "the gracious glance",
+   "p": 4
+  },
+  {
+   "g": "ਕਪੜਾ",
+   "e": "garment, or honour: left open",
+   "p": 5
+  }
+ ],
+ "pages": [
+  {
+   "s": "Tension",
+   "t": "One stem, several endings: ਕਰਮੀ, ਕਰਮੁ, ਕਰਮਿ",
+   "g": "ਕਰਮੀ ਕਰਮੁ ਕਰਮਿ",
+   "lede": "The same stem stands beside deeds in one line and beside the gracious glance in another. Does the spelling settle what it means?",
+   "prompt": "Before reading the study: in ਕਰਮੀ ਕਰਮੀ and in ਨਦਰੀ ਕਰਮਿ, would you translate the ਕਰਮ word the same way? Why, or why not?",
+   "parts": [
+    {
+     "lead": true,
+     "skip": true
+    },
+    {
+     "facing": [
+      {
+       "verse": "Pauri 34",
+       "lines": [
+        6,
+        9
+       ],
+       "h": "Pauri 34",
+       "hl": [
+        "ਕਰਮੀ",
+        "ਕਰਮਿ",
+        "ਨਦਰੀ"
+       ]
+      },
+      {
+       "verse": "Pauri 38",
+       "lines": [
+        6,
+        7
+       ],
+       "h": "Pauri 38",
+       "hl": [
+        "ਕਰਮੁ",
+        "ਨਦਰਿ",
+        "ਨਦਰੀ"
+       ]
+      },
+      {
+       "verse": "Closing salok",
+       "lines": [
+        5,
+        6
+       ],
+       "h": "Closing salok",
+       "hl": [
+        "ਕਰਮੀ",
+        "ਮਸਕਤਿ",
+        "ਘਾਲਿ"
+       ]
+      }
+     ]
+    },
+    {
+     "md": "Reading anchor",
+     "paras": [
+      0,
+      0
+     ],
+     "h2": "Where the reading is anchored"
+    },
+    {
+     "md": "Reading anchor",
+     "paras": [
+      1,
+      14
+     ],
+     "skip": true
+    }
+   ]
+  },
+  {
+   "s": "Salok",
+   "t": "The closing salok: conduct and labour",
+   "g": "ਮਸਕਤਿ ਘਾਲਿ",
+   "prompt": "ਗਏ ਮਸਕਤਿ ਘਾਲਿ: they went, having laboured. What kind of labour do you think the line has in view, and what does it leave unsaid about reward?",
+   "parts": [
+    {
+     "walk": {
+      "verse": "Closing salok",
+      "lines": [
+       2,
+       7
+      ],
+      "title": "The salok, a few words at a time",
+      "steps": [
+       {
+        "k": "What is given",
+        "ln": [
+         2,
+         3
+        ],
+        "hl": [
+         "ਪਵਣੁ",
+         "ਪਾਣੀ",
+         "ਧਰਤਿ",
+         "ਦਿਵਸੁ",
+         "ਰਾਤਿ"
+        ],
+        "t": "Air, water, earth, day and night. The salok sets out the conditions before any person does anything. No one in it is said to make them."
+       },
+       {
+        "k": "ਸਗਲ ਜਗਤੁ",
+        "ln": 3,
+        "hl": [
+         "ਖੇਲੈ",
+         "ਸਗਲ",
+         "ਜਗਤੁ"
+        ],
+        "t": "The whole world plays within them. The field is shared."
+       },
+       {
+        "k": "ਵਾਚੈ ਧਰਮੁ",
+        "ln": 4,
+        "hl": [
+         "ਚੰਗਿਆਈਆ",
+         "ਬੁਰਿਆਈਆ",
+         "ਵਾਚੈ",
+         "ਧਰਮੁ",
+         "ਹਦੂਰਿ"
+        ],
+        "t": "Good deeds and bad are read out in the presence. Telling apart comes into the shared field. It does not replace it."
+       },
+       {
+        "k": "ਕਰਮੀ",
+        "ln": 5,
+        "hl": [
+         "ਕਰਮੀ",
+         "ਆਪੋ",
+         "ਆਪਣੀ"
+        ],
+        "t": "By conduct, each one’s own. Here ਕਰਮੀ stands right after good and bad deeds, and the study is confident it means conduct."
+       },
+       {
+        "k": "ਕੇ … ਕੇ",
+        "ln": 5,
+        "hl": [
+         "ਕੇ",
+         "ਨੇੜੈ",
+         "ਦੂਰਿ"
+        ],
+        "t": "Some near, some far. The study does not turn this into a measured distance."
+       },
+       {
+        "k": "ਮਸਕਤਿ ਘਾਲਿ",
+        "ln": 6,
+        "hl": [
+         "ਨਾਮੁ",
+         "ਧਿਆਇਆ",
+         "ਮਸਕਤਿ",
+         "ਘਾਲਿ"
+        ],
+        "t": "ਮਸਕਤਿ names exertion, and ਘਾਲਿ most likely the labour undertaken. They stand in the same line as attending to Naam."
+       },
+       {
+        "k": "No ਨਦਰਿ",
+        "ln": 7,
+        "hl": [
+         "ਕੇਤੀ",
+         "ਛੁਟੀ",
+         "ਨਾਲਿ"
+        ],
+        "t": "The salok ends with many released alongside. The word ਨਦਰਿ does not come in the salok at all. The study brings it in from pauris 34 and 38."
+       }
+      ]
+     }
+    },
+    {
+     "md": "The closing salok: labour and discernment"
+    },
+    {
+     "grammar": [
+      0,
+      5
+     ],
+     "h2": "Readings kept open in the salok"
+    }
+   ]
+  },
+  {
+   "s": "Pauri 34",
+   "t": "Pauri 34: conduct is weighed, and a mark is received",
+   "g": "ਨਦਰੀ ਕਰਮਿ",
+   "prompt": "The mark ‘falls’ (ਪਵੈ); nobody is said to make it. What does that verb do to the idea of earning the mark?",
+   "parts": [
+    {
+     "walk": {
+      "verse": "Pauri 34",
+      "by": "line",
+      "title": "Pauri 34, in six movements",
+      "steps": [
+       {
+        "k": "The setting",
+        "ln": [
+         1,
+         2
+        ],
+        "hl": [
+         "ਰਾਤੀ",
+         "ਰੁਤੀ",
+         "ਥਿਤੀ",
+         "ਵਾਰ"
+        ],
+        "t": "Nights, seasons, dates and days; air, water, fire and the lower regions. The pauri starts from what is already there."
+       },
+       {
+        "k": "ਧਰਮ ਸਾਲ",
+        "ln": 3,
+        "hl": [
+         "ਧਰਤੀ",
+         "ਧਰਮ",
+         "ਸਾਲ"
+        ],
+        "t": "In the midst of these the earth is set, as a ਧਰਮ ਸਾਲ, a place for dharam."
+       },
+       {
+        "k": "The beings",
+        "ln": [
+         4,
+         5
+        ],
+        "hl": [
+         "ਜੀਅ",
+         "ਅਨੇਕ",
+         "ਅਨੰਤ"
+        ],
+        "t": "In it are beings of many ways and colours, with names beyond counting. They are placed there before anything is said of what they do."
+       },
+       {
+        "k": "ਕਰਮੀ ਕਰਮੀ",
+        "ln": [
+         6,
+         7
+        ],
+        "hl": [
+         "ਕਰਮੀ",
+         "ਵੀਚਾਰੁ",
+         "ਸਚਾ"
+        ],
+        "t": "Conduct by conduct, there is a weighing. It happens; no person is named as doing it. The next line says who is true: the One, and the court."
+       },
+       {
+        "k": "ਨਦਰੀ ਕਰਮਿ",
+        "ln": [
+         8,
+         9
+        ],
+        "hl": [
+         "ਪਰਵਾਣੁ",
+         "ਨਦਰੀ",
+         "ਕਰਮਿ",
+         "ਨੀਸਾਣੁ"
+        ],
+        "t": "A different sentence now. The accepted shine there, and the mark falls, ਪਵੈ. Nobody makes the mark for themselves. ਕਰਮਿ has a different ending from ਕਰਮੀ and stands beside ਨਦਰੀ."
+       },
+       {
+        "k": "Raw and ripe",
+        "ln": [
+         10,
+         11
+        ],
+        "hl": [
+         "ਕਚ",
+         "ਪਕਾਈ",
+         "ਓਥੈ"
+        ],
+        "t": "Raw and ripe are told apart there, and it becomes known on arriving there. The verdict is not one a person gives to themselves."
+       }
+      ]
+     }
+    },
+    {
+     "md": "Pauri 34: discernment and marking are not the same construction"
+    },
+    {
+     "grammar": [
+      1,
+      3
+     ],
+     "h2": "Readings kept open in pauri 34"
+    }
+   ]
+  },
+  {
+   "s": "Pauri 38",
+   "t": "Pauri 38: favour and work in one sentence",
+   "g": "ਨਦਰਿ ਕਰਮੁ",
+   "prompt": "The sentence joins ਨਦਰਿ ਕਰਮੁ and ਕਾਰ without saying which comes first. What do you tend to add to it when you read it?",
+   "parts": [
+    {
+     "walk": {
+      "verse": "Pauri 38",
+      "title": "The last three lines, a step at a time",
+      "steps": [
+       {
+        "k": "The workshop",
+        "ln": [
+         1,
+         4
+        ],
+        "hl": [
+         "ਜਤੁ",
+         "ਧੀਰਜੁ",
+         "ਮਤਿ",
+         "ਭਉ",
+         "ਤਪ",
+         "ਭਾਉ"
+        ],
+        "t": "Four lines of craft: restraint, patience, understanding, reverence, heat and love. The work is described in detail. It is not empty."
+       },
+       {
+        "k": "ਘੜੀਐ",
+        "ln": 5,
+        "hl": [
+         "ਘੜੀਐ"
+        ],
+        "t": "It is fashioned. The shaping is said without a human master named over it."
+       },
+       {
+        "k": "ਜਿਨ ਕਉ … ਤਿਨ",
+        "ln": 6,
+        "hl": [
+         "ਜਿਨ",
+         "ਕਉ",
+         "ਤਿਨ"
+        ],
+        "t": "Those to whom, and theirs. One sentence joins the two halves and makes them the same people."
+       },
+       {
+        "k": "ਨਦਰਿ ਕਰਮੁ",
+        "ln": 6,
+        "hl": [
+         "ਨਦਰਿ",
+         "ਕਰਮੁ"
+        ],
+        "t": "The glance, and ਕਰਮੁ. Here the word has its plain ending and stands beside ਨਦਰਿ. That, and the closing line, favour reading it as favour and not as a ledger of deeds."
+       },
+       {
+        "k": "ਕਾਰ",
+        "ln": 6,
+        "hl": [
+         "ਕਾਰ"
+        ],
+        "t": "The work. The line has no word for “they bought it by work” and none for “they do nothing”. The order of the two halves is not an order in time."
+       },
+       {
+        "k": "ਨਦਰੀ ਨਦਰਿ",
+        "ln": 7,
+        "hl": [
+         "ਨਦਰੀ",
+         "ਨਦਰਿ"
+        ],
+        "t": "The pauri ends on the glance, said twice. ਨਦਰਿ names a regard, not a payment owed for toil."
+       }
+      ]
+     }
+    },
+    {
+     "md": "Pauri 38: grace and work in the same sentence"
+    },
+    {
+     "grammar": [
+      4,
+      6
+     ],
+     "h2": "Readings kept open in pauri 38"
+    }
+   ]
+  },
+  {
+   "s": "Pauri 4",
+   "t": "Pauri 4: the same form in another frame",
+   "g": "ਕਰਮੀ ਆਵੈ ਕਪੜਾ",
+   "prompt": "In pauri 4 the giver gives (ਦਾਤਿ ਕਰੇ ਦਾਤਾਰੁ) before ਕਰਮੀ is mentioned. Does that setting tilt how you hear ਕਰਮੀ there?",
+   "parts": [
+    {
+     "walk": {
+      "verse": "Pauri 4",
+      "title": "Line 6, and the two ways of taking ਕਰਮੀ",
+      "steps": [
+       {
+        "k": "The frame",
+        "ln": [
+         2,
+         4
+        ],
+        "hl": [
+         "ਦਾਤਿ",
+         "ਦਾਤਾਰੁ",
+         "ਰਖੀਐ",
+         "ਬੋਲੀਐ"
+        ],
+        "t": "Before line 6 the pauri has named a giver who gives, and has asked what could be offered and what could be said. Any reading of line 6 has to fit this frame."
+       },
+       {
+        "k": "As deeds",
+        "ln": 6,
+        "hl": [
+         "ਕਰਮੀ",
+         "ਕਪੜਾ",
+         "ਨਦਰੀ",
+         "ਮੋਖੁ"
+        ],
+        "t": "One reading takes the two halves as a contrast: what comes by deeds, and release, which comes by the glance. ਕਰਮੀ would then mean conduct, as in pauri 34 and the salok."
+       },
+       {
+        "k": "As favour",
+        "ln": 6,
+        "hl": [
+         "ਕਰਮੀ",
+         "ਨਦਰੀ"
+        ],
+        "t": "The other takes ਕਰਮੀ and ਨਦਰੀ as two of a kind: both speak of what is given. The two words stand in matching places in the two halves of the line."
+       },
+       {
+        "k": "The ending",
+        "ln": 7,
+        "hl": [
+         "ਏਵੈ",
+         "ਜਾਣੀਐ"
+        ],
+        "t": "The last line turns to knowing, not to bargaining. The matching shape of the two halves does not decide between the readings, and what ਕਪੜਾ means needs more study too."
+       }
+      ]
+     }
+    },
+    {
+     "md": "Pauri 4 is a necessary grammatical safeguard"
+    },
+    {
+     "grammar": [
+      2
+     ],
+     "h2": "A reading kept open"
+    },
+    {
+     "map": {
+      "h2": "The ਕਰਮ forms across Jap",
+      "title": "Jap, pauri by pauri",
+      "intro": "These are the lines listed in the panel below, set in their places. The list may not be complete. Touch a marked square, or a line in the list, to see where it sits.",
+      "sets": [
+       {
+        "k": "ਕਰਮੀ"
+       },
+       {
+        "k": "ਕਰਮੁ, ਕਰਮਿ, ਕਰਮਾ"
+       },
+       {
+        "k": "ਕਰਮ"
+       }
+      ],
+      "marks": [
+       {
+        "at": 4,
+        "set": 0,
+        "g": "ਕਰਮੀ ਆਵੈ ਕਪੜਾ",
+        "t": "beside ਨਦਰੀ"
+       },
+       {
+        "at": 24,
+        "set": 0,
+        "g": "ਨਦਰੀ ਕਰਮੀ ਦਾਤਿ",
+        "t": "beside ਨਦਰੀ and ਦਾਤਿ, gift"
+       },
+       {
+        "at": 34,
+        "set": 0,
+        "g": "ਕਰਮੀ ਕਰਮੀ ਹੋਇ ਵੀਚਾਰੁ",
+        "t": "beside ਵੀਚਾਰੁ, weighing"
+       },
+       {
+        "at": "s2",
+        "set": 0,
+        "g": "ਕਰਮੀ ਆਪੋ ਆਪਣੀ",
+        "t": "each their own, after good and bad deeds"
+       },
+       {
+        "at": 6,
+        "set": 1,
+        "g": "ਵਿਣੁ ਕਰਮਾ ਕਿ ਮਿਲੈ ਲਈ",
+        "t": "ਕਰਮਾ: without it, what is received?"
+       },
+       {
+        "at": 25,
+        "set": 1,
+        "g": "ਬਹੁਤਾ ਕਰਮੁ ਲਿਖਿਆ ਨਾ ਜਾਇ",
+        "t": "ਕਰਮੁ: the giver’s, in the line before ਵਡਾ ਦਾਤਾ"
+       },
+       {
+        "at": 26,
+        "set": 1,
+        "g": "ਅਮੁਲੁ ਕਰਮੁ ਅਮੁਲੁ ਫੁਰਮਾਣੁ",
+        "t": "ਕਰਮੁ: beside ਫੁਰਮਾਣੁ, command"
+       },
+       {
+        "at": 34,
+        "set": 1,
+        "g": "ਨਦਰੀ ਕਰਮਿ ਪਵੈ ਨੀਸਾਣੁ",
+        "t": "ਕਰਮਿ: beside ਨਦਰੀ"
+       },
+       {
+        "at": 35,
+        "set": 1,
+        "g": "ਗਿਆਨ ਖੰਡ ਕਾ ਆਖਹੁ ਕਰਮੁ",
+        "t": "ਕਰਮੁ: of a realm"
+       },
+       {
+        "at": 38,
+        "set": 1,
+        "g": "ਜਿਨ ਕਉ ਨਦਰਿ ਕਰਮੁ ਤਿਨ ਕਾਰ",
+        "t": "ਕਰਮੁ: beside ਨਦਰਿ and ਕਾਰ"
+       },
+       {
+        "at": 35,
+        "set": 2,
+        "g": "ਕੇਤੀਆ ਕਰਮ ਭੂਮੀ",
+        "t": "fields of action"
+       },
+       {
+        "at": 37,
+        "set": 2,
+        "g": "ਕਰਮ ਖੰਡ ਕੀ ਬਾਣੀ ਜੋਰੁ",
+        "t": "of a realm"
+       }
+      ]
+     }
+    },
+    {
+     "deep": "forms"
+    }
+   ]
+  },
+  {
+   "s": "Words",
+   "t": "Four words, held apart",
+   "g": "ਨਦਰਿ",
+   "prompt": "Which of the four refused readings is closest to how you were first taught these words?",
+   "parts": [
+    {
+     "md": "The apparent tension: no independent ਜੋਰੁ, yet actual labour"
+    },
+    {
+     "md": "Voice and agency",
+     "h2": "Who speaks, and who acts, passage by passage"
+    },
+    {
+     "md": "Grammatical alternatives and confidence",
+     "skip": true
+    },
+    {
+     "md": "Objections and safeguards",
+     "skip": true
+    },
+    {
+     "misreads": "all",
+     "h2": "Four readings the study refuses"
+    }
+   ]
+  },
+  {
+   "s": "Present",
+   "t": "Present understanding: taking part, without sovereignty",
+   "g": "ਤਿਨ ਕਾਰ",
+   "prompt": "",
+   "parts": [
+    {
+     "resolve": [
+      {
+       "md": "Present understanding",
+       "h2": "The present reading"
+      }
+     ]
+    },
+    {
+     "deps": true,
+     "h2": "What each passage brings"
+    },
+    {
+     "figure": true
+    },
+    {
+     "md": "First-person scribing reflection",
+     "h2": "As a scribe"
+    },
+    {
+     "examples": {
+      "title": "Three everyday pictures of work that is not a bill",
+      "items": [
+       {
+        "pic": "sprout",
+        "h": "Sowing, and rain",
+        "t": "The sowing is real work, and the crop is read back to it. The rain is not the sower’s wage. Pauri 38 puts the two in one sentence, ਜਿਨ ਕਉ ਨਦਰਿ ਕਰਮੁ ਤਿਨ ਕਾਰ, and does not make either one the price of the other.",
+        "stops": "Rain falls on worked and unworked fields alike, and looks at no one. ਨਦਰਿ is a glance, a regard. The study also says the order of the two halves is not an order in time."
+       },
+       {
+        "pic": "gift",
+        "h": "A wage and a gift",
+        "t": "A wage can be claimed: so many hours, so much pay. A gift cannot be billed for, however hard the one receiving it has worked. The study reads ਨਦਰਿ as regard and not as payment owed for toil, and still keeps ਮਸਕਤਿ ਘਾਲਿ, labour done, as real.",
+        "stops": "Gifts between people can be won by flattery or given on a whim. The passages do not say why one person receives, and the study keeps to that silence. A gift also does not cancel the weighing in ਕਰਮੀ ਕਰਮੀ ਹੋਇ ਵੀਚਾਰੁ."
+       },
+       {
+        "pic": "pen",
+        "h": "A word left out, and put back",
+        "t": "This picture is the study’s own. If I leave out a word I repair it. If the writing grows clearer I do not take that as proof of rank. I can see the labour for what it is without making it a debt the One must repay.",
+        "stops": "It is a reflection written for the study, not Gurbani. It does not settle how ਨਦਰੀ and ਕਰਮਿ stand to each other in pauri 34, which the study leaves open."
+       }
+      ]
+     }
+    },
+    {
+     "md": "Questions retained",
+     "h2": "What this study leaves open"
+    },
+    {
+     "notes": true
+    },
+    {
+     "status": true
+    }
+   ]
+  }
+ ]
 }

@@ -1,98 +1,683 @@
 {
-  "question_id": "AQ-35e29cd0c991c86c4d1a8d75",
-  "slug": "joru",
-  "short": "Power and answerability",
-  "source": "Jap, pauris 33, 37 and 38, with the closing salok",
-  "lines": ["ਜੋਰੁ ਨ ਜੁਗਤੀ ਛੁਟੈ ਸੰਸਾਰੁ ॥", "ਜਿਨੀ ਨਾਮੁ ਧਿਆਇਆ ਗਏ ਮਸਕਤਿ ਘਾਲਿ ॥"],
-  "replace": [
-    ["it is not a completed theory of freedom or a user-approved resolution.", "it is not a completed theory of freedom."],
-    [" No claim of settled resolution or user agreement is made.", ""],
-    [" Their full Gurmukhi is retained in the evidence records.", ""]
+ "question_id": "AQ-35e29cd0c991c86c4d1a8d75",
+ "slug": "joru",
+ "short": "Power and answerability",
+ "source": "Jap, pauris 33, 37 and 38, with the closing salok",
+ "lines": [
+  "ਜੋਰੁ ਨ ਜੁਗਤੀ ਛੁਟੈ ਸੰਸਾਰੁ ॥",
+  "ਜਿਨੀ ਨਾਮੁ ਧਿਆਇਆ ਗਏ ਮਸਕਤਿ ਘਾਲਿ ॥"
+ ],
+ "replace": [
+  [
+   "it is not a completed theory of freedom or a user-approved resolution.",
+   "it is not a completed theory of freedom."
   ],
-  "unused": ["Text verification"],
-  "terms": [
-    {"g": "ਜੋਰੁ", "e": "power: denied, located, then named", "p": 2},
-    {"g": "ਉਤਮੁ ਨੀਚੁ", "e": "high and low", "p": 2},
-    {"g": "ਕਾਰ", "e": "work, in step with Hukam", "p": 4},
-    {"g": "ਧੀਰਜੁ", "e": "patience, seated as the goldsmith", "p": 4},
-    {"g": "ਨਦਰਿ", "e": "the gracious glance", "p": 4},
-    {"g": "ਕਰਮੀ", "e": "by conduct, each their own", "p": 5},
-    {"g": "ਮਸਕਤਿ ਘਾਲਿ", "e": "labour undertaken", "p": 5}
+  [
+   " No claim of settled resolution or user agreement is made.",
+   ""
   ],
-  "pages": [
-    {
-      "s": "Tension", "t": "Power is denied, and conduct is still weighed", "g": "ਜੋਰੁ ਨ",
-      "lede": "Pauri 33 says ਜੋਰੁ ਨ line after line. The closing salok of the same bani has conduct read out and labour named. Both stand in Jap.",
-      "prompt": "Pauri 33 repeats ਜੋਰੁ ਨ. Before reading on: what do you think is being denied, the doing itself or something claimed about the doing?",
-      "parts": [
-        {"facing": [
-          {"verse": "Pauri 33", "h": "Pauri 33 denies", "hl": ["ਜੋਰੁ"]},
-          {"verse": "Closing salok", "lines": [4, 7], "h": "The closing salok still weighs", "hl": ["ਕਰਮੀ", "ਮਸਕਤਿ", "ਘਾਲਿ"]}
-        ]},
-        {"lead": true, "paras": [1, 1], "h2": "A word the question adds"},
-        {"md": "Keep the whole movement in view"}
-      ]
-    },
-    {
-      "s": "Pauri 33", "t": "Pauri 33 examines who holds the power", "g": "ਜਿਸੁ ਹਥਿ ਜੋਰੁ",
-      "prompt": "The first clause, ਆਖਣਿ ਜੋਰੁ, carries no ਨ. How would you read it, and what in the pauri would you test your reading against?",
-      "parts": [
-        {"md": "Pauri 33 examines the ownership of power"},
-        {"grammar": [0, 1, 2, 3], "h2": "Readings kept open in pauri 33"},
-        {"deep": "count"}
-      ]
-    },
-    {
-      "s": "Pauri 37", "t": "Pauri 37 names strength with approval", "g": "ਬਾਣੀ ਜੋਰੁ",
-      "prompt": "Strength is denied in pauri 33 and named in pauri 37. In your own words, what is different about the two settings?",
-      "parts": [
-        {"md": "Pauri 37 does not present weakness as the goal"},
-        {"grammar": [4, 5], "h2": "Readings kept open in pauri 37"}
-      ]
-    },
-    {
-      "s": "Workshop", "t": "The workshop keeps work and gift in one sentence", "g": "ਨਦਰਿ ਕਰਮੁ",
-      "prompt": "When something goes well, which comes to you first: “I worked for this” or “this was given”? What does ਜਿਨ ਕਉ ਨਦਰਿ ਕਰਮੁ ਤਿਨ ਕਾਰ do to that choice?",
-      "parts": [
-        {"md": "The workshop keeps effort and receivedness together"},
-        {"grammar": [7, 8, 6], "h2": "Readings kept open in pauri 38"},
-        {"deep": "workshop"}
-      ]
-    },
-    {
-      "s": "Salok", "t": "The salok keeps conduct answerable", "g": "ਕਰਮੀ ਆਪੋ ਆਪਣੀ",
-      "prompt": "The salok names air, water, earth, day and night before it mentions anyone’s conduct. Why might that order matter for how you hold yourself answerable?",
-      "parts": [
-        {"md": "The salok preserves answerability within dependence"},
-        {"grammar": [9, 10, 11], "h2": "Readings kept open in the salok"},
-        {"voice": "all", "h2": "Who speaks, and who acts, in the four passages"}
-      ]
-    },
-    {
-      "s": "Objections", "t": "Five objections, taken one at a time", "g": "ਉਤਮੁ ਨੀਚੁ ਨ ਕੋਇ",
-      "lede": "Try answering each one yourself before opening the study’s reply.",
-      "prompt": "Which of these objections is closest to something you actually say to yourself? Write it in your own words.",
-      "parts": [
-        {"md": "The strongest objections", "style": "ask"},
-        {"misreads": "all"}
-      ]
-    },
-    {
-      "s": "Present", "t": "Present understanding, and what stays open", "g": "ਮਸਕਤਿ ਘਾਲਿ",
-      "prompt": "",
-      "parts": [
-        {"resolve": [
-          {"lead": true, "paras": [0, 0], "h2": "The present reading"},
-          {"md": "Present understanding and its limits", "notitle": true}
-        ]},
-        {"figure": true},
-        {"md": "First-person application while scribing"},
-        {"glossary": "all"},
-        {"remaining": true},
-        {"kids": true},
-        {"notes": true},
-        {"status": true}
-      ]
-    }
+  [
+   " Their full Gurmukhi is retained in the evidence records.",
+   ""
   ]
+ ],
+ "unused": [
+  "Text verification"
+ ],
+ "terms": [
+  {
+   "g": "ਜੋਰੁ",
+   "e": "power: denied, located, then named",
+   "p": 2
+  },
+  {
+   "g": "ਉਤਮੁ ਨੀਚੁ",
+   "e": "high and low",
+   "p": 2
+  },
+  {
+   "g": "ਕਾਰ",
+   "e": "work, in step with Hukam",
+   "p": 4
+  },
+  {
+   "g": "ਧੀਰਜੁ",
+   "e": "patience, seated as the goldsmith",
+   "p": 4
+  },
+  {
+   "g": "ਨਦਰਿ",
+   "e": "the gracious glance",
+   "p": 4
+  },
+  {
+   "g": "ਕਰਮੀ",
+   "e": "by conduct, each their own",
+   "p": 5
+  },
+  {
+   "g": "ਮਸਕਤਿ ਘਾਲਿ",
+   "e": "labour undertaken",
+   "p": 5
+  }
+ ],
+ "pages": [
+  {
+   "s": "Tension",
+   "t": "Power is denied, and conduct is still weighed",
+   "g": "ਜੋਰੁ ਨ",
+   "lede": "Pauri 33 says ਜੋਰੁ ਨ line after line. The closing salok of the same bani has conduct read out and labour named. Both stand in Jap.",
+   "prompt": "Pauri 33 repeats ਜੋਰੁ ਨ. Before reading on: what do you think is being denied, the doing itself or something claimed about the doing?",
+   "parts": [
+    {
+     "facing": [
+      {
+       "verse": "Pauri 33",
+       "h": "Pauri 33 denies",
+       "hl": [
+        "ਜੋਰੁ"
+       ]
+      },
+      {
+       "verse": "Closing salok",
+       "lines": [
+        4,
+        7
+       ],
+       "h": "The closing salok still weighs",
+       "hl": [
+        "ਕਰਮੀ",
+        "ਮਸਕਤਿ",
+        "ਘਾਲਿ"
+       ]
+      }
+     ]
+    },
+    {
+     "lead": true,
+     "paras": [
+      1,
+      1
+     ],
+     "h2": "A word the question adds"
+    },
+    {
+     "md": "Keep the whole movement in view"
+    },
+    {
+     "map": {
+      "h2": "The passages this study reads together",
+      "title": "Jap, pauri by pauri",
+      "intro": "Each square is one pauri of Jap, with the opening and closing saloks at the two ends. The study’s passages all stand in the last stretch. Touch a marked square, or a line in the list, to see where it sits.",
+      "sets": [
+       {
+        "k": "ਜੋਰੁ, power"
+       },
+       {
+        "k": "conduct, shaping and work"
+       }
+      ],
+      "marks": [
+       {
+        "at": 33,
+        "set": 0,
+        "g": "ਜਿਸੁ ਹਥਿ ਜੋਰੁ",
+        "t": "questioned across speaking, giving, living and method, then placed in a hand"
+       },
+       {
+        "at": 37,
+        "set": 0,
+        "g": "ਕਰਮ ਖੰਡ ਕੀ ਬਾਣੀ ਜੋਰੁ",
+        "t": "named plainly, and followed at once by ਤਿਨ ਮਹਿ ਰਾਮੁ"
+       },
+       {
+        "at": 34,
+        "set": 1,
+        "g": "ਕਰਮੀ ਕਰਮੀ ਹੋਇ ਵੀਚਾਰੁ",
+        "t": "conduct is weighed, one pauri after power is questioned"
+       },
+       {
+        "at": 36,
+        "set": 1,
+        "g": "ਤਿਥੈ ਘੜੀਐ ਸੁਰਤਿ ਮਤਿ ਮਨਿ ਬੁਧਿ",
+        "t": "awareness and understanding are shaped"
+       },
+       {
+        "at": 37,
+        "set": 1,
+        "g": "ਜਿਵ ਜਿਵ ਹੁਕਮੁ ਤਿਵੈ ਤਿਵ ਕਾਰ",
+        "t": "work, as the Hukam is"
+       },
+       {
+        "at": 38,
+        "set": 1,
+        "g": "ਜਿਨ ਕਉ ਨਦਰਿ ਕਰਮੁ ਤਿਨ ਕਾਰ",
+        "t": "the glance and the work in one sentence"
+       },
+       {
+        "at": "s2",
+        "set": 1,
+        "g": "ਗਏ ਮਸਕਤਿ ਘਾਲਿ",
+        "t": "each one’s own conduct, and labour done"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "s": "Pauri 33",
+   "t": "Pauri 33 examines who holds the power",
+   "g": "ਜਿਸੁ ਹਥਿ ਜੋਰੁ",
+   "prompt": "The first clause, ਆਖਣਿ ਜੋਰੁ, carries no ਨ. How would you read it, and what in the pauri would you test your reading against?",
+   "parts": [
+    {
+     "walk": {
+      "verse": "Pauri 33",
+      "h2": "Pauri 33 examines the ownership of power",
+      "title": "Pauri 33, one thing at a time",
+      "steps": [
+       {
+        "k": "ਜੋਰੁ",
+        "hl": [
+         "ਜੋਰੁ"
+        ],
+        "t": "The word comes ten times in the first seven lines. The whole pauri turns on this one noun."
+       },
+       {
+        "k": "The pairs",
+        "ln": [
+         1,
+         3
+        ],
+        "hl": [
+         "ਆਖਣਿ",
+         "ਚੁਪੈ",
+         "ਮੰਗਣਿ",
+         "ਦੇਣਿ",
+         "ਜੀਵਣਿ",
+         "ਮਰਣਿ"
+        ],
+        "t": "Speaking and silence, asking and giving, living and dying. Each line takes a thing and its opposite. Choosing the other side gives no firmer hold."
+       },
+       {
+        "k": "ਨ, ਨਹ",
+        "ln": [
+         1,
+         6
+        ],
+        "hl": [
+         "ਨ",
+         "ਨਹ"
+        ],
+        "t": "Eight negatives in six lines, each beside ਜੋਰੁ. None of them tells anyone to stop speaking, giving or reflecting."
+       },
+       {
+        "k": "No ਨ here",
+        "at": [
+         [
+          1,
+          1
+         ],
+         [
+          1,
+          2
+         ]
+        ],
+        "t": "The opening ਆਖਣਿ ਜੋਰੁ carries no negative of its own. Reading one into it leans on the lines that follow. The study keeps a narrower reading open and adds no word to the text."
+       },
+       {
+        "k": "Within",
+        "ln": [
+         4,
+         6
+        ],
+        "hl": [
+         "ਰਾਜਿ",
+         "ਮਾਲਿ",
+         "ਸੁਰਤੀ",
+         "ਗਿਆਨਿ",
+         "ਵੀਚਾਰਿ",
+         "ਜੁਗਤੀ"
+        ],
+        "t": "Rule and wealth, then the inward things: attention, knowledge, reflection, method. None of these supplies the power either."
+       },
+       {
+        "k": "ਜਿਸੁ ਹਥਿ … ਸੋਇ",
+        "ln": 7,
+        "hl": [
+         "ਜਿਸੁ",
+         "ਹਥਿ",
+         "ਸੋਇ"
+        ],
+        "t": "The one in whose hand it is: that one. Power has not left the pauri. Line 7 says where it is held."
+       },
+       {
+        "k": "ਉਤਮੁ ਨੀਚੁ",
+        "ln": 8,
+        "hl": [
+         "ਉਤਮੁ",
+         "ਨੀਚੁ",
+         "ਕੋਇ"
+        ],
+        "t": "No one high, no one low. The ending stops the denials from becoming a new rank for the one who has understood them. How far it reaches, the study leaves open."
+       }
+      ]
+     }
+    },
+    {
+     "md": "Pauri 33 examines the ownership of power",
+     "paras": [
+      2,
+      5
+     ],
+     "notitle": true
+    },
+    {
+     "md": "Pauri 33 examines the ownership of power",
+     "paras": [
+      0,
+      1
+     ],
+     "skip": true
+    },
+    {
+     "grammar": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "h2": "Readings kept open in pauri 33"
+    },
+    {
+     "deep": "count"
+    }
+   ]
+  },
+  {
+   "s": "Pauri 37",
+   "t": "Pauri 37 names strength with approval",
+   "g": "ਬਾਣੀ ਜੋਰੁ",
+   "prompt": "Strength is denied in pauri 33 and named in pauri 37. In your own words, what is different about the two settings?",
+   "parts": [
+    {
+     "walk": {
+      "verse": "Pauri 37",
+      "lines": [
+       1,
+       4
+      ],
+      "h2": "Pauri 37 does not present weakness as the goal",
+      "title": "The first four lines, a step at a time",
+      "steps": [
+       {
+        "k": "ਜੋਰੁ",
+        "ln": 1,
+        "hl": [
+         "ਜੋਰੁ"
+        ],
+        "t": "Strength, named plainly, with no negative. Four pauris earlier the same word stood beside eight of them."
+       },
+       {
+        "k": "ਤਿਥੈ",
+        "hl": [
+         "ਤਿਥੈ"
+        ],
+        "t": "There. The lines that follow say what is found there. They describe. They do not tell anyone to seize anything."
+       },
+       {
+        "k": "ਜੋਧ ਮਹਾਬਲ ਸੂਰ",
+        "ln": 3,
+        "hl": [
+         "ਜੋਧ",
+         "ਮਹਾਬਲ",
+         "ਸੂਰ"
+        ],
+        "t": "Warriors, the very strong, the brave. The strong are named without blame. Weakness is not the goal."
+       },
+       {
+        "k": "ਤਿਨ ਮਹਿ",
+        "ln": 4,
+        "hl": [
+         "ਤਿਨ",
+         "ਮਹਿ"
+        ],
+        "t": "In them. The nearest thing for ਤਿਨ to point back to is the strong of the line before."
+       },
+       {
+        "k": "ਰਾਮੁ … ਭਰਪੂਰ",
+        "ln": 4,
+        "hl": [
+         "ਰਾਮੁ",
+         "ਰਹਿਆ",
+         "ਭਰਪੂਰ"
+        ],
+        "t": "ਰਾਮੁ fills them. Their strength is told together with that fullness, not as a claim to stand on their own."
+       }
+      ]
+     }
+    },
+    {
+     "md": "Pauri 37 does not present weakness as the goal",
+     "paras": [
+      2,
+      9
+     ],
+     "notitle": true
+    },
+    {
+     "md": "Pauri 37 does not present weakness as the goal",
+     "paras": [
+      0,
+      1
+     ],
+     "skip": true
+    },
+    {
+     "grammar": [
+      4,
+      5
+     ],
+     "h2": "Readings kept open in pauri 37"
+    }
+   ]
+  },
+  {
+   "s": "Workshop",
+   "t": "The workshop keeps work and gift in one sentence",
+   "g": "ਨਦਰਿ ਕਰਮੁ",
+   "prompt": "When something goes well, which comes to you first: “I worked for this” or “this was given”? What does ਜਿਨ ਕਉ ਨਦਰਿ ਕਰਮੁ ਤਿਨ ਕਾਰ do to that choice?",
+   "parts": [
+    {
+     "walk": {
+      "verse": "Pauri 38",
+      "by": "line",
+      "h2": "The workshop keeps effort and receivedness together",
+      "title": "The workshop, line by line",
+      "steps": [
+       {
+        "k": "The smith",
+        "ln": 1,
+        "hl": [
+         "ਜਤੁ",
+         "ਧੀਰਜੁ",
+         "ਸੁਨਿਆਰੁ"
+        ],
+        "t": "Restraint is the workshop and patience the goldsmith. The smith’s place is given to ਧੀਰਜੁ, not to an “I”."
+       },
+       {
+        "k": "Anvil and tool",
+        "ln": 2,
+        "hl": [
+         "ਮਤਿ",
+         "ਵੇਦੁ"
+        ],
+        "t": "Understanding is the anvil, and knowledge the tool that strikes on it."
+       },
+       {
+        "k": "Bellows and fire",
+        "ln": 3,
+        "hl": [
+         "ਭਉ",
+         "ਤਪ"
+        ],
+        "t": "Reverence works the bellows, and the fire is the heat of ਤਪ. The picture is of hard, exact work."
+       },
+       {
+        "k": "The vessel",
+        "ln": 4,
+        "hl": [
+         "ਭਾਉ",
+         "ਅੰਮ੍ਰਿਤੁ"
+        ],
+        "t": "Love is the vessel, and the ਅੰਮ੍ਰਿਤੁ is poured into it."
+       },
+       {
+        "k": "ਘੜੀਐ",
+        "ln": 5,
+        "hl": [
+         "ਘੜੀਐ",
+         "ਸਬਦੁ"
+        ],
+        "t": "It is fashioned. The verb names no maker and does not say “I make”. What is fashioned is written as ਸਬਦੁ, not as the mind."
+       },
+       {
+        "k": "ਜਿਨ ਕਉ … ਤਿਨ",
+        "ln": 6,
+        "hl": [
+         "ਜਿਨ",
+         "ਤਿਨ",
+         "ਨਦਰਿ",
+         "ਕਾਰ"
+        ],
+        "t": "Those on whom the glance and favour rest: theirs is this work. One sentence holds the glance and the work. It gives no order in time and no price."
+       },
+       {
+        "k": "ਨਦਰੀ ਨਦਰਿ",
+        "ln": 7,
+        "hl": [
+         "ਨਦਰੀ",
+         "ਨਦਰਿ"
+        ],
+        "t": "The pauri ends on the glance, said twice. After a whole workshop, the ending keeps what is received in view."
+       }
+      ]
+     }
+    },
+    {
+     "md": "The workshop keeps effort and receivedness together",
+     "paras": [
+      2,
+      6
+     ],
+     "notitle": true
+    },
+    {
+     "md": "The workshop keeps effort and receivedness together",
+     "paras": [
+      0,
+      1
+     ],
+     "skip": true
+    },
+    {
+     "grammar": [
+      7,
+      8,
+      6
+     ],
+     "h2": "Readings kept open in pauri 38"
+    },
+    {
+     "deep": "workshop"
+    }
+   ]
+  },
+  {
+   "s": "Salok",
+   "t": "The salok keeps conduct answerable",
+   "g": "ਕਰਮੀ ਆਪੋ ਆਪਣੀ",
+   "prompt": "The salok names air, water, earth, day and night before it mentions anyone’s conduct. Why might that order matter for how you hold yourself answerable?",
+   "parts": [
+    {
+     "walk": {
+      "verse": "Closing salok",
+      "lines": [
+       2,
+       7
+      ],
+      "by": "line",
+      "h2": "The salok preserves answerability within dependence",
+      "title": "The salok, in four movements",
+      "steps": [
+       {
+        "k": "What holds life",
+        "ln": [
+         2,
+         3
+        ],
+        "hl": [
+         "ਪਵਣੁ",
+         "ਪਾਣੀ",
+         "ਧਰਤਿ",
+         "ਦਿਵਸੁ",
+         "ਰਾਤਿ"
+        ],
+        "t": "Air, water, earth, day and night. The salok begins with what supports and nurses life. No one in it starts out standing alone."
+       },
+       {
+        "k": "Conduct is read",
+        "ln": 4,
+        "hl": [
+         "ਚੰਗਿਆਈਆ",
+         "ਬੁਰਿਆਈਆ",
+         "ਵਾਚੈ",
+         "ਧਰਮੁ"
+        ],
+        "t": "Good deeds and bad are read out, and the likely reader is ਧਰਮੁ, in the presence. The weighing is not left to my own liking."
+       },
+       {
+        "k": "Each one’s own",
+        "ln": 5,
+        "hl": [
+         "ਕਰਮੀ",
+         "ਆਪੋ",
+         "ਆਪਣੀ"
+        ],
+        "t": "By each one’s own conduct, some near and some far. Dependence in the first two lines, answerable conduct here: one salok holds both."
+       },
+       {
+        "k": "Labour, and others",
+        "ln": [
+         6,
+         7
+        ],
+        "hl": [
+         "ਮਸਕਤਿ",
+         "ਘਾਲਿ",
+         "ਨਾਲਿ"
+        ],
+        "t": "Those who attended to Naam went having done their labour. The last line reaches past them: many are released alongside. The gain is not one person’s alone."
+       }
+      ]
+     }
+    },
+    {
+     "md": "The salok preserves answerability within dependence",
+     "paras": [
+      2,
+      5
+     ],
+     "notitle": true
+    },
+    {
+     "md": "The salok preserves answerability within dependence",
+     "paras": [
+      0,
+      1
+     ],
+     "skip": true
+    },
+    {
+     "grammar": [
+      9,
+      10,
+      11
+     ],
+     "h2": "Readings kept open in the salok"
+    },
+    {
+     "voice": "all",
+     "h2": "Who speaks, and who acts, in the four passages"
+    }
+   ]
+  },
+  {
+   "s": "Objections",
+   "t": "Five objections, taken one at a time",
+   "g": "ਉਤਮੁ ਨੀਚੁ ਨ ਕੋਇ",
+   "lede": "Try answering each one yourself before opening the study’s reply.",
+   "prompt": "Which of these objections is closest to something you actually say to yourself? Write it in your own words.",
+   "parts": [
+    {
+     "md": "The strongest objections",
+     "style": "ask"
+    },
+    {
+     "misreads": "all"
+    }
+   ]
+  },
+  {
+   "s": "Present",
+   "t": "Present understanding, and what stays open",
+   "g": "ਮਸਕਤਿ ਘਾਲਿ",
+   "prompt": "",
+   "parts": [
+    {
+     "resolve": [
+      {
+       "lead": true,
+       "paras": [
+        0,
+        0
+       ],
+       "h2": "The present reading"
+      },
+      {
+       "md": "Present understanding and its limits",
+       "notitle": true
+      }
+     ]
+    },
+    {
+     "figure": true
+    },
+    {
+     "md": "First-person application while scribing"
+    },
+    {
+     "examples": {
+      "title": "Three everyday pictures of work done without owning the power",
+      "items": [
+       {
+        "pic": "pen",
+        "h": "A page written out by hand",
+        "t": "This picture is the study’s own. A scribe sets time aside, consults the source, practises the hard letters and arranges a second reading. None of that needs the claim that the ability to do it began in the scribe. And a hurried page is still the scribe’s to put right.",
+        "stops": "The study offers it as a test of its reading, not as proof. It does not say how the ability is given. The passages leave that unsaid as well."
+       },
+       {
+        "pic": "anvil",
+        "h": "Borrowed tools",
+        "t": "A carpenter working with borrowed tools is still answerable for the joint. A good joint is not a claim to have forged the chisel. Pauri 38 fills a whole workshop with work, and gives the smith’s place to ਧੀਰਜੁ, patience.",
+        "stops": "A lender can be named, thanked and repaid. Line 7 of pauri 33 says ਜਿਸੁ ਹਥਿ ਜੋਰੁ and names no one in the line, and pauri 38 gives no rate at which work is exchanged for ਨਦਰਿ."
+       },
+       {
+        "pic": "sprout",
+        "h": "A field sown",
+        "t": "A farmer ploughs, sows and weeds, and cannot make the rain or make a seed grow. The field is still read back to the farmer’s work. The salok starts from air, water and earth, which no one in it made, and then says ਕਰਮੀ ਆਪੋ ਆਪਣੀ.",
+        "stops": "A farmer can fairly expect a crop in step with the work, and can blame the weather. The salok gives no such promise and no such excuse. It also ends with others released alongside, which a harvest does not picture."
+       }
+      ]
+     }
+    },
+    {
+     "glossary": "all"
+    },
+    {
+     "remaining": true
+    },
+    {
+     "kids": true
+    },
+    {
+     "notes": true
+    },
+    {
+     "status": true
+    }
+   ]
+  }
+ ]
 }

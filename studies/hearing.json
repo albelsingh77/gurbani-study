@@ -1,105 +1,611 @@
 {
-  "question_id": "AQ-cb76b76c37423a9dda1becce",
-  "slug": "hearing",
-  "short": "Hearing and the limit of praise",
-  "source": "Jap, pauris 5, 8 to 12, 23 and 24",
-  "lines": ["ਸੁਣਿਐ ਦੂਖ ਪਾਪ ਕਾ ਨਾਸੁ ॥੮॥", "ਸਾਲਾਹੀ ਸਾਲਾਹਿ ਏਤੀ ਸੁਰਤਿ ਨ ਪਾਈਆ ॥"],
-  "replace": [
-    [" No human acceptance or final resolution is asserted.", ""],
-    ["This is a newly authored reflection, not Gurbani or recorded user speech.", "This is a newly authored reflection, not Gurbani."]
+ "question_id": "AQ-cb76b76c37423a9dda1becce",
+ "slug": "hearing",
+ "short": "Hearing and the limit of praise",
+ "source": "Jap, pauris 5, 8 to 12, 23 and 24",
+ "lines": [
+  "ਸੁਣਿਐ ਦੂਖ ਪਾਪ ਕਾ ਨਾਸੁ ॥੮॥",
+  "ਸਾਲਾਹੀ ਸਾਲਾਹਿ ਏਤੀ ਸੁਰਤਿ ਨ ਪਾਈਆ ॥"
+ ],
+ "replace": [
+  [
+   " No human acceptance or final resolution is asserted.",
+   ""
   ],
-  "terms": [
-    {"g": "ਬੁਝਾਈ", "e": "understanding, asked for as a gift", "p": 2},
-    {"g": "ਸੁਣਿਐ", "e": "on hearing: the hearer is changed", "p": 3},
-    {"g": "ਵਿਗਾਸੁ", "e": "flowering; the ending of all four pauris", "p": 3},
-    {"g": "ਸੁਰਤਿ", "e": "the reach of awareness", "p": 4},
-    {"g": "ਸਾਲਾਹ", "e": "praise that does not claim possession", "p": 4},
-    {"g": "ਅੰਤੁ", "e": "the end that is not reached", "p": 5}
-  ],
-  "pages": [
-    {
-      "s": "Tension", "t": "Hearing changes the hearer; praise never reaches the end", "g": "ਸੁਣਿਐ",
-      "prompt": "Before reading on: think of a time hearing changed you. Did you understand more, or did you stop needing to have understood everything? Try to say which.",
-      "parts": [
-        {"lead": true, "paras": [0, 0], "skip": true},
-        {"lead": true, "paras": [1, 1], "until": "what is it that remains beyond my measure?"},
-        {"facing": [
-          {"verse": "Pauri 11", "h": "Four pauris say what hearing brings", "hl": ["ਸੁਣਿਐ"]},
-          {"verse": "Pauri 23", "h": "Then praise meets a limit", "hl": ["ਸੁਰਤਿ"]}
-        ]},
-        {"md": "Primary textual units", "skip": true}
-      ]
-    },
-    {
-      "s": "Hinge", "t": "Pauri 5 holds both in one breath", "g": "ਗਾਵੀਐ ਸੁਣੀਐ",
-      "prompt": "Pauri 5 says ਕਹਣਾ ਕਥਨੁ ਨ ਜਾਈ and, in the next line, asks ਗੁਰਾ ਇਕ ਦੇਹਿ ਬੁਝਾਈ. What is being asked for, if it is not the power to say it all?",
-      "parts": [
-        {"verse": "Pauri 5", "hl": ["ਗਾਵੀਐ", "ਸੁਣੀਐ", "ਬੁਝਾਈ"], "small": true},
-        {"md": "The internal hinge: pauri 5"}
-      ]
-    },
-    {
-      "s": "Hearing", "t": "Four pauris of ਸੁਣਿਐ, one ending", "g": "ਸਦਾ ਵਿਗਾਸੁ",
-      "prompt": "All four pauris end on the same two lines. If you had only that ending to go by, what would you say ਸੁਣਿਐ gives?",
-      "parts": [
-        {"facing": [
-          {"verse": "Pauri 8", "hl": ["ਸੁਣਿਐ"]},
-          {"verse": "Pauri 9, opening", "join": "Pauri 9, closing", "hl": ["ਸੁਣਿਐ"]},
-          {"verse": "Pauri 10", "hl": ["ਸੁਣਿਐ"]},
-          {"verse": "Pauri 11", "hl": ["ਸੁਣਿਐ"]}
-        ]},
-        {"md": "How the hearing cluster builds"},
-        {"grammar": [0, 3], "h2": "Readings kept open in these pauris"},
-        {"deep": "sun"}
-      ]
-    },
-    {
-      "s": "River", "t": "Pauri 23: rivers into the sea", "g": "ਨ ਜਾਣੀਅਹਿ",
-      "prompt": "ਨ ਜਾਣੀਅਹਿ can be read as “are no longer told apart” or as “do not know”. Stay with each for a moment: what does each ask of the one who praises?",
-      "parts": [
-        {"verse": "Pauri 23"},
-        {"md": "The river: pauri 23"},
-        {"grammar": [1, 2], "h2": "Readings kept open in pauri 23"}
-      ]
-    },
-    {
-      "s": "No end", "t": "Pauri 24: no end, and still a gift", "g": "ਅੰਤੁ ਨ",
-      "prompt": "The pauri denies ਅੰਤੁ again and again, then ends ਨਾਨਕ ਨਦਰੀ ਕਰਮੀ ਦਾਤਿ. What is given, if the end is not?",
-      "parts": [
-        {"verse": "Pauri 24", "hl": ["ਅੰਤੁ", "ਅੰਤ"], "small": true},
-        {"md": "Pauri 24: the limit is not the futility of hearing"},
-        {"grammar": [4], "h2": "A reading kept open"},
-        {"deep": "ant"},
-        {"md": "Voice, agency and mood"},
-        {"voice": "all", "h2": ""}
-      ]
-    },
-    {
-      "s": "Objections", "t": "Three places where the two seem to collide", "g": "ਹਾਥ ਹੋਵੈ ਅਸਗਾਹੁ",
-      "lede": "Try each objection yourself before opening the study’s reply.",
-      "prompt": "“What if hearing has not removed my pain?” How would you answer a friend who asked you this, without blaming them and without giving up the line?",
-      "parts": [
-        {"objections": "all", "h2": "Three objections, in brief"},
-        {"md": "Distinguishing the apparent contradictions", "h2": "The same three, at length"},
-        {"misreads": "all"}
-      ]
-    },
-    {
-      "s": "Present", "t": "Present understanding: drinking without measuring the sea", "g": "ਬੁਝਾਈ",
-      "prompt": "",
-      "parts": [
-        {"resolve": [
-          {"lead": true, "paras": [1, 1], "since": "My initial reading", "h2": "The present reading"},
-          {"md": "Present understanding and scribing reflection", "paras": [0, 0], "notitle": true}
-        ]},
-        {"deps": true, "h2": "How the passages lean on each other"},
-        {"figure": true},
-        {"md": "Living distinctions (contextual, not dictionary equations)", "h2": "Words as they are used here"},
-        {"md": "Present understanding and scribing reflection", "paras": [1, 1], "h2": "As a scribe"},
-        {"remaining": true},
-        {"notes": true},
-        {"status": true}
-      ]
-    }
+  [
+   "This is a newly authored reflection, not Gurbani or recorded user speech.",
+   "This is a newly authored reflection, not Gurbani."
   ]
+ ],
+ "terms": [
+  {
+   "g": "ਬੁਝਾਈ",
+   "e": "understanding, asked for as a gift",
+   "p": 2
+  },
+  {
+   "g": "ਸੁਣਿਐ",
+   "e": "on hearing: the hearer is changed",
+   "p": 3
+  },
+  {
+   "g": "ਵਿਗਾਸੁ",
+   "e": "flowering; the ending of all four pauris",
+   "p": 3
+  },
+  {
+   "g": "ਸੁਰਤਿ",
+   "e": "the reach of awareness",
+   "p": 4
+  },
+  {
+   "g": "ਸਾਲਾਹ",
+   "e": "praise that does not claim possession",
+   "p": 4
+  },
+  {
+   "g": "ਅੰਤੁ",
+   "e": "the end that is not reached",
+   "p": 5
+  }
+ ],
+ "pages": [
+  {
+   "s": "Tension",
+   "t": "Hearing changes the hearer; praise never reaches the end",
+   "g": "ਸੁਣਿਐ",
+   "prompt": "Before reading on: think of a time hearing changed you. Did you understand more, or did you stop needing to have understood everything? Try to say which.",
+   "parts": [
+    {
+     "lead": true,
+     "paras": [
+      0,
+      0
+     ],
+     "skip": true
+    },
+    {
+     "lead": true,
+     "paras": [
+      1,
+      1
+     ],
+     "until": "what is it that remains beyond my measure?"
+    },
+    {
+     "facing": [
+      {
+       "verse": "Pauri 11",
+       "h": "Four pauris say what hearing brings",
+       "hl": [
+        "ਸੁਣਿਐ"
+       ]
+      },
+      {
+       "verse": "Pauri 23",
+       "h": "Then praise meets a limit",
+       "hl": [
+        "ਸੁਰਤਿ"
+       ]
+      }
+     ]
+    },
+    {
+     "md": "Primary textual units",
+     "skip": true
+    },
+    {
+     "map": {
+      "h2": "Where hearing is praised, and where a limit is named",
+      "title": "Jap, pauri by pauri",
+      "intro": "Each square is one pauri of Jap, with the opening and closing saloks at the two ends. Touch a marked square, or a line in the list, to see where it sits.",
+      "sets": [
+       {
+        "k": "what hearing brings"
+       },
+       {
+        "k": "a limit on telling, praise or knowing"
+       }
+      ],
+      "marks": [
+       {
+        "at": "8-11",
+        "set": 0,
+        "g": "ਸੁਣਿਐ",
+        "t": "four pauris in a row, nearly every line beginning with this word"
+       },
+       {
+        "at": 5,
+        "set": 0,
+        "g": "ਗਾਵੀਐ ਸੁਣੀਐ ਮਨਿ ਰਖੀਐ ਭਾਉ",
+        "t": "sing, hear, hold love in the mind"
+       },
+       {
+        "at": 5,
+        "set": 1,
+        "g": "ਕਹਣਾ ਕਥਨੁ ਨ ਜਾਈ",
+        "t": "in the same pauri: it cannot be told"
+       },
+       {
+        "at": 12,
+        "set": 1,
+        "g": "ਮੰਨੇ ਕੀ ਗਤਿ ਕਹੀ ਨ ਜਾਇ",
+        "t": "the pauri straight after the four"
+       },
+       {
+        "at": 23,
+        "set": 1,
+        "g": "ਏਤੀ ਸੁਰਤਿ ਨ ਪਾਈਆ",
+        "t": "praise, and that much awareness not reached"
+       },
+       {
+        "at": 24,
+        "set": 1,
+        "g": "ਅੰਤੁ ਨ ਜਾਪੈ ਪਾਰਾਵਾਰੁ",
+        "t": "no end is known"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "s": "Hinge",
+   "t": "Pauri 5 holds both in one breath",
+   "g": "ਗਾਵੀਐ ਸੁਣੀਐ",
+   "prompt": "Pauri 5 says ਕਹਣਾ ਕਥਨੁ ਨ ਜਾਈ and, in the next line, asks ਗੁਰਾ ਇਕ ਦੇਹਿ ਬੁਝਾਈ. What is being asked for, if it is not the power to say it all?",
+   "parts": [
+    {
+     "walk": {
+      "verse": "Pauri 5",
+      "by": "line",
+      "title": "Pauri 5, in six movements",
+      "steps": [
+       {
+        "k": "Not made",
+        "ln": [
+         1,
+         2
+        ],
+        "hl": [
+         "ਥਾਪਿਆ",
+         "ਕੀਤਾ",
+         "ਆਪੇ",
+         "ਆਪਿ"
+        ],
+        "t": "Cannot be set up, cannot be made: ਆਪੇ ਆਪਿ, of itself. The pauri begins with what no one produces."
+       },
+       {
+        "k": "Serve, sing",
+        "ln": [
+         3,
+         4
+        ],
+        "hl": [
+         "ਸੇਵਿਆ",
+         "ਮਾਨੁ",
+         "ਗਾਵੀਐ"
+        ],
+        "t": "Whoever served found honour. Then the first call, ਗਾਵੀਐ: sing of the treasure of virtues."
+       },
+       {
+        "k": "ਗਾਵੀਐ ਸੁਣੀਐ",
+        "ln": [
+         5,
+         6
+        ],
+        "hl": [
+         "ਗਾਵੀਐ",
+         "ਸੁਣੀਐ",
+         "ਭਾਉ",
+         "ਦੁਖੁ",
+         "ਸੁਖੁ"
+        ],
+        "t": "Singing and hearing stand together with holding ਭਾਉ in the mind. The study notes that these forms invite a shared practice. The next line has ਦੁਖੁ put away and ਸੁਖੁ taken home."
+       },
+       {
+        "k": "ਗੁਰਮੁਖਿ",
+        "ln": [
+         7,
+         8
+        ],
+        "hl": [
+         "ਗੁਰਮੁਖਿ",
+         "ਨਾਦੰ",
+         "ਵੇਦੰ"
+        ],
+        "t": "ਗੁਰਮੁਖਿ three times, with ਨਾਦੰ and ਵੇਦੰ. The study passes through these two lines without settling how they are read."
+       },
+       {
+        "k": "Cannot be told",
+        "ln": 9,
+        "hl": [
+         "ਜਾਣਾ",
+         "ਆਖਾ",
+         "ਨਾਹੀ",
+         "ਕਥਨੁ"
+        ],
+        "t": "Four lines after the call to sing: even if I knew, I could not say it. It cannot be told. The pauri keeps the call and the limit together."
+       },
+       {
+        "k": "ਬੁਝਾਈ",
+        "ln": [
+         10,
+         11
+        ],
+        "hl": [
+         "ਦੇਹਿ",
+         "ਬੁਝਾਈ",
+         "ਦਾਤਾ",
+         "ਵਿਸਰਿ"
+        ],
+        "t": "The limit is followed by a request: give me this one understanding. It is anchored in not forgetting the one giver of all beings, not in holding a complete description."
+       }
+      ]
+     }
+    },
+    {
+     "md": "The internal hinge: pauri 5"
+    }
+   ]
+  },
+  {
+   "s": "Hearing",
+   "t": "Four pauris of ਸੁਣਿਐ, one ending",
+   "g": "ਸਦਾ ਵਿਗਾਸੁ",
+   "prompt": "All four pauris end on the same two lines. If you had only that ending to go by, what would you say ਸੁਣਿਐ gives?",
+   "parts": [
+    {
+     "facing": [
+      {
+       "verse": "Pauri 8",
+       "hl": [
+        "ਸੁਣਿਐ"
+       ]
+      },
+      {
+       "verse": "Pauri 9, opening",
+       "join": "Pauri 9, closing",
+       "hl": [
+        "ਸੁਣਿਐ"
+       ]
+      },
+      {
+       "verse": "Pauri 10",
+       "hl": [
+        "ਸੁਣਿਐ"
+       ]
+      },
+      {
+       "verse": "Pauri 11",
+       "hl": [
+        "ਸੁਣਿਐ"
+       ]
+      }
+     ]
+    },
+    {
+     "md": "How the hearing cluster builds"
+    },
+    {
+     "tally": {
+      "title": "Lines that begin with ਸੁਣਿਐ",
+      "rows": [
+       {
+        "label": "Pauri 8",
+        "n": 5,
+        "t": "lines 1 to 4, and line 6"
+       },
+       {
+        "label": "Pauri 9",
+        "n": 5,
+        "t": "lines 1 to 4, and line 6"
+       },
+       {
+        "label": "Pauri 10",
+        "n": 5,
+        "t": "lines 1 to 4, and line 6"
+       },
+       {
+        "label": "Pauri 11",
+        "n": 5,
+        "t": "lines 1 to 4, and line 6"
+       }
+      ],
+      "sum": "Twenty lines in all. In each pauri one line stands outside the pattern, and it is the same line every time: ਨਾਨਕ ਭਗਤਾ ਸਦਾ ਵਿਗਾਸੁ."
+     }
+    },
+    {
+     "grammar": [
+      0,
+      3
+     ],
+     "h2": "Readings kept open in these pauris"
+    },
+    {
+     "deep": "sun"
+    }
+   ]
+  },
+  {
+   "s": "River",
+   "t": "Pauri 23: rivers into the sea",
+   "g": "ਨ ਜਾਣੀਅਹਿ",
+   "prompt": "ਨ ਜਾਣੀਅਹਿ can be read as “are no longer told apart” or as “do not know”. Stay with each for a moment: what does each ask of the one who praises?",
+   "parts": [
+    {
+     "walk": {
+      "verse": "Pauri 23",
+      "by": "line",
+      "title": "Pauri 23, line by line",
+      "steps": [
+       {
+        "k": "Praise",
+        "ln": 1,
+        "hl": [
+         "ਸਾਲਾਹੀ",
+         "ਸਾਲਾਹਿ",
+         "ਏਤੀ",
+         "ਸੁਰਤਿ"
+        ],
+        "t": "Praise stands beside a limit of awareness: ਏਤੀ ਸੁਰਤਿ, that much awareness, is not reached. The line does not say ਸੁਰਤਿ never arises."
+       },
+       {
+        "k": "Rivers",
+        "ln": 2,
+        "hl": [
+         "ਨਦੀਆ",
+         "ਵਾਹ",
+         "ਸਮੁੰਦਿ",
+         "ਜਾਣੀਅਹਿ"
+        ],
+        "t": "Rivers and streams fall into the sea, and ਨ ਜਾਣੀਅਹਿ. The nearer reading: they are no longer told apart there. A second: they do not know the sea’s extent. In neither is the river a surveyor standing outside the sea."
+       },
+       {
+        "k": "Kings",
+        "ln": 3,
+        "hl": [
+         "ਸਮੁੰਦ",
+         "ਸਾਹ",
+         "ਸੁਲਤਾਨ",
+         "ਮਾਲੁ",
+         "ਧਨੁ"
+        ],
+        "t": "Kings and sultans of the seas, with wealth piled like mountains. The line sets up the largest holding a person can have."
+       },
+       {
+        "k": "The ant",
+        "ln": 4,
+        "hl": [
+         "ਕੀੜੀ",
+         "ਤੁਲਿ",
+         "ਮਨਹੁ",
+         "ਵੀਸਰਹਿ"
+        ],
+        "t": "They do not equal an ant, if from its mind you are not forgotten. The study warns against a slogan here: this does not make poverty holy. Rank and wealth do not set the measure of remembrance. The pauri ends with something to live: not forgetting."
+       }
+      ]
+     }
+    },
+    {
+     "md": "The river: pauri 23"
+    },
+    {
+     "grammar": [
+      1,
+      2
+     ],
+     "h2": "Readings kept open in pauri 23"
+    }
+   ]
+  },
+  {
+   "s": "No end",
+   "t": "Pauri 24: no end, and still a gift",
+   "g": "ਅੰਤੁ ਨ",
+   "prompt": "The pauri denies ਅੰਤੁ again and again, then ends ਨਾਨਕ ਨਦਰੀ ਕਰਮੀ ਦਾਤਿ. What is given, if the end is not?",
+   "parts": [
+    {
+     "walk": {
+      "verse": "Pauri 24",
+      "by": "line",
+      "title": "Pauri 24, in six movements",
+      "steps": [
+       {
+        "k": "No end, in pairs",
+        "ln": [
+         1,
+         3
+        ],
+        "hl": [
+         "ਅੰਤੁ"
+        ],
+        "t": "ਅੰਤੁ ਨ twice in every line: praise and saying, doing and giving, seeing and hearing. Whose seeing and hearing line 3 means, the One’s or a perceiver’s, the study leaves open."
+       },
+       {
+        "k": "Not known",
+        "ln": [
+         4,
+         6
+        ],
+        "hl": [
+         "ਅੰਤੁ",
+         "ਜਾਪੈ"
+        ],
+        "t": "Three lines with ਨ ਜਾਪੈ, is not known: the intention in the mind, the forms that have been made, the near shore and the far."
+       },
+       {
+        "k": "The seekers",
+        "ln": [
+         7,
+         9
+        ],
+        "hl": [
+         "ਅੰਤ",
+         "ਅੰਤੁ",
+         "ਬਿਲਲਾਹਿ"
+        ],
+        "t": "Many cry out, seeking the end, and it is not found. ਏਹੁ ਅੰਤੁ ਨ ਜਾਣੈ ਕੋਇ: no one knows this end. The search and its failure are both said outright."
+       },
+       {
+        "k": "More, and more",
+        "ln": 10,
+        "hl": [
+         "ਬਹੁਤਾ"
+        ],
+        "t": "The more is said, the more there is. From this line on, the word ਅੰਤੁ does not come again. The study warns against taking the line to mean that praise makes the One larger."
+       },
+       {
+        "k": "High",
+        "ln": [
+         11,
+         14
+        ],
+        "hl": [
+         "ਵਡਾ",
+         "ਊਚਾ",
+         "ਊਚੇ"
+        ],
+        "t": "The pauri changes its word from end to height: great, high, higher still. Only one as high could know that high one."
+       },
+       {
+        "k": "ਆਪਿ, and ਦਾਤਿ",
+        "ln": [
+         15,
+         16
+        ],
+        "hl": [
+         "ਆਪਿ",
+         "ਜਾਣੈ",
+         "ਦਾਤਿ"
+        ],
+        "t": "How great, only ਆਪਿ knows. Full knowing is placed with the One. The last word of the pauri is ਦਾਤਿ, gift: what is received stays in view."
+       }
+      ]
+     }
+    },
+    {
+     "md": "Pauri 24: the limit is not the futility of hearing"
+    },
+    {
+     "grammar": [
+      4
+     ],
+     "h2": "A reading kept open"
+    },
+    {
+     "deep": "ant"
+    },
+    {
+     "md": "Voice, agency and mood"
+    },
+    {
+     "voice": "all",
+     "h2": ""
+    }
+   ]
+  },
+  {
+   "s": "Objections",
+   "t": "Three places where the two seem to collide",
+   "g": "ਹਾਥ ਹੋਵੈ ਅਸਗਾਹੁ",
+   "lede": "Try each objection yourself before opening the study’s reply.",
+   "prompt": "“What if hearing has not removed my pain?” How would you answer a friend who asked you this, without blaming them and without giving up the line?",
+   "parts": [
+    {
+     "objections": "all",
+     "h2": "Three objections, in brief"
+    },
+    {
+     "md": "Distinguishing the apparent contradictions",
+     "h2": "The same three, at length"
+    },
+    {
+     "misreads": "all"
+    }
+   ]
+  },
+  {
+   "s": "Present",
+   "t": "Present understanding: drinking without measuring the sea",
+   "g": "ਬੁਝਾਈ",
+   "prompt": "",
+   "parts": [
+    {
+     "resolve": [
+      {
+       "lead": true,
+       "paras": [
+        1,
+        1
+       ],
+       "since": "My initial reading",
+       "h2": "The present reading"
+      },
+      {
+       "md": "Present understanding and scribing reflection",
+       "paras": [
+        0,
+        0
+       ],
+       "notitle": true
+      }
+     ]
+    },
+    {
+     "deps": true,
+     "h2": "How the passages lean on each other"
+    },
+    {
+     "figure": true
+    },
+    {
+     "examples": {
+      "title": "Three everyday pictures of being changed without holding the whole",
+      "items": [
+       {
+        "pic": "swim",
+        "h": "A swimmer in the sea",
+        "t": "A swimmer is held up by the sea, cooled by it and carried by it, and comes out changed. The swimmer has not measured it. The study says the same of drinking: I need not possess the ocean in order to drink, nor stop drinking because I cannot measure it.",
+        "stops": "A sea has a floor and a far shore, and can in the end be charted. Pauri 24 says ਏਹੁ ਅੰਤੁ ਨ ਜਾਣੈ ਕੋਇ, and places full knowing with ਆਪਿ alone."
+       },
+       {
+        "pic": "lamp",
+        "h": "Light on the page",
+        "t": "This picture is the study’s own, for ਸੁਰਤਿ: a lamp lights a real part of a vast manuscript. It is not a lamp that has become the whole manuscript. What it lights is truly seen.",
+        "stops": "A reader lights and carries their own lamp. Pauri 5 asks for the understanding to be given, ਗੁਰਾ ਇਕ ਦੇਹਿ ਬੁਝਾਈ, and pauri 24 ends on ਦਾਤਿ, gift."
+       },
+       {
+        "pic": "string",
+        "h": "A raag heard for years",
+        "t": "Someone who has listened to a raag for years hears more in it than at first, and listens differently because of it. They would not say they have reached the end of it. Hearing more has made it larger for them, not smaller.",
+        "stops": "Skill in listening can become something to be proud of. In these pauris the fruit is ਵਿਗਾਸੁ and the ending of ਦੂਖ ਪਾਪ, and pauri 23 says kings do not equal an ant in whose mind the One is not forgotten."
+       }
+      ]
+     }
+    },
+    {
+     "md": "Living distinctions (contextual, not dictionary equations)",
+     "h2": "Words as they are used here"
+    },
+    {
+     "md": "Present understanding and scribing reflection",
+     "paras": [
+      1,
+      1
+     ],
+     "h2": "As a scribe"
+    },
+    {
+     "remaining": true
+    },
+    {
+     "notes": true
+    },
+    {
+     "status": true
+    }
+   ]
+  }
+ ]
 }
