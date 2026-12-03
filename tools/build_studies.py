@@ -162,6 +162,39 @@ def parse_md(md):
     return lead, sections
 
 
+SOURCE_LINE_RE = re.compile(r"(?m)^Source: https?://\S+[ \t]*\n?")
+SOURCE_LINK_RE = re.compile(r"\[Primary text\]\(https?://[^)]+\)\.?\s*")
+
+
+def scrub_sources(md):
+    """A study may note the web page each passage was read from. The pages cite "SGGS Ang x"
+    and name no website, so those notes are dropped before the text is cut into pages."""
+    return SOURCE_LINK_RE.sub("", SOURCE_LINE_RE.sub("", md))
+
+
+P_RE = re.compile(r"(?<![A-Za-z0-9])P(\d{1,2})(?![A-Za-z0-9])")
+
+
+def expand_p(text):
+    """Some studies write "P31" for pauri 31. A plan can ask for the word to be written out."""
+    def sub(m):
+        before = text[:m.start()]
+        if before.endswith("/"):
+            return m.group(1)
+        return ("Pauri " if not before.strip() or before.rstrip()[-1] in ".:?!" else "pauri ") + m.group(1)
+    return P_RE.sub(sub, text)
+
+
+def deep_map(v, fn):
+    if isinstance(v, str):
+        return fn(v)
+    if isinstance(v, list):
+        return [deep_map(x, fn) for x in v]
+    if isinstance(v, dict):
+        return {k: deep_map(x, fn) for k, x in v.items()}
+    return v
+
+
 def clean_heading(h):
     return re.sub(r"^\d+\.\s*", "", h).strip()
 
@@ -206,8 +239,8 @@ def load_studies(db):
         st.title, st.rev, st.status = s["title"], s["revision_no"], s["resolution_status"]
         st.agreed, st.present = bool(s["user_agreed"]), s["present_understanding"].strip()
         st.payload = json.loads(s["payload_json"])
-        st.lead, st.sections = parse_md(s["answer_markdown"])
-        st.md = s["answer_markdown"]
+        st.md = scrub_sources(s["answer_markdown"])
+        st.lead, st.sections = parse_md(st.md)
         st.evidence = []
         for e in c.execute("select * from study_evidence where study_id=? order by sequence_no", (s["study_id"],)):
             if hashlib.sha256(e["text_gurmukhi"].encode()).hexdigest() != e["text_sha256"]:
@@ -280,17 +313,35 @@ def locate(st, lines, all_studies, canon):
     return None
 
 
+def unit_of(lab, comp=""):
+    """Which unit a passage belongs to, read from its evidence label: (kind, number)."""
+    m = re.search(r"pauri\s+(\d+)", lab, re.I)
+    if m:
+        return "pauri", int(m.group(1))
+    m = re.search(r"ashtpadi\s+(\d+)", lab, re.I)
+    if m:
+        return "ashtpadi", int(m.group(1))
+    m = re.search(r"ਅਸਟਪਦੀ\s+([੦-੯]+)", comp or "")
+    if m:
+        return "ashtpadi", int("".join(str(ord(d) - 0x0A66) for d in m.group(1)))
+    if "opening salok" in lab.lower():
+        return "opening salok", None
+    if "salok" in lab.lower():
+        return "closing salok", None
+    return "", None
+
+
 def caption(where, comps):
     if not where:
         return ""
     comp = where[0][2] or ""
     comp = comps.get(comp, comp)
-    comp = "ਜਪੁ" if comp.startswith("ਜਪੁ") else comp.split(" — ")[0]
+    comp = "ਜਪੁ" if comp.startswith("ਜਪੁ") else "Preamble" if comp == "SGGS preamble" else comp.split(" — ")[0]
     angs = sorted({a for _, a, _ in where})
     pauris = []
-    for lab, _, _ in where:
-        m = re.search(r"pauri\s+(\d+)", lab, re.I)
-        tag = f"ਪਉੜੀ {gnum(m.group(1))}" if m else ("ਸਲੋਕੁ" if "salok" in lab.lower() else "")
+    for lab, _, c in where:
+        kind, num = unit_of(lab, comps.get(c, c))
+        tag = {"pauri": "ਪਉੜੀ", "ashtpadi": "ਅਸਟਪਦੀ"}.get(kind, "ਸਲੋਕੁ" if kind else "") + (" " + gnum(num) if num else "")
         if tag and tag not in pauris:
             pauris.append(tag)
     bits = [comp] + ([pauris[0]] if len(pauris) == 1 else []) + ["ਅੰਗ " + "–".join(gnum(a) for a in angs)]
@@ -302,9 +353,9 @@ def line_sources(st, lines, studies, canon, comps):
     and how it sits to the line before it when both come from the same pauri."""
     pool = [e for x in [st] + [y for y in studies if y is not st] for e in x.evidence]
 
-    def tag(lab):
-        m = re.search(r"pauri\s+(\d+)", lab, re.I)
-        return f"pauri {m.group(1)}" if m else ("closing salok" if "salok" in lab.lower() else "")
+    def tag(lab, comp):
+        kind, num = unit_of(lab, comp)
+        return kind + (f" {num}" if num else "")
 
     out, prev = [], None
     for ln in lines:
@@ -319,11 +370,11 @@ def line_sources(st, lines, studies, canon, comps):
             out.append("")
             prev = None
             continue
-        name = "Jap" if comp.startswith("ਜਪੁ") else comp.split(" — ")[0]
-        unit, note = tag(lab), ""
+        name = "Jap" if comp.startswith("ਜਪੁ") else "Sukhmani" if "ਸੁਖਮਨੀ" in comp else comp.split(" — ")[0]
+        unit, note = tag(lab, comp), ""
         if prev and unit and prev[1:3] == (unit, name):
             pl, pu = prev[0], prev[3]
-            kind = "salok" if "salok" in unit else "pauri"
+            kind = "salok" if "salok" in unit else unit.split(" ")[0]
             if u and pu is u:
                 i, j = u["lines"].index(pl), u["lines"].index(ln)
                 note = "the next line" if j == i + 1 else (f"later in the same {kind}" if j > i else f"earlier in the same {kind}")
@@ -455,7 +506,8 @@ LABELS = {
     "agents": "Who acts", "agent": "Who acts", "ending_constraint": "What the ending checks",
     "anchor": "Anchor", "addressee": "Addressee", "mood": "Mood", "speaker": "Speaker",
     "from": "From", "to": "To", "relation": "Relation", "relationship": "Relation", "observation": "What is written",
-    "pivot": "Closing line", "sense": "Sense",
+    "pivot": "Closing line", "sense": "Sense", "illustration": "Picture", "analysis": "Reading",
+    "stanzas_2_7": "Stanzas 2 to 7",
 }
 ORDER = ["observation", "reading", "alternatives", "preferred", "alternative", "present_preference", "confidence", "guard",
          "working_understanding", "living_definition", "metaphor", "state_of_being", "state"]
@@ -501,13 +553,16 @@ def grammar_html(items):
     return '<div class="gram">' + "".join(out) + "</div>"
 
 
+GLOSS_MAIN = ("working_understanding", "living_definition", "living_sense", "sense")
+
+
 def glossary_html(items):
     out = []
     for it in items:
-        main = next((it[k] for k in ("working_understanding", "living_definition", "sense") if k in it), "")
+        main = next((it[k] for k in GLOSS_MAIN if k in it), "")
         extra = "".join(f"<p><b>{esc(label(k))}.</b> {inline(str(v))}</p>" for k, v in it.items()
-                        if k not in ("term", "working_understanding", "living_definition", "sense"))
-        out.append(f'<div class="word"><h3 lang="pa">{inline(str(it.get("term", "")))}</h3><div><p>{inline(str(main))}</p>{extra}</div></div>')
+                        if k not in ("term", "word") + GLOSS_MAIN)
+        out.append(f'<div class="word"><h3 lang="pa">{inline(str(it.get("term") or it.get("word") or ""))}</h3><div><p>{inline(str(main))}</p>{extra}</div></div>')
     return "".join(out)
 
 
@@ -549,7 +604,7 @@ def pauri_label(x):
 
 def table_html(v):
     if isinstance(v, dict):
-        rows = "".join(f"<tr><th scope=\"row\">{esc(label(k))}</th><td>{val_html(x)}</td></tr>" for k, x in v.items())
+        rows = "".join(f"<tr><th scope=\"row\">{esc(pauri_label(label(k)))}</th><td>{val_html(x)}</td></tr>" for k, x in v.items())
         return f'<div class="scroll"><table class="kv">{rows}</table></div>'
     if isinstance(v, list) and v and all(isinstance(x, dict) for x in v):
         keys = list(v[0].keys())
@@ -986,6 +1041,15 @@ def main():
             if old not in md:
                 raise SystemExit(f"{st.slug}: text listed under 'replace' is no longer in the study: {old!r}")
             md = md.replace(old, new)
+        for old, new in plan.get("payload_replace", []):
+            if old not in json.dumps(st.payload, ensure_ascii=False):
+                raise SystemExit(f"{st.slug}: text listed under 'payload_replace' is no longer in the study: {old!r}")
+            st.payload = deep_map(st.payload, lambda t: t.replace(old, new))
+        if plan.get("expand_p"):
+            md = "\n".join(expand_p(ln) for ln in md.split("\n"))
+            st.payload = deep_map(st.payload, expand_p)
+            st.followups = [expand_p(x) for x in st.followups]
+            st.present = expand_p(st.present)
         st.lead, st.sections = parse_md(md)
         checked = [x["text"] for x in plan.get("checked_lines", [])]
         env = {"studies": studies, "canon": canon, "comps": comps, "vocab": vocab, "used": {},
@@ -995,7 +1059,12 @@ def main():
         out.mkdir(parents=True, exist_ok=True)
         n_pages = len(plan["pages"])
         for n in range(1, n_pages + 1):
-            (out / f"{n}.html").write_text(render_page(st, plan, n, env), encoding="utf-8")
+            page_html = render_page(st, plan, n, env)
+            body = page_html.split("</head>", 1)[1].replace(SVG_NS, "")
+            m = re.search(r"sri\s*granth|gurbani\s*school|https?://|www\.", body, re.I)
+            if m:
+                warn(f"{st.slug}: page {n} names a website or carries a link ({body[max(0, m.start() - 60):m.end() + 40]!r}); pages cite SGGS Ang only")
+            (out / f"{n}.html").write_text(page_html, encoding="utf-8")
             written += 1
         for old in out.glob("*.html"):
             if old.stem.isdigit() and int(old.stem) > n_pages:

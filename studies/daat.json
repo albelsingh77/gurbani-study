@@ -1,0 +1,112 @@
+{
+  "question_id": "AQ-2d5bf19de20c7036bb5281fe",
+  "slug": "daat",
+  "short": "Suffering called ਦਾਤਿ",
+  "source": "Jap, pauri 25, read with pauris 2, 5 and 18 and the closing salok",
+  "lines": ["ਕੇਤਿਆ ਦੂਖ ਭੂਖ ਸਦ ਮਾਰ ॥", "ਏਹਿ ਭਿ ਦਾਤਿ ਤੇਰੀ ਦਾਤਾਰ ॥"],
+  "unused": ["Living glossary", "Strong objections and guards", "Remaining questions"],
+  "checked_lines": [
+    {"text": "ਗਾਵੈ ਕੋ ਦਾਤਿ ਜਾਣੈ ਨੀਸਾਣੁ ॥", "ang": 1, "checked": "SGGS Ang 1, 2026-12-03"},
+    {"text": "ਆਖਹਿ ਮੰਗਹਿ ਦੇਹਿ ਦੇਹਿ ਦਾਤਿ ਕਰੇ ਦਾਤਾਰੁ ॥", "ang": 2, "checked": "SGGS Ang 2, 2026-12-03"},
+    {"text": "ਕੇਤੀ ਦਾਤਿ ਜਾਣੈ ਕੌਣੁ ਕੂਤੁ ॥", "ang": 3, "checked": "SGGS Ang 3, 2026-12-03"},
+    {"text": "ਨਾਨਕ ਨਦਰੀ ਕਰਮੀ ਦਾਤਿ ॥੨੪॥", "ang": 5, "checked": "SGGS Ang 5, 2026-12-03"},
+    {"text": "ਜਿਨਿ ਏਹਿ ਲਿਖੇ ਤਿਸੁ ਸਿਰਿ ਨਾਹਿ ॥", "ang": 4, "checked": "SGGS Ang 4, 2026-12-03"},
+    {"text": "ਕਰਮੀ ਆਵੈ ਕਪੜਾ ਨਦਰੀ ਮੋਖੁ ਦੁਆਰੁ ॥", "ang": 2, "checked": "SGGS Ang 2, 2026-12-03"},
+    {"text": "ਮੰਨੈ ਪਾਵਹਿ ਮੋਖੁ ਦੁਆਰੁ ॥", "ang": 3, "checked": "SGGS Ang 3, 2026-12-03"},
+    {"text": "ਜੋਰੁ ਨ ਜੁਗਤੀ ਛੁਟੈ ਸੰਸਾਰੁ ॥", "ang": 7, "checked": "SGGS Ang 7, 2026-12-03"},
+    {"text": "ਸਭਿ ਗੁਣ ਤੇਰੇ ਮੈ ਨਾਹੀ ਕੋਇ ॥", "ang": 4, "checked": "SGGS Ang 4, 2026-12-03"}
+  ],
+  "terms": [
+    {"g": "ਦਾਤਿ", "e": "gift: in pauri 25, said of pain, hunger and blows as well", "p": 3},
+    {"g": "ਦਾਤਾਰ", "e": "Giver, addressed directly", "p": 2},
+    {"g": "ਦੂਖ ਭੂਖ ਸਦ ਮਾਰ", "e": "pain, hunger, constant blows: named as they are", "p": 2},
+    {"g": "ਬੰਦਿ ਖਲਾਸੀ", "e": "release from bondage, kept in the same pauri", "p": 4},
+    {"g": "ਸਿਫਤਿ ਸਾਲਾਹ", "e": "praise: what the pauri ends on as bestowed", "p": 4}
+  ],
+  "pages": [
+    {
+      "s": "Tension", "t": "Pain, hunger and blows are named, and the next line calls them ਦਾਤਿ", "g": "ਏਹਿ ਭਿ ਦਾਤਿ",
+      "lede": "Pauri 25 does not soften the first line to make the second easier. Both stand as written.",
+      "prompt": "Before reading on: if these also are a gift, what follows and what does not? Write down one thing you think the line allows you to say, and one thing you think it does not.",
+      "parts": [
+        {"lead": true, "skip": true},
+        {"verse": "Pauri 25", "lines": [8, 9], "hl": ["ਦੂਖ", "ਭੂਖ", "ਮਾਰ", "ਦਾਤਿ"]},
+        {"md": "Primary unit and reading anchor", "paras": [0, 0], "h2": "The whole pauri"},
+        {"md": "Primary unit and reading anchor", "paras": [1, 1], "notitle": true, "since": "The pauri begins", "until": "the address to ਦਾਤਾਰ."}
+      ]
+    },
+    {
+      "s": "Two lines", "t": "The two lines, word by word", "g": "ਕੇਤਿਆ … ਏਹਿ ਭਿ",
+      "prompt": "Line 8 has no verb and names no cause. What do you find yourself supplying when you read it, and where does that come from?",
+      "parts": [
+        {"verse": "Pauri 25", "lines": [8, 9], "hl": ["ਕੇਤਿਆ", "ਸਦ", "ਏਹਿ", "ਭਿ", "ਤੇਰੀ", "ਦਾਤਾਰ"]},
+        {"grammar": [0, 1], "h2": "Readings kept open in these two lines"},
+        {"md": "Primary unit and reading anchor", "paras": [1, 1], "h2": "What the lines do not do", "since": "It does not change the word", "until": "addressed to a person in pain."},
+        {"deep": "shape"}
+      ]
+    },
+    {
+      "s": "Four questions", "t": "Four questions that the one word can blur", "g": "ਤੇਰੀ ਦਾਤਾਰ",
+      "prompt": "The speaker says ਤੇਰੀ ਦਾਤਾਰ to the Giver. What changes if the same sentence is said to a person who is hungry?",
+      "parts": [
+        {"md": "Distinguish four questions", "h2": "What happens, who causes it, how it is recognised, what to do"},
+        {"md": "Grammar, voices and alternative readings", "paras": [0, 3], "skip": true},
+        {"md": "Grammar, voices and alternative readings", "paras": [4, 4], "h2": "No purpose is stated"},
+        {"voice": [0], "h2": "Who speaks in pauri 25, and to whom"},
+        {"deep": "daat"}
+      ]
+    },
+    {
+      "s": "Release", "t": "The same pauri keeps release, and ends on praise", "g": "ਬੰਦਿ ਖਲਾਸੀ",
+      "prompt": "The pauri could have ended at line 9. It goes on to release, to the limits of what anyone can say, and to praise. What would be lost if it had stopped?",
+      "parts": [
+        {"verse": "Pauri 25", "lines": [10, 17], "hl": ["ਖਲਾਸੀ", "ਭਾਣੈ", "ਆਪੇ", "ਬਖਸੇ", "ਸਿਫਤਿ", "ਸਾਲਾਹ"]},
+        {"grammar": [2, 3], "h2": "Readings kept open in these lines"},
+        {"md": "Primary unit and reading anchor", "paras": [1, 1], "h2": "What the ending measures", "since": "The ending is crucial"},
+        {"deep": "release"}
+      ]
+    },
+    {
+      "s": "Jap on Jap", "t": "Jap explains Jap: pauris 2, 18 and 5, and the salok", "g": "ਦੁਖ ਸੁਖ",
+      "lede": "The study read each of these units whole. The lines it leans on are shown here.",
+      "prompt": "Pauri 18 lists theft, killing and falsehood and still ends ਜੋ ਤੁਧੁ ਭਾਵੈ ਸਾਈ ਭਲੀ ਕਾਰ. Does that ending call the deeds good? Read its four closing lines again before answering.",
+      "parts": [
+        {"md": "Gurbani explaining Gurbani", "paras": [0, 7], "skip": true},
+        {"facing": [
+          {"verse": "Pauri 2 (", "lines": [3, 6], "h": "Pauri 2", "hl": ["ਦੁਖ", "ਸੁਖ", "ਹੁਕਮੈ", "ਹਉਮੈ"]},
+          {"verse": "Pauri 5", "lines": [5, 6], "h": "Pauri 5", "hl": ["ਦੁਖੁ", "ਪਰਹਰਿ", "ਸੁਖੁ"]}
+        ]},
+        {"verse": "Pauri 18", "h": "Pauri 18", "hl": ["ਪਾਪੀ", "ਪਾਪੁ", "ਨੀਚੁ", "ਭਲੀ", "ਕਾਰ"], "small": true},
+        {"verse": "Closing salok", "lines": [4, 7], "h": "The closing salok", "hl": ["ਚੰਗਿਆਈਆ", "ਬੁਰਿਆਈਆ", "ਮਸਕਤਿ", "ਛੁਟੀ"], "small": true},
+        {"md": "Gurbani explaining Gurbani", "paras": [8, 8], "h2": "What each unit adds"},
+        {"voice": [1, 2, 3], "h2": "Who speaks, and who acts, in these units"}
+      ]
+    },
+    {
+      "s": "Limits", "t": "What calling it ਦਾਤਿ does not establish", "g": "ਭਲੀ ਕਾਰ",
+      "lede": "Try each objection yourself before opening the study’s reply.",
+      "prompt": "“A possible personal recognition must not be exported as a diagnosis of other lives.” Where have you heard a reading of suffering exported in that way?",
+      "parts": [
+        {"objections": "all", "h2": "Four objections"},
+        {"misreads": "all"}
+      ]
+    },
+    {
+      "s": "Present", "t": "Present understanding: acknowledged, not justified", "g": "ਦਾਤਿ",
+      "prompt": "",
+      "parts": [
+        {"resolve": [
+          {"md": "Present understanding", "h2": "The present reading"}
+        ]},
+        {"figure": true},
+        {"deps": true, "h2": "How the lines lean on each other"},
+        {"glossary": "all"},
+        {"md": "First-person scribing reflection", "h2": "As a scribe"},
+        {"remaining": true},
+        {"kids": true},
+        {"notes": true},
+        {"status": true}
+      ]
+    }
+  ]
+}

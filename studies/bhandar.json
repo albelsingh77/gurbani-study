@@ -1,0 +1,96 @@
+{
+  "question_id": "AQ-f7b44c522f7adb31a88a8f31",
+  "slug": "bhandar",
+  "short": "ਭੰਡਾਰਣਿ, ਭੰਡਾਰੀ, ਭੰਡਾਰ",
+  "source": "Jap, pauris 29, 30 and 31",
+  "lines": ["ਇਕੁ ਸੰਸਾਰੀ ਇਕੁ ਭੰਡਾਰੀ ਇਕੁ ਲਾਏ ਦੀਬਾਣੁ ॥", "ਆਸਣੁ ਲੋਇ ਲੋਇ ਭੰਡਾਰ ॥"],
+  "unused": ["Comparison with archived material"],
+  "checked_lines": [
+    {"text": "ਅਮੁਲ ਗੁਣ ਅਮੁਲ ਵਾਪਾਰ ॥", "ang": 5, "checked": "SGGS Ang 5, 2026-12-03"},
+    {"text": "ਅਮੁਲ ਵਾਪਾਰੀਏ ਅਮੁਲ ਭੰਡਾਰ ॥", "ang": 5, "checked": "SGGS Ang 5, 2026-12-03"}
+  ],
+  "terms": [
+    {"g": "ਭੰਡਾਰਣਿ", "e": "the one who looks after the provision: said of ਦਇਆ in pauri 29", "p": 2},
+    {"g": "ਭੰਡਾਰੀ", "e": "keeper of the store: one role among three in pauri 30", "p": 3},
+    {"g": "ਭੰਡਾਰ", "e": "the stores, in world after world, in pauri 31", "p": 4},
+    {"g": "ਚਲਾਵੈ", "e": "runs, governs: the verb that recurs beside the three words", "p": 5}
+  ],
+  "pages": [
+    {
+      "s": "Tension", "t": "Three pauris running, three forms of one word", "g": "ਭੰਡਾਰਣਿ • ਭੰਡਾਰੀ • ਭੰਡਾਰ",
+      "lede": "The echo is easy to hear. What it shows is less easy: a thread laid on purpose, or a common word used three times for three different things.",
+      "prompt": "Before reading on: for each of the three words, say what kind of thing it names. Someone in a role? A place? Something kept?",
+      "parts": [
+        {"lead": true, "skip": true},
+        {"md": "Primary text, complete units", "paras": [0, 7], "skip": true},
+        {"verse": "Pauri 29, lines 1", "lines": [1, 1], "h": "Pauri 29", "hl": ["ਭੰਡਾਰਣਿ"]},
+        {"verse": "Pauri 30", "lines": [2, 2], "h": "Pauri 30", "hl": ["ਭੰਡਾਰੀ"]},
+        {"verse": "Pauri 31", "lines": [1, 1], "h": "Pauri 31", "hl": ["ਭੰਡਾਰ"]},
+        {"md": "Primary text, complete units", "paras": [8, 8], "notitle": true, "since": "These are three distinct"}
+      ]
+    },
+    {
+      "s": "Pauri 29", "t": "Pauri 29: ਦਇਆ in the role of ਭੰਡਾਰਣਿ", "g": "ਦਇਆ ਭੰਡਾਰਣਿ",
+      "prompt": "The line has no verb. Read it once as a statement and once as counsel. What stays the same in both readings?",
+      "parts": [
+        {"verse": "Pauri 29, lines 1", "join": "Pauri 29, lines 4", "hl": ["ਭੁਗਤਿ", "ਗਿਆਨੁ", "ਦਇਆ", "ਭੰਡਾਰਣਿ", "ਨਾਥੁ", "ਕਾਰ", "ਚਲਾਵਹਿ"]},
+        {"md": "Independent observation and grammatical test", "paras": [1, 1], "h2": "Provision turned towards discernment and compassion"},
+        {"grammar": [0], "h2": "The study’s note on the phrase"}
+      ]
+    },
+    {
+      "s": "Pauri 30", "t": "Pauri 30: ਭੰਡਾਰੀ, one role among three", "g": "ਇਕੁ ਭੰਡਾਰੀ",
+      "prompt": "After the three roles come ਚਲਾਵੈ and ਓਹੁ ਵੇਖੈ. Whose verbs are these? What does that do to the standing of the three?",
+      "parts": [
+        {"verse": "Pauri 30", "hl": ["ਤਿਨਿ", "ਇਕੁ", "ਭੰਡਾਰੀ", "ਚਲਾਵੈ", "ਓਹੁ", "ਵੇਖੈ", "ਓਨਾ"]},
+        {"md": "Independent observation and grammatical test", "paras": [2, 2], "h2": "A role, not the stores"},
+        {"grammar": [1, 3, 4], "h2": "The study’s notes on these lines"}
+      ]
+    },
+    {
+      "s": "Pauri 31", "t": "Pauri 31: ਭੰਡਾਰ, the stores", "g": "ਲੋਇ ਲੋਇ ਭੰਡਾਰ",
+      "prompt": "Pauri 30 had a keeper and no store. Pauri 31 has stores and no keeper. Who is named in pauri 31 instead?",
+      "parts": [
+        {"verse": "Pauri 31", "hl": ["ਆਸਣੁ", "ਲੋਇ", "ਭੰਡਾਰ", "ਪਾਇਆ", "ਸੁ", "ਸਿਰਜਣਹਾਰੁ", "ਕਾਰ"]},
+        {"md": "Independent observation and grammatical test", "paras": [3, 3], "h2": "Stores, placing, and the one who sees"},
+        {"grammar": [2, 5], "h2": "The study’s notes on these lines"},
+        {"deep": "store"}
+      ]
+    },
+    {
+      "s": "Thread", "t": "More than one word recurs", "g": "ਚਲਾਵਹਿ • ਚਲਾਵੈ • ਵੇਖੈ",
+      "prompt": "List every word, apart from the three, that comes in more than one of these pauris. Does the list change how you hear the echo?",
+      "parts": [
+        {"md": "Independent observation and grammatical test", "paras": [0, 0], "h2": "A link between distinct words"},
+        {"md": "Compositional thread and voice map", "h2": "The same relations, three times"},
+        {"voice": "all", "h2": "Who speaks, and who acts, in each pauri"},
+        {"deps": true, "h2": "What passes from one pauri to the next"}
+      ]
+    },
+    {
+      "s": "Limits", "t": "What the echo does not prove", "g": "ਇਕੁ … ਇਕੁ … ਇਕੁ",
+      "prompt": "The refrain also closes pauri 28, which has none of the three words. What does that take away from the argument, and what does it leave?",
+      "parts": [
+        {"md": "Objections and guards", "h2": "The strongest alternative, and four guards"},
+        {"objections": "all", "h2": "Two objections, in brief"},
+        {"misreads": "all"}
+      ]
+    },
+    {
+      "s": "Present", "t": "Present understanding: a thread, and three distinct words", "g": "ਭੰਡਾਰ",
+      "prompt": "",
+      "parts": [
+        {"resolve": [
+          {"md": "Present understanding", "h2": "The present reading"}
+        ]},
+        {"figure": true},
+        {"md": "Living glossary", "h2": "Words as they are used here"},
+        {"md": "First-person scribing application", "h2": "As a scribe"},
+        {"md": "Remaining uncertainties", "h2": "What this study leaves open", "until": "remain open."},
+        {"remaining": true, "h2": ""},
+        {"notes": true},
+        {"status": true}
+      ]
+    }
+  ]
+}

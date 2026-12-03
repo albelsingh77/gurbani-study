@@ -1,0 +1,110 @@
+{
+  "question_id": "AQ-bd757cdb6671e77633b7244b",
+  "slug": "eko-ves",
+  "short": "One refrain, four pauris",
+  "source": "Jap, pauris 28 to 31, read with pauri 35, the opening salok and the preamble",
+  "lines": ["ਆਦੇਸੁ ਤਿਸੈ ਆਦੇਸੁ ॥", "ਆਦਿ ਅਨੀਲੁ ਅਨਾਦਿ ਅਨਾਹਤਿ ਜੁਗੁ ਜੁਗੁ ਏਕੋ ਵੇਸੁ ॥੩੧॥"],
+  "replace": [["Reading the entire cluster before archived hypotheses reveals", "Reading the entire cluster reveals"]],
+  "unused": ["Primary text and sequence", "Grammar and alternatives", "Living glossary", "Verse dependencies", "Objections",
+             "Misreads and guards", "Voice map", "Comparison with archived study", "Remaining questions"],
+  "checked_lines": [
+    {"text": "ਵਾਰਿਆ ਨ ਜਾਵਾ ਏਕ ਵਾਰ ॥", "ang": 3, "checked": "SGGS Angs 3–4, 2026-12-03"},
+    {"text": "ਜੋ ਤੁਧੁ ਭਾਵੈ ਸਾਈ ਭਲੀ ਕਾਰ ॥", "ang": 3, "checked": "SGGS Angs 3–4, 2026-12-03"},
+    {"text": "ਤੂ ਸਦਾ ਸਲਾਮਤਿ ਨਿਰੰਕਾਰ ॥੧੬॥", "ang": 3, "checked": "SGGS Ang 3, 2026-12-03"},
+    {"text": "ਨਾਨਕ ਭਗਤਾ ਸਦਾ ਵਿਗਾਸੁ ॥", "ang": 2, "checked": "SGGS Angs 2–3, 2026-12-03"},
+    {"text": "ਸੁਣਿਐ ਦੂਖ ਪਾਪ ਕਾ ਨਾਸੁ ॥੮॥", "ang": 2, "checked": "SGGS Ang 2, 2026-12-03"},
+    {"text": "ਐਸਾ ਨਾਮੁ ਨਿਰੰਜਨੁ ਹੋਇ ॥", "ang": 3, "checked": "SGGS Ang 3, 2026-12-03"},
+    {"text": "ਜੇ ਕੋ ਮੰਨਿ ਜਾਣੈ ਮਨਿ ਕੋਇ ॥੧੨॥", "ang": 3, "checked": "SGGS Ang 3, 2026-12-03"},
+    {"text": "ਗੁਰਾ ਇਕ ਦੇਹਿ ਬੁਝਾਈ ॥", "ang": 2, "checked": "SGGS Ang 2, 2026-12-03"},
+    {"text": "ਸਭਨਾ ਜੀਆ ਕਾ ਇਕੁ ਦਾਤਾ ਸੋ ਮੈ ਵਿਸਰਿ ਨ ਜਾਈ ॥੫॥", "ang": 2, "checked": "SGGS Ang 2, 2026-12-03"}
+  ],
+  "terms": [
+    {"g": "ਆਦੇਸੁ ਤਿਸੈ", "e": "salutation, to that One alone", "p": 4},
+    {"g": "ਜੁਗੁ ਜੁਗੁ", "e": "age after age", "p": 4},
+    {"g": "ਏਕੋ ਵੇਸੁ", "e": "the one same guise: said of the One", "p": 4},
+    {"g": "ਸੰਜੋਗੁ ਵਿਜੋਗੁ", "e": "joining and parting, named in pauri 29", "p": 2},
+    {"g": "ਰੂਪ ਰੰਗ ਕੇ ਵੇਸ", "e": "guises of form and colour: the many, in pauri 35", "p": 5}
+  ],
+  "pages": [
+    {
+      "s": "Tension", "t": "Four pauris speak of different things and close on the same two lines", "g": "ਜੁਗੁ ਜੁਗੁ ਏਕੋ ਵੇਸੁ",
+      "lede": "The refrain says one guise, age after age. The pauris it closes speak of joining and parting, of three who are given roles, of making and seeing.",
+      "prompt": "Before reading on: of whom, or of what, is ਏਕੋ ਵੇਸੁ said? Find the word in the refrain that tells you.",
+      "parts": [
+        {"verse": "Pauri 28", "lines": [4, 5], "hl": ["ਤਿਸੈ", "ਜੁਗੁ", "ਏਕੋ", "ਵੇਸੁ"]},
+        {"lead": true, "since": "The refrain is a two-line conclusion", "until": "not a separately marked Rahao."}
+      ]
+    },
+    {
+      "s": "Pauris 28, 29", "t": "Pauris 28 and 29: before any word about creation", "g": "ਸੰਜੋਗੁ ਵਿਜੋਗੁ",
+      "prompt": "Pauri 29 names joining and parting and then closes on ਏਕੋ ਵੇਸੁ. Does the closing take the joining and parting back?",
+      "parts": [
+        {"verse": "Pauri 28", "h2": "Pauri 28", "hl": ["ਸੰਤੋਖੁ", "ਸਰਮੁ", "ਧਿਆਨ", "ਪਰਤੀਤਿ", "ਸਗਲ", "ਜਮਾਤੀ"]},
+        {"md": "Reading the movement", "paras": [0, 0], "notitle": true},
+        {"verse": "Pauri 29, opening", "join": "Pauri 29, ending", "h2": "Pauri 29", "hl": ["ਗਿਆਨੁ", "ਦਇਆ", "ਨਾਥੁ", "ਸੰਜੋਗੁ", "ਵਿਜੋਗੁ", "ਕਾਰ"]},
+        {"md": "Reading the movement", "paras": [1, 1], "notitle": true}
+      ]
+    },
+    {
+      "s": "Pauris 30, 31", "t": "Pauris 30 and 31: roles, governing, making and seeing", "g": "ਚਲਾਵੈ … ਵੇਖੈ",
+      "prompt": "Each of these pauris has verbs in the present: ਚਲਾਵੈ, ਵੇਖੈ. Then the refrain. Does the refrain read to you as a pause in that activity, or as naming the one who acts?",
+      "parts": [
+        {"verse": "Pauri 30", "h2": "Pauri 30", "hl": ["ਸੰਸਾਰੀ", "ਭੰਡਾਰੀ", "ਦੀਬਾਣੁ", "ਚਲਾਵੈ", "ਓਹੁ", "ਵੇਖੈ"]},
+        {"md": "Reading the movement", "paras": [2, 2], "notitle": true},
+        {"verse": "Pauri 31", "h2": "Pauri 31", "hl": ["ਏਕਾ", "ਵਾਰ", "ਕਰਿ", "ਵੇਖੈ", "ਸਿਰਜਣਹਾਰੁ", "ਸਾਚੀ", "ਕਾਰ"]},
+        {"md": "Reading the movement", "paras": [3, 3], "notitle": true}
+      ]
+    },
+    {
+      "s": "Refrain", "t": "The refrain is two lines, and the first sets the direction", "g": "ਆਦੇਸੁ ਤਿਸੈ ਆਦੇਸੁ",
+      "prompt": "Read the second line of the refrain alone, then both lines together. What does ਤਿਸੈ do to the second line?",
+      "parts": [
+        {"verse": "Pauri 31", "lines": [5, 6], "hl": ["ਆਦੇਸੁ", "ਤਿਸੈ"]},
+        {"md": "Reading the movement", "paras": [5, 5], "h2": "Read as a pair"},
+        {"grammar": [2, 3, 0, 1], "h2": "The study’s notes on the words of the refrain"},
+        {"deep": "refrain"}
+      ]
+    },
+    {
+      "s": "Pauri 35", "t": "ਵੇਸ in the plural: pauri 35, the opening salok and the preamble", "g": "ਰੂਪ ਰੰਗ ਕੇ ਵੇਸ",
+      "prompt": "Pauri 35 has ਵੇਸ twice, among things beyond counting. Could ਏਕੋ ਵੇਸੁ be said of those?",
+      "parts": [
+        {"verse": "Pauri 35", "lines": [3, 10], "hl": ["ਵੇਸ", "ਅੰਤੁ"]},
+        {"facing": [
+          {"verse": "Opening salok", "h": "The opening salok", "hl": ["ਆਦਿ", "ਜੁਗਾਦਿ", "ਹੈ", "ਹੋਸੀ"]},
+          {"verse": "Preamble", "h": "The preamble", "hl": ["ਕਰਤਾ", "ਪੁਰਖੁ", "ਅਕਾਲ", "ਮੂਰਤਿ"]}
+        ]},
+        {"md": "Reading the movement", "paras": [4, 4], "h2": "Many guises, and the one"},
+        {"grammar": [4], "h2": "The study’s note on the plural"}
+      ]
+    },
+    {
+      "s": "Limits", "t": "What the refrain does not say", "g": "ਏਕੋ ਵੇਸੁ",
+      "lede": "Try each objection yourself before opening the study’s reply.",
+      "prompt": "“Inactivity is an added premise, not the text.” Where does that premise come from when it comes?",
+      "parts": [
+        {"objections": "all", "h2": "Three objections"},
+        {"misreads": "all"},
+        {"voice": "all", "h2": "Who speaks, and who acts, across the four pauris"},
+        {"deps": true, "h2": "What each unit brings to the refrain"}
+      ]
+    },
+    {
+      "s": "Present", "t": "Present understanding: the same One, after four different accounts", "g": "ਤਿਸੈ",
+      "prompt": "",
+      "parts": [
+        {"resolve": [
+          {"lead": true, "h2": "Where the tension comes from", "until": "everything that unfolds."},
+          {"lead": true, "since": "Reading the entire cluster"},
+          {"md": "Present understanding", "h2": "The present reading"}
+        ]},
+        {"figure": true},
+        {"glossary": "all"},
+        {"md": "First-person scribing", "h2": "As a scribe"},
+        {"remaining": true},
+        {"notes": true},
+        {"status": true}
+      ]
+    }
+  ]
+}

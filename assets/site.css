@@ -88,6 +88,7 @@ mark{background:linear-gradient(transparent 58%,var(--hi) 0);color:inherit;-webk
 .facing{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,19em),1fr));margin:22px 0 26px}
 .facing .verse{margin:0;grid-template-columns:1fr;align-items:start;align-content:start}
 .facing .verse figcaption{text-align:left}
+.verse>h3{grid-column:1/-1;margin:0;font-size:15px;font-weight:650;color:var(--fline)}
 .facing h3{margin:0;font-size:15px;font-weight:650;color:var(--fline)}
 span[data-k]{border-bottom:2px dotted var(--fline);cursor:pointer;transition:background .2s}
 span[data-k].lit{background:var(--hi);border-bottom-color:var(--rub)}

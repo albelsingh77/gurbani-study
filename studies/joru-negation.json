@@ -4,7 +4,10 @@
   "short": "What ਜੋਰੁ ਨ denies",
   "source": "Jap, pauri 33, read with pauris 31, 32, 34 and 37",
   "lines": ["ਜੋਰੁ ਨ ਮੰਗਣਿ ਦੇਣਿ ਨ ਜੋਰੁ ॥", "ਜਿਸੁ ਹਥਿ ਜੋਰੁ ਕਰਿ ਵੇਖੈ ਸੋਇ ॥"],
-  "replace": [["Status: provisional; no user approval claimed. ", ""]],
+  "replace": [
+    ["Status: provisional; no user approval claimed. ", ""],
+    [" All eight lines were checked against the Ang 7 primary-text transcription at SriGranth on 2 December 2026.", ""]
+  ],
   "terms": [
     {"g": "ਜਿਸੁ ਹਥਿ ਜੋਰੁ", "e": "in whose hand power is", "p": 4},
     {"g": "ਮਨਿ ਸੋਰੁ", "e": "clamour in the mind", "p": 3},

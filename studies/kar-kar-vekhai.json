@@ -1,0 +1,102 @@
+{
+  "question_id": "AQ-57ca729a7753ac4aa5f308ed",
+  "slug": "kar-kar-vekhai",
+  "short": "ਕਰਿ ਕਰਿ ਵੇਖੈ: making and seeing",
+  "source": "Jap, pauri 31, read with pauris 20, 27, 30, 33 and 37 and Sukhmani, ashtpadi 11",
+  "lines": ["ਕਰਿ ਕਰਿ ਵੇਖੈ ਸਿਰਜਣਹਾਰੁ ॥", "ਜਿਸੁ ਹਥਿ ਜੋਰੁ ਕਰਿ ਵੇਖੈ ਸੋਇ ॥"],
+  "expand_p": true,
+  "payload_replace": [["ਇਕ ਵਾਰ makes", "ਏਕਾ ਵਾਰ makes"]],
+  "unused": ["Full primary text and comparative units", "Grammar and confidence", "Voice, addressee and agent", "Verse dependencies",
+             "Living glossary", "Objections", "Misreads and guards", "Archived comparison", "Remaining questions"],
+  "terms": [
+    {"g": "ਕਰਿ ਕਰਿ", "e": "the doubled form: having made, and made", "p": 2},
+    {"g": "ਵੇਖੈ", "e": "sees: the one finished verb in the line", "p": 2},
+    {"g": "ਕੀਤਾ ਆਪਣਾ", "e": "his own made thing: what is seen, in pauri 27", "p": 3},
+    {"g": "ਕਰਿ ਵੇਖੈ ਸੋਇ", "e": "the same pair with a single ਕਰਿ, in pauri 33", "p": 4},
+    {"g": "ਕਰਿ ਕਰਿ ਦੇਖੈ", "e": "the Sukhmani line, with ਦੇਖੈ", "p": 5}
+  ],
+  "pages": [
+    {
+      "s": "Tension", "t": "Making and seeing again and again, or having made, seeing?", "g": "ਕਰਿ ਕਰਿ ਵੇਖੈ",
+      "lede": "The verb of making is written twice and the verb of seeing once. The question is what the doubling adds, and what it cannot add.",
+      "prompt": "Before reading on: say line 3 to yourself with one ਕਰਿ, then with two. What do you hear the second one adding?",
+      "parts": [
+        {"verse": "Pauri 31", "hl": ["ਕਰਿ", "ਵੇਖੈ", "ਸਿਰਜਣਹਾਰੁ"]},
+        {"md": "Question and method", "notitle": true, "since": "The task is to identify", "until": "temporal scope of creation."},
+        {"md": "Question and method", "notitle": true, "since": "Jap has no separate Rahao"}
+      ]
+    },
+    {
+      "s": "Line 3", "t": "Pauri 31, line 3: which verb is finished, and which depends on it", "g": "ਵੇਖੈ ਸਿਰਜਣਹਾਰੁ",
+      "prompt": "The line names who sees. It does not name what is made, or what is seen. What have you been supplying?",
+      "parts": [
+        {"verse": "Pauri 31", "lines": [1, 4], "hl": ["ਪਾਇਆ", "ਕਰਿ", "ਵੇਖੈ", "ਸਿਰਜਣਹਾਰੁ", "ਕਾਰ"]},
+        {"md": "Textual movement and grammatical test", "paras": [0, 0], "h2": "A change of predicate"},
+        {"grammar": [0, 1], "h2": "The study’s notes on the two verbs"},
+        {"deep": "doubled"}
+      ]
+    },
+    {
+      "s": "Pauri 27", "t": "Pauri 27: the doubled form three times in one pauri", "g": "ਕੀਤਾ ਆਪਣਾ",
+      "lede": "The study read all twenty-two lines. The lines it tests the form against are shown here.",
+      "prompt": "In line 20 the thing seen is named: ਕੀਤਾ ਆਪਣਾ. Does that make the making earlier than the seeing? Does it make the making over?",
+      "parts": [
+        {"verse": "Pauri 27", "lines": [14, 14], "hl": ["ਖੰਡ", "ਮੰਡਲ", "ਵਰਭੰਡਾ", "ਕਰਿ", "ਰਖੇ", "ਧਾਰੇ"]},
+        {"verse": "Pauri 27", "lines": [19, 22], "hl": ["ਰੰਗੀ", "ਭਾਤੀ", "ਕਰਿ", "ਉਪਾਈ", "ਵੇਖੈ", "ਕੀਤਾ", "ਆਪਣਾ", "ਕਰਸੀ"]},
+        {"md": "Textual movement and grammatical test", "paras": [1, 2], "h2": "Many things made, and a future"},
+        {"grammar": [3, 2, 5], "h2": "The study’s notes on these lines"}
+      ]
+    },
+    {
+      "s": "Controls", "t": "Controls: a single ਕਰਿ in pauri 33, and ਵੇਖੈ on its own", "g": "ਕਰਿ ਵੇਖੈ ਸੋਇ",
+      "prompt": "Pauri 33 has ਕਰਿ ਵੇਖੈ with one ਕਰਿ, and pauri 30 has ਵੇਖੈ with none. What does that tell you about where the sense of seeing now comes from?",
+      "parts": [
+        {"facing": [
+          {"verse": "Pauri 33", "lines": [7, 8], "h": "Pauri 33", "hl": ["ਕਰਿ", "ਵੇਖੈ", "ਸੋਇ"]},
+          {"verse": "Pauri 30", "lines": [3, 4], "h": "Pauri 30", "hl": ["ਚਲਾਵੈ", "ਵੇਖੈ"]}
+        ]},
+        {"md": "Textual movement and grammatical test", "paras": [3, 3], "h2": "The finished verb does its own work"},
+        {"verse": "Pauri 37", "lines": [11, 18], "h2": "Pauri 37", "hl": ["ਕਰਿ", "ਵੇਖੈ", "ਹੁਕਮੁ", "ਕਾਰ", "ਵਿਗਸੈ", "ਵੀਚਾਰੁ"]},
+        {"md": "Textual movement and grammatical test", "paras": [4, 4], "notitle": true},
+        {"grammar": [4, 6], "h2": "The study’s notes on the two controls"}
+      ]
+    },
+    {
+      "s": "Other doers", "t": "The same form with other doers: pauri 20, and Sukhmani", "g": "ਕਰਿ ਕਰਿ ਕਰਣਾ",
+      "prompt": "In pauri 20 the doubled ਕਰਿ belongs to a person’s deeds. Does the form change its meaning there, or only its doer and its object?",
+      "parts": [
+        {"verse": "Pauri 20", "lines": [7, 10], "h2": "Pauri 20: a person’s doing", "hl": ["ਕਰਿ", "ਕਰਣਾ", "ਬੀਜਿ", "ਖਾਹੁ"]},
+        {"md": "Textual movement and grammatical test", "paras": [5, 5], "notitle": true},
+        {"verse": "Ashtpadi 11, preceding salok", "join": "Ashtpadi 11, stanza 1 continuation", "h2": "Sukhmani, ashtpadi 11: ਕਰਿ ਕਰਿ ਦੇਖੈ", "hl": ["ਕਰਣ", "ਕਾਰਣ", "ਧਾਰਿ", "ਰਹਾਵੈ", "ਉਪਜੈ", "ਸਮਾਵੈ", "ਕਰਿ", "ਦੇਖੈ", "ਸਮਾਈ"], "small": true},
+        {"md": "Textual movement and grammatical test", "paras": [6, 6], "notitle": true}
+      ]
+    },
+    {
+      "s": "Limits", "t": "What the doubling cannot be made to say", "g": "ਕਥਨਾ ਕਰੜਾ ਸਾਰੁ",
+      "lede": "Try each objection yourself before opening the study’s reply.",
+      "prompt": "The study keeps “local anteriority” and withholds “a universal chronological inference”. Say in plain words what it keeps and what it withholds.",
+      "parts": [
+        {"objections": "all", "h2": "Four objections"},
+        {"misreads": "all"},
+        {"voice": "all", "h2": "Who speaks, and who acts, in each passage"},
+        {"deps": true, "h2": "How the passages lean on each other"}
+      ]
+    },
+    {
+      "s": "Present", "t": "Present understanding: many things made, each seen", "g": "ਕਰਿ ਕਰਿ ਵੇਖੈ",
+      "prompt": "",
+      "parts": [
+        {"resolve": [
+          {"md": "Question and method", "h2": "The two readings are not rivals", "since": "The apparent alternatives", "until": "one of many acts."},
+          {"md": "Present understanding", "h2": "The present reading"}
+        ]},
+        {"figure": true},
+        {"glossary": "all"},
+        {"md": "First-person scribing reflection", "h2": "As a scribe"},
+        {"remaining": true},
+        {"notes": true},
+        {"status": true}
+      ]
+    }
+  ]
+}

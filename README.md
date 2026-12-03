@@ -28,6 +28,8 @@ python3 tools/build_studies.py "/path/to/akhar_question_studies_….sqlite"
 - A study with a plan in `studies/` gets the page flow written there. A study with no plan is cut into pages at its headings and is named `gat-00N`, so new studies appear on the site straight away. Write a plan for it later to give it a proper inquiry flow.
 - Numbering: a central question takes its number from the source list (GAT-002 is Question 2). Its follow-ups are 2.1, 2.2 and so on, and sit under it on the home page.
 - Sentences that only describe the study workflow are trimmed through the plan's `replace` list. The build stops if a listed sentence is no longer in the study, so a revised study gets a second look.
+- Pages cite Gurbani as "SGGS Ang x" and never name or link to a website for the text. The builder drops the studies' own source links at load, and warns if any finished page names a website or carries a link.
+- Two further plan options: `payload_replace` corrects a string in the study's structured notes (the build stops if it is not found), and `"expand_p": true` writes abbreviations such as "P31" out as "pauri 31".
 - Internal sections (text verification, comparison with archived studies, review notes) are not published. The build warns about any study text that no page uses.
 - Deeper study panels are checked at build time: every Gurmukhi word must occur in the database text and every full line must match a line there. Lines checked by hand elsewhere go in the plan's `checked_lines`.
 - The study drawings are redrawn in the site's colours so they follow light and dark mode.

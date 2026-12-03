@@ -1,0 +1,236 @@
+{
+  "question_id": "AQ-8f7fcdc74b8c7accd93df6ea",
+  "slug": "su-scope",
+  "short": "What ਸੁ points back to",
+  "source": "Jap, pauri 31, read with pauris 19 and 30 and a sabad in Asa (SGGS Ang 350)",
+  "expand_p": true,
+  "lines": [
+    "ਜੋ ਕਿਛੁ ਪਾਇਆ ਸੁ ਏਕਾ ਵਾਰ ॥",
+    "ਜੋ ਕਿਛੁ ਕਰਣਾ ਸੋ ਕਰਿ ਰਹਿਆ ਅਵਰੁ ਨ ਕਰਣਾ ਜਾਈ ॥"
+  ],
+  "unused": [
+    "Living glossary and grammar",
+    "Objections, safeguards and the prior register",
+    "Remaining questions"
+  ],
+  "checked_lines": [
+    {
+      "text": "ਕਵਣੁ ਸੁ ਵੇਲਾ ਵਖਤੁ ਕਵਣੁ ਕਵਣ ਥਿਤਿ ਕਵਣੁ ਵਾਰੁ ॥",
+      "ang": 4,
+      "checked": "SGGS Ang 4, 2026-12-03"
+    },
+    {
+      "text": "ਕਵਣਿ ਸਿ ਰੁਤੀ ਮਾਹੁ ਕਵਣੁ ਜਿਤੁ ਹੋਆ ਆਕਾਰੁ ॥",
+      "ang": 4,
+      "checked": "SGGS Ang 4, 2026-12-03"
+    },
+    {
+      "text": "ਜੇਵਡੁ ਭਾਵੈ ਤੇਵਡੁ ਹੋਇ ॥",
+      "ang": 5,
+      "checked": "SGGS Ang 5, 2026-12-03"
+    },
+    {
+      "text": "ਜਿਨ ਕਉ ਨਦਰਿ ਕਰਮੁ ਤਿਨ ਕਾਰ ॥",
+      "ang": 8,
+      "checked": "SGGS Ang 8, 2026-12-03"
+    }
+  ],
+  "terms": [
+    {
+      "g": "ਸੁ",
+      "e": "that: takes up what ਜੋ ਕਿਛੁ has just introduced",
+      "p": 2
+    },
+    {
+      "g": "ਜੋ ਕਿਛੁ",
+      "e": "whatever: open, but bounded by its verb",
+      "p": 2
+    },
+    {
+      "g": "ਲੋਇ ਲੋਇ ਭੰਡਾਰ",
+      "e": "storehouses in world after world: the setting of the line",
+      "p": 3
+    },
+    {
+      "g": "ਸੋ ਕਰਿ ਰਹਿਆ",
+      "e": "that he is doing: the matching line in Asa",
+      "p": 4
+    }
+  ],
+  "pages": [
+    {
+      "s": "Tension",
+      "t": "One small word, and three things it could point to",
+      "g": "ਸੁ",
+      "lede": "ਸੁ could look back to what was placed, to the storehouses of the line before, or to everything there is. The answer changes how much the word ਏਕਾ ਵਾਰ is made to cover.",
+      "prompt": "Before reading on: read lines 1 and 2 aloud. When you reach ਸੁ, what does your ear take it back to?",
+      "parts": [
+        {
+          "lead": true,
+          "paras": [
+            0,
+            1
+          ],
+          "skip": true
+        },
+        {
+          "verse": "Pauri 31",
+          "lines": [
+            1,
+            2
+          ],
+          "hl": [
+            "ਭੰਡਾਰ",
+            "ਜੋ",
+            "ਕਿਛੁ",
+            "ਪਾਇਆ",
+            "ਸੁ"
+          ]
+        },
+        {
+          "md": "Complete primary unit",
+          "h2": "The whole pauri"
+        }
+      ]
+    },
+    {
+      "s": "Line 2",
+      "t": "Reading line 2 in the order it is written",
+      "g": "ਜੋ ਕਿਛੁ ਪਾਇਆ ਸੁ",
+      "prompt": "The study supplies an understood second ਪਾਇਆ and says this is “a grammatical reconstruction, not an additional Gurbani line”. Why is it careful to say so?",
+      "parts": [
+        {
+          "md": "Observation before interpretation",
+          "h2": "Setting, referent, frequency"
+        },
+        {
+          "grammar": [
+            0,
+            1,
+            2
+          ],
+          "h2": "The study’s notes on the three parts of the line"
+        },
+        {
+          "deep": "su"
+        }
+      ]
+    },
+    {
+      "s": "Pauri 30",
+      "t": "The pauri before: ਭੰਡਾਰੀ, and paired clauses",
+      "g": "ਜਿਵ … ਤਿਵੈ",
+      "prompt": "Pauri 30 has a keeper of the store and pauri 31 has stores. Does the nearness of the two words tell you what ਸੁ refers to, or only where the line is set?",
+      "parts": [
+        {
+          "md": "Testing the reading against the preceding pauri",
+          "h2": "Pauri 30"
+        },
+        {
+          "grammar": [
+            3,
+            5
+          ],
+          "h2": "The study’s notes on the lines either side"
+        }
+      ]
+    },
+    {
+      "s": "Asa",
+      "t": "A matching construction in Asa: ਜੋ ਕਿਛੁ … ਸੋ",
+      "g": "ਸੋ ਕਰਿ ਰਹਿਆ",
+      "prompt": "Set the two lines side by side: ਜੋ ਕਿਛੁ ਪਾਇਆ ਸੁ ਏਕਾ ਵਾਰ and ਜੋ ਕਿਛੁ ਕਰਣਾ ਸੋ ਕਰਿ ਰਹਿਆ. Which word in each line carries the sense of finished or going on?",
+      "parts": [
+        {
+          "md": "A new grammatical comparison",
+          "h2": "The sabad, and its Rahao"
+        },
+        {
+          "grammar": [
+            4
+          ],
+          "h2": "The study’s note on the comparison"
+        }
+      ]
+    },
+    {
+      "s": "Pauri 19",
+      "t": "Where Jap does state a totality: pauri 19",
+      "g": "ਵਿਣੁ ਨਾਵੈ ਨਾਹੀ ਕੋ ਥਾਉ",
+      "prompt": "ਵਿਣੁ ਨਾਵੈ ਨਾਹੀ ਕੋ ਥਾਉ leaves no place out, and says so. Is there a word in pauri 31, line 2, that does the same work?",
+      "parts": [
+        {
+          "md": "A test for assumed totality",
+          "h2": "Pauri 19"
+        }
+      ]
+    },
+    {
+      "s": "Limits",
+      "t": "What the word does not carry",
+      "g": "ਜੋ ਕਿਛੁ",
+      "lede": "Try each objection yourself before opening the study’s reply.",
+      "prompt": "“I must not allow the beauty of a conclusion to enlarge the scope of a word.” Think of a line where you have done that. What did the line actually say?",
+      "parts": [
+        {
+          "objections": "all",
+          "h2": "Four objections"
+        },
+        {
+          "misreads": "all"
+        },
+        {
+          "voice": "all",
+          "h2": "Who speaks, and who acts, in each passage"
+        }
+      ]
+    },
+    {
+      "s": "Present",
+      "t": "Present understanding: ਸੁ takes up what was placed",
+      "g": "ਸੁ",
+      "prompt": "",
+      "parts": [
+        {
+          "resolve": [
+            {
+              "lead": true,
+              "paras": [
+                2,
+                2
+              ],
+              "h2": "Referent and setting"
+            },
+            {
+              "md": "Present understanding",
+              "h2": "The present reading"
+            }
+          ]
+        },
+        {
+          "figure": true
+        },
+        {
+          "deps": true,
+          "h2": "How the passages lean on each other"
+        },
+        {
+          "glossary": "all"
+        },
+        {
+          "md": "First-person scribing application",
+          "h2": "As a scribe"
+        },
+        {
+          "remaining": true
+        },
+        {
+          "notes": true
+        },
+        {
+          "status": true
+        }
+      ]
+    }
+  ]
+}

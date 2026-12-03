@@ -1,0 +1,99 @@
+{
+  "question_id": "AQ-caa8f05f4a9691b827a3e20d",
+  "slug": "upjai-samavai",
+  "short": "Arising, merging, and ਕਰਿ ਕਰਿ ਦੇਖੈ",
+  "source": "Sukhmani, ashtpadi 11 (SGGS Angs 276–278), read with Jap, pauri 31",
+  "lines": ["ਹੁਕਮੇ ਉਪਜੈ ਹੁਕਮਿ ਸਮਾਵੈ ॥", "ਕਰਿ ਕਰਿ ਦੇਖੈ ਅਪਨੀ ਵਡਿਆਈ ॥"],
+  "replace": [
+    [" The whole unit was read before consulting archived hypotheses.", ""],
+    [" Full primary text follows by Ang; these are original Gurbani, not an English translation.", ""]
+  ],
+  "unused": ["Voice, grammar and alternatives", "Living glossary", "Verse dependencies", "Objections and safeguards",
+             "Comparison with archived context", "Remaining questions", "Verification and publication note"],
+  "terms": [
+    {"g": "ਹੁਕਮੇ ਉਪਜੈ", "e": "arises in Hukam", "p": 2},
+    {"g": "ਹੁਕਮਿ ਸਮਾਵੈ", "e": "merges in Hukam", "p": 2},
+    {"g": "ਅਪਨੀ ਵਡਿਆਈ", "e": "his own greatness: what is seen", "p": 3},
+    {"g": "ਸਭ ਮਹਿ ਰਹਿਆ ਸਮਾਈ", "e": "pervading all: the line that closes the stanza", "p": 3},
+    {"g": "ਕਬਹੂ", "e": "sometimes: the ashtpadi’s own word for changing times", "p": 5}
+  ],
+  "pages": [
+    {
+      "s": "Tension", "t": "Arising and merging, then making and seeing: one chain, or two statements?", "g": "ਉਪਜੈ • ਸਮਾਵੈ • ਦੇਖੈ",
+      "lede": "Three lines apart in one stanza. It is tempting to join them: at every arising and every merging, a making and a seeing. The stanza does not write that joining word.",
+      "prompt": "Before reading on: who or what arises and merges in line 3 of the stanza? Who sees in line 6? Does the stanza name either?",
+      "parts": [
+        {"lead": true, "skip": true},
+        {"md": "Primary text and boundaries", "paras": [1, 6], "skip": true},
+        {"verse": "Preceding salok", "join": "Stanza 1 continuation", "lines": [1, 14], "hl": ["ਕਰਣ", "ਕਾਰਣ", "ਹੁਕਮੇ", "ਹੁਕਮਿ", "ਉਪਜੈ", "ਸਮਾਵੈ", "ਕਰਿ", "ਦੇਖੈ", "ਸਮਾਈ"]},
+        {"md": "Primary text and boundaries", "paras": [0, 0], "notitle": true}
+      ]
+    },
+    {
+      "s": "Stanza 1", "t": "Stanza 1: who holds, and what arises and merges", "g": "ਹੁਕਮੇ ਉਪਜੈ ਹੁਕਮਿ ਸਮਾਵੈ",
+      "prompt": "ਧਾਰਿ … ਰਹਾਵੈ is something done to another. ਉਪਜੈ and ਸਮਾਵੈ are things that happen to their own subject. Can all four verbs have the same subject?",
+      "parts": [
+        {"verse": "Stanza 1 continuation", "lines": [1, 5], "hl": ["ਹੁਕਮੇ", "ਹੁਕਮਿ", "ਧਾਰਿ", "ਰਹਾਵੈ", "ਉਪਜੈ", "ਸਮਾਵੈ"]},
+        {"md": "Observation and argument", "paras": [0, 1], "h2": "From the salok into the stanza"},
+        {"grammar": [0, 1], "h2": "The study’s notes on these lines"},
+        {"deep": "hukame"}
+      ]
+    },
+    {
+      "s": "Seeing", "t": "ਕਰਿ ਕਰਿ ਦੇਖੈ ਅਪਨੀ ਵਡਿਆਈ, and the line that follows it", "g": "ਕਰਿ ਕਰਿ ਦੇਖੈ",
+      "prompt": "The stanza ends ਸਭ ਮਹਿ ਰਹਿਆ ਸਮਾਈ. Read ਕਰਿ ਕਰਿ ਦੇਖੈ once without that line and once with it. What kind of seeing does the last line rule out?",
+      "parts": [
+        {"verse": "Stanza 1 continuation", "lines": [5, 7], "hl": ["ਅਨਿਕ", "ਕਰਿ", "ਦੇਖੈ", "ਅਪਨੀ", "ਵਡਿਆਈ", "ਸਭ", "ਮਹਿ", "ਸਮਾਈ"]},
+        {"md": "Observation and argument", "paras": [2, 2], "h2": "A relation the stanza invites, and does not state"},
+        {"grammar": [2, 3, 4], "h2": "The study’s notes on these two lines"}
+      ]
+    },
+    {
+      "s": "Stanza 4", "t": "Stanza 4: making and seeing again, without the doubling", "g": "ਜੀਵੈ ਦੇਖਿ ਬਡਾਈ",
+      "prompt": "ਅਪਨੀ ਬਣਤ ਆਪਿ ਬਨਾਈ has a finished verb and no doubling, and seeing still follows. What, then, was the doubling in stanza 1 needed for?",
+      "parts": [
+        {"verse": "Stanza 1 continuation", "lines": [28, 37], "hl": ["ਖਿਨ", "ਅਪਨੀ", "ਬਣਤ", "ਆਪਿ", "ਬਨਾਈ", "ਜੀਵੈ", "ਦੇਖਿ", "ਬਡਾਈ"]},
+        {"md": "Internal controls across all eight stanzas", "paras": [0, 0], "h2": "Stanzas 2 to 4"},
+        {"deep": "vadiai"}
+      ]
+    },
+    {
+      "s": "Time-words", "t": "Stanzas 5 to 8: the ashtpadi’s own words for time", "g": "ਕਬਹੂ … ਸਦਾ",
+      "prompt": "When this ashtpadi wants to say sometimes, it says ਕਬਹੂ. When it wants to say always, it says ਸਦਾ. What follows for a line that uses neither?",
+      "parts": [
+        {"verse": "Stanza 1 continuation", "lines": [38, 47], "h": "Stanza 5", "hl": ["ਕਬਹੂ"]},
+        {"verse": "Stanza 7 continuation", "lines": [5, 14], "h": "Stanza 8", "hl": ["ਕਬਹੂ", "ਬਹੁਰਿ", "ਸਦਾ", "ਸਦ", "ਸਮਾਨਾ"]},
+        {"md": "Internal controls across all eight stanzas", "paras": [1, 1], "h2": "Variation and persistence are marked in so many words"},
+        {"grammar": [5], "h2": "The study’s note on these words"},
+        {"deep": "kabahu"}
+      ]
+    },
+    {
+      "s": "Limits", "t": "Beside Jap, pauri 31; and what neither line says", "g": "ਵੇਖੈ • ਦੇਖੈ",
+      "lede": "Try each objection yourself before opening the study’s reply.",
+      "prompt": "“If all is pervaded, how can anything merge?” Stay with the question before you open the reply. What would your own answer be?",
+      "parts": [
+        {"md": "Comparative unit", "h2": "Jap, pauri 31"},
+        {"objections": "all", "h2": "Three objections"},
+        {"misreads": "all"},
+        {"voice": "all", "h2": "Who speaks, and who acts, through the ashtpadi"},
+        {"deps": true, "h2": "How the parts lean on each other"}
+      ]
+    },
+    {
+      "s": "Present", "t": "Present understanding: what changes is in Hukam; the One makes, sees and pervades", "g": "ਸਭ ਮਹਿ ਰਹਿਆ ਸਮਾਈ",
+      "prompt": "",
+      "parts": [
+        {"resolve": [
+          {"md": "Present understanding", "h2": "The present reading"}
+        ]},
+        {"figure": true},
+        {"glossary": "all"},
+        {"md": "First-person scribing application", "h2": "As a scribe"},
+        {"remaining": true},
+        {"notes": true},
+        {"status": true}
+      ]
+    }
+  ]
+}
