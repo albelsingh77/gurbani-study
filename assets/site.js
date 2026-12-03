@@ -140,4 +140,52 @@ if(th){const gs=new Map();
   LIB.threads.forEach(t=>{if(!gs.has(t.from[0]))gs.set(t.from[0],[]);gs.get(t.from[0]).push(t)});
   th.innerHTML=LIB.questions.filter(q=>gs.has(q.id)).map(q=>{const list=gs.get(q.id);
     return `<li><details><summary><b>${qLabel(q)}</b><span>${esc(q.title)}</span><i>${list.length} open</i></summary><ul>${list.map(t=>`<li><span>${esc(t.t)}</span><a href="${pageHref(q.id,t.from[1])}">page ${t.from[1]}</a></li>`).join('')}</ul></details></li>`}).join('');}
+
+/* moving pictures: marks sweep in, drawings build up, walks play once, small drawings move while on screen.
+   Nothing here hides words: a figure below the screen only holds back its emphasis (.v-pre) until it arrives (.v-go). */
+const calm=matchMedia('(prefers-reduced-motion: reduce)').matches, canWatch='IntersectionObserver' in window;
+const arrive=canWatch&&!calm?new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;
+  arrive.unobserve(e.target);e.target.classList.remove('v-pre');e.target.classList.add('v-go');e.target.dispatchEvent(new CustomEvent('gs:arrive'))}),{threshold:.2,rootMargin:'0px 0px -8% 0px'}):null;
+const watch=el=>{if(!arrive)return;if(el.getBoundingClientRect().top>innerHeight*.92)el.classList.add('v-pre');arrive.observe(el)};
+$$('.verse').forEach(v=>{const h=$$('.hl',v);if(!h.length)return;h.forEach((x,i)=>x.style.setProperty('--i',Math.min(i,14)));watch(v)});
+$$('.sfig').forEach(fg=>{const bits=$$('svg *',fg).filter(x=>!/^(g|svg|title|desc|defs|tspan)$/.test(x.tagName));if(!bits.length)return;
+  const step=Math.min(110,2400/bits.length);bits.forEach((x,i)=>{x.classList.add('bi');x.style.animationDelay=Math.round(i*step)+'ms'});watch(fg)});
+$$('.jmap,.tally').forEach(watch);
+if(canWatch&&!calm){const live=new IntersectionObserver(es=>es.forEach(e=>e.target.classList.toggle('v-run',e.isIntersecting)),{threshold:.5});$$('.pic').forEach(x=>live.observe(x))}
+
+/* a map of a composition: a cell and its entries light each other */
+$$('.jmap').forEach(m=>{
+  const cells=$$('.jm .m',m),rows=$$('.jl li',m),of=el=>el.dataset.m.split(' ');
+  const light=ids=>{cells.forEach(c=>c.classList.toggle('lit',of(c).some(i=>ids.includes(i))));rows.forEach(r=>r.classList.toggle('lit',ids.includes(r.dataset.m)))};
+  [...cells,...rows].forEach(el=>{const on=()=>light(of(el)),off=()=>light([]);
+    el.addEventListener('mouseenter',on);el.addEventListener('mouseleave',off);el.addEventListener('focus',on);el.addEventListener('blur',off);
+    el.addEventListener('click',()=>{on();if(el.tagName==='BUTTON'){const r=rows.find(x=>of(el).includes(x.dataset.m));if(r&&r.getBoundingClientRect().bottom>innerHeight)r.scrollIntoView({block:'nearest',behavior:calm?'auto':'smooth'})}})});
+});
+
+/* a walk: one step at a time, with a caption; plays once when it comes on screen, then the reader steers */
+$$('.walk').forEach(w=>{
+  const list=$('.ws',w),steps=$$('li',list);if(!steps.length)return;
+  const lit=$$('[data-s]',w).map(el=>[el,el.dataset.s.split(' ').map(Number)]),pick=w.dataset.mode==='pick';
+  const bar=document.createElement('div');bar.className='wc';bar.setAttribute('role','group');bar.setAttribute('aria-label',pick?'Choose a reading':'Steps');
+  const chips=steps.map((li,i)=>{const b=document.createElement('button');b.type='button';b.textContent=$('b',li).textContent.replace(/[.:]$/,'');b.setAttribute('aria-pressed','false');if(/^[\u0A00-\u0A7F\s,…]+$/.test(b.textContent))b.classList.add('g');bar.appendChild(b);return b});
+  let pb=null;if(!pick&&!calm&&steps.length>1){pb=document.createElement('button');pb.type='button';pb.className='pl';pb.textContent='Play';bar.appendChild(pb)}
+  const dock=document.createElement('div');dock.className='wk';list.before(dock);dock.append(bar,list);w.classList.add('js');
+  let cur=0,timer=null;
+  const fit=()=>{steps.forEach(li=>li.hidden=false);list.style.minHeight='';const h=Math.max(...steps.map(li=>li.offsetHeight));list.style.minHeight=h+'px';steps.forEach((li,j)=>li.hidden=j!==cur)};
+  const show=i=>{cur=i;steps.forEach((li,j)=>li.hidden=j!==i);lit.forEach(([el,s])=>el.classList.toggle('on',s.includes(i)));chips.forEach((b,j)=>{b.setAttribute('aria-pressed',j===i);b.classList.remove('t')})};
+  const see=()=>{const hit=lit.find(([,s])=>s.includes(cur));if(!hit)return;const sc=hit[0].closest('.scroll');
+    if(sc){const a=hit[0].getBoundingClientRect(),b=sc.getBoundingClientRect();if(a.left<b.left||a.right>b.right)sc.scrollTo({left:Math.max(0,sc.scrollLeft+a.left-b.left-12),behavior:calm?'auto':'smooth'})}
+    const r=hit[0].getBoundingClientRect(),d=dock.getBoundingClientRect();
+    if(r.top<8||r.bottom>Math.min(innerHeight,d.top)-8)hit[0].scrollIntoView({block:'center',behavior:calm?'auto':'smooth'})};
+  const onScreen=()=>{const r=w.getBoundingClientRect();return r.bottom>140&&r.top<innerHeight-140};
+  const stop=()=>{clearTimeout(timer);timer=null;chips.forEach(b=>b.classList.remove('t'));if(pb)pb.textContent=cur>=steps.length-1?'Play again':'Play'};
+  const tick=()=>{const d=Math.max(2800,steps[cur].textContent.length*52);chips[cur].style.setProperty('--d',d+'ms');chips[cur].classList.add('t');
+    timer=setTimeout(()=>{if(cur>=steps.length-1||!onScreen()){stop();return}show(cur+1);see();tick()},d)};
+  const play=()=>{stop();if(cur>=steps.length-1)show(0);if(pb)pb.textContent='Pause';tick()};
+  chips.forEach((b,i)=>b.addEventListener('click',()=>{stop();list.setAttribute('aria-live','polite');show(i);see()}));
+  if(pb)pb.addEventListener('click',()=>timer?stop():play());
+  show(0);fit();w.classList.toggle('tall',w.offsetHeight>innerHeight*.72);
+  if('ResizeObserver' in window){let wd=w.clientWidth;new ResizeObserver(()=>{if(w.clientWidth!==wd){wd=w.clientWidth;fit()}}).observe(w)}
+  if(pb&&canWatch){const first=new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting)){first.disconnect();if(!timer&&cur===0)play()}},{threshold:Math.min(.6,innerHeight*.7/Math.max(1,w.offsetHeight))});first.observe(w)}
+});
 }

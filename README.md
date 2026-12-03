@@ -14,6 +14,7 @@ Live site: https://albelsingh77.github.io/gurbani-study/
 - `assets/lib-studies.js`: written by the builder. Adds the studies from the database to the same index.
 - `tools/build_studies.py`: the builder. Reads the question-studies database and writes the pages.
 - `studies/<slug>.json`: the page plan for one study. `studies/<slug>.<name>.html`: a Deeper study panel for it.
+- `tools/visuals.py`: the moving figures a plan can ask for (see "Pictures and movement" below). `tools/pictograms.py`: the small line drawings used by the example cards.
 
 ## Adding studies from the database
 
@@ -42,6 +43,18 @@ To see what a study contains before planning its pages:
 ```bash
 python3 tools/build_studies.py "/path/to/database.sqlite" --outline
 ```
+
+## Pictures and movement
+
+Every built study page gets two things with no work in the plan: the highlighted words in a verse are swept in when the verse comes on screen, and a study drawing is built up piece by piece. A plan can also ask for five kinds of figure. Each is a part in a page's `parts` list. With an `"h2"` the figure opens a new section; without one it joins the section before it.
+
+- `walk`: a verse read one step at a time, with a caption for each step. `{"walk": {"verse": "<evidence label>", "lines": [a, b], "by": "word" | "line", "title": "…", "steps": [{"k": "chip label", "t": "caption", "hl": ["word", …], "ln": n | [a, b], "at": [[line, wordNumber], …]}]}}`. `"mode": "readings"` makes the steps a choice of readings and does not play by itself. The lines come from the database. A word in `hl` that is not in the shown lines stops the build.
+- `align`: lines from different places set under each other in columns. `{"align": {"title": "…", "slots": [{"k": "…", "t": "…"}], "rows": [{"verse": "<label>", "line": n, "cut": [word counts where each column ends]}]}}`.
+- `map`: where something falls across Jap (the opening salok, pauris 1 to 38, the closing salok) or across an ashtpadi. `{"map": {"of": "jap", "title": "…", "sets": [{"k": "…"}], "marks": [{"at": 25 | "16-19" | "s1" | "s2", "set": 0, "g": "Gurmukhi phrase", "t": "note"}]}}`. Up to three sets, told apart by fill, ring and dot as well as by colour, and every mark is also listed in words.
+- `tally`: a count shown as one mark for each line. `{"tally": {"title": "…", "rows": [{"label": "…", "n": 5, "t": "where"}], "sum": "…"}}`.
+- `examples`: everyday comparisons, each with a small drawing from `tools/pictograms.py`. `{"examples": {"title": "…", "items": [{"pic": "<name>", "h": "…", "t": "…", "stops": "where the comparison stops fitting"}]}}`. The panel is headed "Examples" and says it was added by Claude. Every card must say where it stops fitting.
+
+All text in these figures passes the same Gurmukhi check as the Deeper study panels. The figures are complete without movement: with JavaScript off, or with "reduce motion" set on the device, everything is shown at once and nothing plays. Step captions, maps, counts and examples are Claude's additions and say so on the page.
 
 ## Adding a question by hand
 

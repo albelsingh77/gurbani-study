@@ -14,6 +14,8 @@ taken from the database as they stand; nothing is retyped.
 import argparse, hashlib, html, json, pathlib, re, sqlite3, sys
 import xml.etree.ElementTree as ET
 
+import visuals
+
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 PLANS = ROOT / "studies"
 GUR = "਀-੿‌‍"
@@ -843,6 +845,14 @@ def render_part(st, part, env, plan, inside=False):
     elif "status" in part:
         body = f'<p class="status">{esc(status_text(st))}</p>'
         return body, "raw"
+    elif any(k in part for k in visuals.KINDS):
+        kind = next(k for k in visuals.KINDS if k in part)
+        spec = part[kind]
+        made = visuals.KINDS[kind](sys.modules[__name__], st, spec, env)
+        if kind == "examples" or not spec.get("h2"):
+            return made, "raw"
+        check_gurmukhi(st, spec["h2"], env, f"{kind} heading")
+        body = f"<h2>{inline(spec['h2'])}</h2>" + made
     else:
         raise SystemExit(f"{st.slug}: unknown part {part}")
     return body, ("raw" if inside else "sec")
@@ -921,7 +931,7 @@ def render_page(st, plan, n, env):
 {main}
 
 <footer class="band gut"><div class="col">
-  <p>Gurbani from Sri Guru Granth Sahib (SGGS); each citation gives its Ang. The study text is a {esc(status_text(st)[0].lower() + status_text(st)[1:])}. Panels marked Deeper study were added by Claude and should be checked against a teeka.</p>
+  <p>Gurbani from Sri Guru Granth Sahib (SGGS); each citation gives its Ang. The study text is a {esc(status_text(st)[0].lower() + status_text(st)[1:])}. Panels marked Deeper study or Examples, and the step-by-step drawings, were added by Claude and should be checked against a teeka.</p>
 </div></footer>
 <script src="../../assets/lib.js" charset="utf-8"></script>
 <script src="../../assets/lib-studies.js" charset="utf-8"></script>

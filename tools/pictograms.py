@@ -1,0 +1,120 @@
+"""Small line drawings for the example cards, drawn by hand in a 120 x 80 box.
+
+Each entry is (what a reader who cannot see it is told, the drawing). Lines take the
+page's ink; class "a" is the saffron accent line, "f" a saffron fill, "s" a soft fill,
+"b" the paper colour (to cover what is behind), "k" an ink fill. Parts with class "an"
+move while the card is on screen; assets/site.css holds the movements, and every part
+is drawn in its finished place so the picture is whole when nothing moves.
+"""
+
+WAVE = "c10-8 20-8 30 0s20 8 30 0 20-8 30 0 20 8 30 0 20-8 30 0 20 8 30 0 20-8 30 0 20 8 30 0"
+
+PICS = {
+    "ledger": ("A page of entries with one heading over them",
+               '<rect x="32" y="8" width="56" height="66" rx="3"/>'
+               '<path class="a an an-draw" pathLength="1" stroke-width="4" d="M40 21h40"/>'
+               '<path d="M40 34h40M40 44h40M40 54h40M40 64h26"/>'),
+    "speak": ("One person speaking to another",
+              '<circle cx="26" cy="30" r="8"/><path d="M12 64c0-12 6-18 14-18s14 6 14 18"/>'
+              '<circle cx="94" cy="30" r="8"/><path d="M80 64c0-12 6-18 14-18s14 6 14 18"/>'
+              '<path class="a an an-march" stroke-dasharray="5 7" d="M40 30h32"/><path class="a" d="M70 24l7 6-7 6"/>'),
+    "door": ("A door standing open",
+             '<path d="M24 74h72"/><rect class="s" x="38" y="12" width="44" height="62" stroke="none"/><path d="M36 74V10h48v64"/>'
+             '<g class="an an-swing"><path class="b" d="M38 12l28 8v50l-28 4z"/><circle class="k" cx="60" cy="46" r="2"/></g>'),
+    "well": ("A well, with its bucket going down and coming up",
+             '<path class="a" d="M24 74h72"/><path d="M40 74V50h40v24"/><path d="M44 50V18M76 50V18M40 18h40"/>'
+             '<path class="an an-rope" d="M60 18v14"/><g class="an an-bucket"><path class="b" d="M54 32h12l-2 10h-8z"/></g>'),
+    "ruled": ("A ruled line with letters written along it",
+              '<rect x="14" y="14" width="92" height="54" rx="3"/><path class="a" stroke-width="2.5" d="M22 34h76"/>'
+              '<path class="an an-seq" style="--i:0" d="M30 34v14M26 48h8"/>'
+              '<path class="an an-seq" style="--i:1" d="M44 34v8c0 6 8 6 8 0v-8"/>'
+              '<path class="an an-seq" style="--i:2" d="M62 34v14M62 41h8v7"/>'
+              '<path class="an an-seq" style="--i:3" d="M82 34c8 2 8 12 0 14"/>'),
+    "sail": ("A boat whose sail fills with the wind",
+             '<path d="M34 60h52l-8 12H42z"/><path d="M60 60V14"/>'
+             '<path class="a an an-puff" d="M61 16c16 8 22 22 22 38H61z"/>'
+             '<path class="an an-march" stroke-dasharray="6 6" d="M8 22h30M4 36h26M10 50h18"/>'),
+    "bag": ("A bag and the three things put in it",
+            '<path d="M34 28h52l6 44H28z"/><path d="M48 28c0-14 24-14 24 0"/>'
+            '<circle class="f an an-seq" style="--i:0" cx="48" cy="50" r="5"/>'
+            '<circle class="f an an-seq" style="--i:1" cx="62" cy="57" r="5"/>'
+            '<circle class="f an an-seq" style="--i:2" cx="74" cy="48" r="5"/>'),
+    "sprout": ("A seed in the ground and the plant growing from it",
+               '<path d="M14 58h92"/><ellipse class="k" cx="60" cy="66" rx="5" ry="3.5"/>'
+               '<path class="a an an-draw" pathLength="1" d="M60 62V24"/>'
+               '<path class="a an an-leaf" style="transform-origin:100% 100%" d="M60 42c-12 0-16-8-16-14 10 0 16 6 16 14z"/>'
+               '<path class="a an an-leaf" style="--i:1;transform-origin:0 100%" d="M60 32c12 0 16-8 16-14-10 0-16 6-16 14z"/>'),
+    "lamp": ("A lamp and the circle of light around it",
+             '<circle class="s an an-pulse" cx="60" cy="40" r="30" stroke="none"/>'
+             '<path class="b" d="M40 54h40c0 8-8 14-20 14s-20-6-20-14z"/>'
+             '<path class="f an an-flick" style="transform-origin:50% 100%" d="M60 50c-5-6-2-12 0-18 2 6 5 12 0 18z"/>'),
+    "potter": ("A potter at the wheel, with finished pots beside it",
+               '<ellipse cx="38" cy="64" rx="24" ry="6"/><path class="an an-march" stroke-dasharray="5 7" d="M16 66a22 5 0 0 0 44 0"/>'
+               '<path class="b" d="M28 60c-6-10 2-16 4-22h12c2 6 10 12 4 22z"/>'
+               '<path class="a an an-seq" style="--i:0" d="M76 70c-4-7 1-11 3-15h8c2 4 7 8 3 15z"/>'
+               '<path class="a an an-seq" style="--i:1" d="M96 70c-4-7 1-11 3-15h8c2 4 7 8 3 15z"/>'
+               '<path class="a an an-seq" style="--i:2" d="M86 48c-4-7 1-11 3-15h8c2 4 7 8 3 15z"/>'),
+    "doors": ("A row of five doors",
+              '<path d="M6 66h108"/>' + "".join(
+                  f'<rect class="s an an-seq" style="--i:{i}" x="{12 + 21 * i}" y="30" width="14" height="36"/>' for i in range(5))),
+    "pot": ("A cooked pot with steam rising, and a spoon",
+            '<path d="M32 42h56v16c0 8-8 14-28 14s-28-6-28-14z"/><path d="M26 42h68"/>'
+            '<path class="a an an-rise" d="M48 34c-4-5 4-7 0-12"/><path class="a an an-rise" style="--i:1" d="M60 34c-4-5 4-7 0-12"/>'
+            '<path class="a an an-rise" style="--i:2" d="M72 34c-4-5 4-7 0-12"/>'
+            '<path d="M106 12L94 36"/><ellipse class="b" cx="92" cy="40" rx="4" ry="5" transform="rotate(27 92 40)"/>'),
+    "refrain": ("Four verses, each closed by the same short line",
+                '<path d="M14 12h36M14 20h28M68 12h30M68 20h38M14 46h40M14 54h24M68 46h26M68 54h36"/>'
+                '<path class="a an an-seq" stroke-width="3.5" style="--i:0" d="M14 30h30"/>'
+                '<path class="a an an-seq" stroke-width="3.5" style="--i:1" d="M68 30h30"/>'
+                '<path class="a an an-seq" stroke-width="3.5" style="--i:2" d="M14 64h30"/>'
+                '<path class="a an an-seq" stroke-width="3.5" style="--i:3" d="M68 64h30"/>'),
+    "letters": ("Three letters all sent to the same one",
+                "".join(f'<rect x="10" y="{y}" width="26" height="16" rx="2"/><path d="M10 {y + 1}l13 8 13-8"/>' for y in (8, 32, 56)) +
+                '<path class="a an an-march" stroke-dasharray="5 7" d="M40 16l50 20M40 40h50M40 64l50-20"/>'
+                '<circle class="f" cx="102" cy="40" r="8"/>'),
+    "sun": ("The sun, with clouds passing in front of it",
+            '<circle class="f" cx="60" cy="38" r="14"/>'
+            '<path class="a" d="M60 12v6M60 58v6M34 38h6M80 38h6M42 20l4 4M74 52l4 4M78 20l-4 4M46 52l-4 4"/>'
+            '<path class="b an an-drift" d="M22 62c-8 0-8-11 0-11 1-8 14-8 15 0 8 0 8 11 0 11z"/>'
+            '<path class="b an an-drift" style="--i:1" d="M80 32c-7 0-7-10 0-10 1-7 13-7 14 0 7 0 7 10 0 10z"/>'),
+    "branch": ("One stem dividing into three branches",
+               '<path d="M60 74V52"/><circle class="k" cx="60" cy="74" r="3"/>'
+               '<path class="a an an-seq" style="--i:0" d="M60 52C60 40 30 42 26 28"/>'
+               '<path class="a an an-seq" style="--i:1" d="M60 52V26"/>'
+               '<path class="a an an-seq" style="--i:2" d="M60 52c0-12 30-10 34-24"/>'
+               '<rect class="s" x="14" y="10" width="24" height="16" rx="3"/><rect class="s" x="48" y="8" width="24" height="16" rx="3"/>'
+               '<rect class="s" x="82" y="10" width="24" height="16" rx="3"/>'),
+    "bricks": ("A wall going up, one brick at a time",
+               '<path d="M12 72h96"/><rect x="22" y="58" width="24" height="12"/><rect x="48" y="58" width="24" height="12"/>'
+               '<rect x="74" y="58" width="24" height="12"/><rect x="35" y="44" width="24" height="12"/><rect x="61" y="44" width="24" height="12"/>'
+               '<rect class="s an an-drop" x="48" y="30" width="24" height="12"/>'),
+    "scale": ("A written page beside a pair of scales",
+              '<rect x="10" y="22" width="34" height="44" rx="2"/><path class="a an an-draw" pathLength="1" d="M16 32h22M16 40h22M16 48h14"/>'
+              '<path d="M84 70V28M70 70h28"/>'
+              '<g class="an an-tilt" style="transform-origin:50% 0"><path d="M62 28h44"/><path class="b" d="M62 28l-7 16h14zM106 28l-7 16h14z"/></g>'),
+    "root": ("One root with three different shoots",
+             '<path d="M10 52h100"/><path class="a" d="M60 52v22M60 60c-8 2-14 6-18 12M60 60c8 2 14 6 18 12"/>'
+             '<path d="M60 52C60 40 40 40 36 30M60 52V24M60 52c0-12 20-12 24-22"/>'
+             '<circle class="s an an-seq" style="--i:0" cx="36" cy="22" r="7"/>'
+             '<rect class="s an an-seq" style="--i:1" x="53" y="8" width="14" height="14" rx="2"/>'
+             '<path class="s an an-seq" style="--i:2" d="M84 12l8 16H76z"/>'),
+    "stores": ("Sacks in a store, and a ladle serving from them",
+               '<path d="M14 72h92"/>'
+               '<path d="M22 72c-6-14-4-26 4-30h12c8 4 10 16 4 30z"/><path d="M26 42c2-4 10-4 12 0"/>'
+               '<path d="M52 72c-6-14-4-26 4-30h12c8 4 10 16 4 30z"/><path d="M56 42c2-4 10-4 12 0"/>'
+               '<g class="an an-bob"><path class="a" d="M104 18L92 44"/><path class="f" d="M82 44h18c0 6-4 10-9 10s-9-4-9-10z"/></g>'),
+    "beads": ("Different beads on one thread",
+              '<path class="a an an-march" stroke-dasharray="5 7" d="M6 40h108"/>'
+              '<circle class="b" cx="24" cy="40" r="9"/><rect class="b" x="43" y="31" width="18" height="18" rx="2"/>'
+              '<path class="b" d="M82 28l11 12-11 12-11-12z"/><circle class="b" cx="106" cy="40" r="7"/>'),
+    "wave": ("A drop of water falling into water",
+             f'<path class="a an an-wave" d="M-20 56{WAVE}"/><path class="a an an-wave" style="--i:1" d="M-50 68{WAVE}"/>'
+             '<path class="f an an-fall" d="M60 12c-5 8-7 11-7 15a7 7 0 0 0 14 0c0-4-2-7-7-15z"/>'),
+    "watch": ("The sea moving, and an eye above it",
+              '<path d="M36 26c14-14 34-14 48 0-14 14-34 14-48 0z"/><circle class="k an an-look" cx="60" cy="26" r="5"/>'
+              f'<path class="a an an-wave" d="M-20 58{WAVE}"/><path class="a an an-wave" style="--i:1" d="M-50 70{WAVE}"/>'),
+    "clock": ("A clock face with no fixed hands",
+              '<circle cx="60" cy="40" r="28"/><path d="M60 15v5M60 60v5M35 40h5M80 40h5M42 22l3 3M75 55l3 3M78 22l-3 3M45 55l-3 3"/>'
+              '<circle class="k" cx="60" cy="40" r="2.5"/>'
+              '<path class="a an an-spin" style="transform-origin:50% 100%" stroke-dasharray="3 5" d="M60 40V20"/>'),
+}

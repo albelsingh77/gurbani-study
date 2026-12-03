@@ -1,104 +1,549 @@
 {
-  "question_id": "AQ-83c64941b249a1c78c4d9dbd",
-  "slug": "eka-vaar",
-  "short": "Placed once, still making and seeing",
-  "source": "Jap, pauri 31, read with pauris 2, 27, 30 and 37",
-  "lines": ["ਜੋ ਕਿਛੁ ਪਾਇਆ ਸੁ ਏਕਾ ਵਾਰ ॥", "ਕਰਿ ਕਰਿ ਵੇਖੈ ਸਿਰਜਣਹਾਰੁ ॥"],
-  "unused": ["Primary text", "Grammar and alternatives", "Living glossary and illustrations", "Voice, agent, movement",
-             "Objections and safeguards", "Comparison with the archived study", "Remaining questions"],
-  "checked_lines": [
-    {"text": "ਕਵਣੁ ਸੁ ਵੇਲਾ ਵਖਤੁ ਕਵਣੁ ਕਵਣ ਥਿਤਿ ਕਵਣੁ ਵਾਰੁ ॥", "ang": 4, "checked": "SGGS Ang 4, 2026-12-03"},
-    {"text": "ਥਿਤਿ ਵਾਰੁ ਨਾ ਜੋਗੀ ਜਾਣੈ ਰੁਤਿ ਮਾਹੁ ਨਾ ਕੋਈ ॥", "ang": 4, "checked": "SGGS Ang 4, 2026-12-03"},
-    {"text": "ਜਾ ਕਰਤਾ ਸਿਰਠੀ ਕਉ ਸਾਜੇ ਆਪੇ ਜਾਣੈ ਸੋਈ ॥", "ang": 4, "checked": "SGGS Ang 4, 2026-12-03"},
-    {"text": "ਰਾਤੀ ਰੁਤੀ ਥਿਤੀ ਵਾਰ ॥", "ang": 7, "checked": "SGGS Ang 7, 2026-12-03"},
-    {"text": "ਜਿਨ ਕਉ ਨਦਰਿ ਕਰਮੁ ਤਿਨ ਕਾਰ ॥", "ang": 8, "checked": "SGGS Ang 8, 2026-12-03"}
-  ],
-  "terms": [
-    {"g": "ਏਕਾ ਵਾਰ", "e": "once: said of the placing in pauri 31", "p": 2},
-    {"g": "ਪਾਇਆ", "e": "placed, put, provided: a completed act", "p": 2},
-    {"g": "ਕਰਿ ਕਰਿ ਵੇਖੈ", "e": "having made and made, sees", "p": 3},
-    {"g": "ਸਾਚੀ ਕਾਰ", "e": "the true work of the True One", "p": 3},
-    {"g": "ਕਰਸੀ", "e": "will do: the future kept in pauri 27", "p": 4}
-  ],
-  "pages": [
+ "question_id": "AQ-83c64941b249a1c78c4d9dbd",
+ "slug": "eka-vaar",
+ "short": "Placed once, still making and seeing",
+ "source": "Jap, pauri 31, read with pauris 2, 27, 30 and 37",
+ "lines": [
+  "ਜੋ ਕਿਛੁ ਪਾਇਆ ਸੁ ਏਕਾ ਵਾਰ ॥",
+  "ਕਰਿ ਕਰਿ ਵੇਖੈ ਸਿਰਜਣਹਾਰੁ ॥"
+ ],
+ "unused": [
+  "Primary text",
+  "Grammar and alternatives",
+  "Living glossary and illustrations",
+  "Voice, agent, movement",
+  "Objections and safeguards",
+  "Comparison with the archived study",
+  "Remaining questions"
+ ],
+ "checked_lines": [
+  {
+   "text": "ਕਵਣੁ ਸੁ ਵੇਲਾ ਵਖਤੁ ਕਵਣੁ ਕਵਣ ਥਿਤਿ ਕਵਣੁ ਵਾਰੁ ॥",
+   "ang": 4,
+   "checked": "SGGS Ang 4, 2026-12-03"
+  },
+  {
+   "text": "ਥਿਤਿ ਵਾਰੁ ਨਾ ਜੋਗੀ ਜਾਣੈ ਰੁਤਿ ਮਾਹੁ ਨਾ ਕੋਈ ॥",
+   "ang": 4,
+   "checked": "SGGS Ang 4, 2026-12-03"
+  },
+  {
+   "text": "ਜਾ ਕਰਤਾ ਸਿਰਠੀ ਕਉ ਸਾਜੇ ਆਪੇ ਜਾਣੈ ਸੋਈ ॥",
+   "ang": 4,
+   "checked": "SGGS Ang 4, 2026-12-03"
+  },
+  {
+   "text": "ਰਾਤੀ ਰੁਤੀ ਥਿਤੀ ਵਾਰ ॥",
+   "ang": 7,
+   "checked": "SGGS Ang 7, 2026-12-03"
+  },
+  {
+   "text": "ਜਿਨ ਕਉ ਨਦਰਿ ਕਰਮੁ ਤਿਨ ਕਾਰ ॥",
+   "ang": 8,
+   "checked": "SGGS Ang 8, 2026-12-03"
+  }
+ ],
+ "terms": [
+  {
+   "g": "ਏਕਾ ਵਾਰ",
+   "e": "once: said of the placing in pauri 31",
+   "p": 2
+  },
+  {
+   "g": "ਪਾਇਆ",
+   "e": "placed, put, provided: a completed act",
+   "p": 2
+  },
+  {
+   "g": "ਕਰਿ ਕਰਿ ਵੇਖੈ",
+   "e": "having made and made, sees",
+   "p": 3
+  },
+  {
+   "g": "ਸਾਚੀ ਕਾਰ",
+   "e": "the true work of the True One",
+   "p": 3
+  },
+  {
+   "g": "ਕਰਸੀ",
+   "e": "will do: the future kept in pauri 27",
+   "p": 4
+  }
+ ],
+ "pages": [
+  {
+   "s": "Tension",
+   "t": "Line 2 says once; line 3 says making and seeing",
+   "g": "ਏਕਾ ਵਾਰ",
+   "lede": "Two neighbouring lines of pauri 31. One has a finished act and the word for once. The next has a doubled verb of making and a present verb of seeing.",
+   "prompt": "Before reading on: what exactly is said to have happened once? Name the verb the word ਏਕਾ ਵਾਰ belongs to, and what that verb is said of.",
+   "parts": [
     {
-      "s": "Tension", "t": "Line 2 says once; line 3 says making and seeing", "g": "ਏਕਾ ਵਾਰ",
-      "lede": "Two neighbouring lines of pauri 31. One has a finished act and the word for once. The next has a doubled verb of making and a present verb of seeing.",
-      "prompt": "Before reading on: what exactly is said to have happened once? Name the verb the word ਏਕਾ ਵਾਰ belongs to, and what that verb is said of.",
-      "parts": [
-        {"verse": "Pauri 31", "hl": ["ਪਾਇਆ", "ਏਕਾ", "ਵਾਰ", "ਕਰਿ", "ਵੇਖੈ", "ਕਾਰ"]},
-        {"md": "Question and method", "notitle": true, "since": "The primary unit is Jap pauri 31.", "until": "as anchor."}
-      ]
+     "verse": "Pauri 31",
+     "hl": [
+      "ਪਾਇਆ",
+      "ਏਕਾ",
+      "ਵਾਰ",
+      "ਕਰਿ",
+      "ਵੇਖੈ",
+      "ਕਾਰ"
+     ]
     },
     {
-      "s": "Once", "t": "What is said to happen once", "g": "ਜੋ ਕਿਛੁ … ਸੁ",
-      "prompt": "The study calls sufficient provision “a plausible inference, not a lexical substitution for once”. Put the difference in your own words.",
-      "parts": [
-        {"verse": "Pauri 31", "lines": [1, 2], "hl": ["ਭੰਡਾਰ", "ਜੋ", "ਕਿਛੁ", "ਪਾਇਆ", "ਸੁ", "ਏਕਾ", "ਵਾਰ"]},
-        {"md": "Observation: what is said to happen once?", "paras": [0, 0], "h2": "The placing, and its scope"},
-        {"grammar": [0, 1, 2], "h2": "Readings kept open in line 2"},
-        {"deep": "vaar"}
-      ]
-    },
-    {
-      "s": "Making, seeing", "t": "The next two lines: making, seeing, and a work called true", "g": "ਕਰਿ ਕਰਿ ਵੇਖੈ",
-      "prompt": "ਵੇਖੈ is in the present, and its doer is named in the same line. What does line 3 tell you that line 2 did not?",
-      "parts": [
-        {"verse": "Pauri 31", "lines": [3, 6], "hl": ["ਕਰਿ", "ਵੇਖੈ", "ਸਿਰਜਣਹਾਰੁ", "ਸਾਚੀ", "ਕਾਰ", "ਏਕੋ", "ਵੇਸੁ"]},
-        {"md": "Observation: what is said to happen once?", "paras": [1, 1], "h2": "A different predicate"},
-        {"grammar": [3, 4], "h2": "Readings kept open in lines 3 and 4"},
-        {"md": "Immediate context", "h2": "The pauri before: ਭੰਡਾਰੀ, ਚਲਾਵੈ, ਵੇਖੈ"}
-      ]
-    },
-    {
-      "s": "Pauri 27", "t": "Pauri 27: holding, bringing forth, seeing, and ਕਰਸੀ", "g": "ਕਰਸੀ",
-      "lede": "The study read all twenty-two lines of the pauri. The lines it leans on are shown here.",
-      "prompt": "ਕਰਸੀ is a future. If everything had been done at one placing, what would be left for that word to say?",
-      "parts": [
-        {"md": "Wider comparison", "paras": [0, 0], "skip": true},
-        {"verse": "Pauri 27", "lines": [1, 1], "hl": ["ਸਰਬ", "ਸਮਾਲੇ"]},
-        {"verse": "Pauri 27", "lines": [14, 14], "hl": ["ਕਰਿ", "ਰਖੇ", "ਧਾਰੇ"]},
-        {"verse": "Pauri 27", "lines": [17, 22], "hl": ["ਹੋਸੀ", "ਕਰਿ", "ਉਪਾਈ", "ਵੇਖੈ", "ਕੀਤਾ", "ਆਪਣਾ", "ਕਰਸੀ", "ਰਹਣੁ", "ਰਜਾਈ"]},
-        {"md": "Wider comparison", "paras": [1, 1], "h2": "Three settings for ਕਰਿ ਕਰਿ, and one future"}
-      ]
-    },
-    {
-      "s": "Pauris 37, 2", "t": "Pauri 37 and pauri 2: work that follows Hukam", "g": "ਜਿਵ ਜਿਵ ਹੁਕਮੁ",
-      "prompt": "ਜਿਵ ਜਿਵ ਹੁਕਮੁ ਤਿਵੈ ਤਿਵ ਕਾਰ has no verb and no word for time. What does it relate to what?",
-      "parts": [
-        {"md": "Pauri 37", "paras": [0, 0], "skip": true},
-        {"verse": "Pauri 37", "lines": [11, 18], "h2": "Pauri 37", "hl": ["ਕਰਿ", "ਵੇਖੈ", "ਹੁਕਮੁ", "ਕਾਰ", "ਵਿਗਸੈ"]},
-        {"md": "Pauri 37", "paras": [1, 1], "notitle": true},
-        {"grammar": [5], "h2": "The study’s note on this line"},
-        {"md": "Pauri 2,", "h2": "Pauri 2"},
-        {"deep": "kaar"}
-      ]
-    },
-    {
-      "s": "Limits", "t": "What the word once does not prove", "g": "ਰਹਣੁ ਰਜਾਈ",
-      "prompt": "“Everything was finished, so the Creator is absent now.” Which words of pauris 27, 30, 31 and 37 would you point to in reply?",
-      "parts": [
-        {"objections": "all", "h2": "Four objections, with the study’s replies"},
-        {"misreads": "all"},
-        {"voice": "all", "h2": "Who speaks, and who acts"},
-        {"deps": true, "h2": "How the passages lean on each other"}
-      ]
-    },
-    {
-      "s": "Present", "t": "Present understanding: a placing once given, a relation that goes on", "g": "ਸਾਚੀ ਕਾਰ",
-      "prompt": "",
-      "parts": [
-        {"resolve": [
-          {"md": "Present understanding", "h2": "The present reading"}
-        ]},
-        {"figure": true},
-        {"glossary": "all"},
-        {"md": "As a scribe"},
-        {"remaining": true},
-        {"kids": true},
-        {"notes": true},
-        {"status": true}
-      ]
+     "md": "Question and method",
+     "notitle": true,
+     "since": "The primary unit is Jap pauri 31.",
+     "until": "as anchor."
     }
-  ]
+   ]
+  },
+  {
+   "s": "Once",
+   "t": "What is said to happen once",
+   "g": "ਜੋ ਕਿਛੁ … ਸੁ",
+   "prompt": "The study calls sufficient provision “a plausible inference, not a lexical substitution for once”. Put the difference in your own words.",
+   "parts": [
+    {
+     "walk": {
+      "verse": "Pauri 31",
+      "lines": [
+       1,
+       2
+      ],
+      "title": "Lines 1 and 2, in the order they are written",
+      "steps": [
+       {
+        "k": "The setting",
+        "hl": [
+         "ਆਸਣੁ",
+         "ਲੋਇ",
+         "ਭੰਡਾਰ"
+        ],
+        "t": "Line 1 has no verb. It sets a scene: a seat, world after world, stores."
+       },
+       {
+        "k": "ਜੋ ਕਿਛੁ",
+        "hl": [
+         "ਜੋ",
+         "ਕਿਛੁ"
+        ],
+        "t": "Whatever. An open phrase. It takes in whatever the next word is true of, and no more."
+       },
+       {
+        "k": "ਪਾਇਆ",
+        "hl": [
+         "ਪਾਇਆ"
+        ],
+        "t": "Placed, put, provided. A finished act. The clause does not name who did it."
+       },
+       {
+        "k": "ਸੁ",
+        "hl": [
+         "ਸੁ"
+        ],
+        "t": "That. It takes up “whatever was placed” again, so that something can be said of it."
+       },
+       {
+        "k": "ਏਕਾ ਵਾਰ",
+        "hl": [
+         "ਏਕਾ",
+         "ਵਾਰ"
+        ],
+        "t": "Once. This is said of the placing. The line gives no date and no length of time, and it does not say that everything was done then."
+       }
+      ]
+     }
+    },
+    {
+     "md": "Observation: what is said to happen once?",
+     "paras": [
+      0,
+      0
+     ],
+     "h2": "The placing, and its scope"
+    },
+    {
+     "grammar": [
+      0,
+      1,
+      2
+     ],
+     "h2": "Readings kept open in line 2"
+    },
+    {
+     "deep": "vaar"
+    }
+   ]
+  },
+  {
+   "s": "Making, seeing",
+   "t": "The next two lines: making, seeing, and a work called true",
+   "g": "ਕਰਿ ਕਰਿ ਵੇਖੈ",
+   "prompt": "ਵੇਖੈ is in the present, and its doer is named in the same line. What does line 3 tell you that line 2 did not?",
+   "parts": [
+    {
+     "walk": {
+      "verse": "Pauri 31",
+      "lines": [
+       3,
+       6
+      ],
+      "title": "Lines 3 to 6, a step at a time",
+      "steps": [
+       {
+        "k": "ਕਰਿ ਕਰਿ",
+        "ln": 3,
+        "hl": [
+         "ਕਰਿ"
+        ],
+        "t": "Making, making. A doubled form that leans on the verb after it. It cannot stand as a sentence alone."
+       },
+       {
+        "k": "ਵੇਖੈ",
+        "ln": 3,
+        "hl": [
+         "ਵੇਖੈ"
+        ],
+        "t": "Sees. The one full verb of the line, and it is not in the past."
+       },
+       {
+        "k": "ਸਿਰਜਣਹਾਰੁ",
+        "ln": 3,
+        "hl": [
+         "ਸਿਰਜਣਹਾਰੁ"
+        ],
+        "t": "The Creator. Line 3 names its doer. Line 2 did not."
+       },
+       {
+        "k": "ਸਾਚੀ ਕਾਰ",
+        "ln": 4,
+        "hl": [
+         "ਸਚੇ",
+         "ਸਾਚੀ",
+         "ਕਾਰ"
+        ],
+        "t": "The true work of the True One. No verb, and no word for time. The line says whose the work is and what it is like."
+       },
+       {
+        "k": "ਏਕੋ ਵੇਸੁ",
+        "ln": [
+         5,
+         6
+        ],
+        "hl": [
+         "ਆਦੇਸੁ",
+         "ਤਿਸੈ",
+         "ਏਕੋ",
+         "ਵੇਸੁ"
+        ],
+        "t": "The pauri closes by bowing to that One, of one guise age after age. The sameness is said of the One."
+       }
+      ]
+     }
+    },
+    {
+     "md": "Observation: what is said to happen once?",
+     "paras": [
+      1,
+      1
+     ],
+     "h2": "A different predicate"
+    },
+    {
+     "grammar": [
+      3,
+      4
+     ],
+     "h2": "Readings kept open in lines 3 and 4"
+    },
+    {
+     "md": "Immediate context",
+     "h2": "The pauri before: ਭੰਡਾਰੀ, ਚਲਾਵੈ, ਵੇਖੈ"
+    }
+   ]
+  },
+  {
+   "s": "Pauri 27",
+   "t": "Pauri 27: holding, bringing forth, seeing, and ਕਰਸੀ",
+   "g": "ਕਰਸੀ",
+   "lede": "The study read all twenty-two lines of the pauri. The lines it leans on are shown here.",
+   "prompt": "ਕਰਸੀ is a future. If everything had been done at one placing, what would be left for that word to say?",
+   "parts": [
+    {
+     "md": "Wider comparison",
+     "paras": [
+      0,
+      0
+     ],
+     "skip": true
+    },
+    {
+     "verse": "Pauri 27",
+     "lines": [
+      1,
+      1
+     ],
+     "hl": [
+      "ਸਰਬ",
+      "ਸਮਾਲੇ"
+     ]
+    },
+    {
+     "verse": "Pauri 27",
+     "lines": [
+      14,
+      14
+     ],
+     "hl": [
+      "ਕਰਿ",
+      "ਰਖੇ",
+      "ਧਾਰੇ"
+     ]
+    },
+    {
+     "verse": "Pauri 27",
+     "lines": [
+      17,
+      22
+     ],
+     "hl": [
+      "ਹੋਸੀ",
+      "ਕਰਿ",
+      "ਉਪਾਈ",
+      "ਵੇਖੈ",
+      "ਕੀਤਾ",
+      "ਆਪਣਾ",
+      "ਕਰਸੀ",
+      "ਰਹਣੁ",
+      "ਰਜਾਈ"
+     ]
+    },
+    {
+     "md": "Wider comparison",
+     "paras": [
+      1,
+      1
+     ],
+     "h2": "Three settings for ਕਰਿ ਕਰਿ, and one future"
+    }
+   ]
+  },
+  {
+   "s": "Pauris 37, 2",
+   "t": "Pauri 37 and pauri 2: work that follows Hukam",
+   "g": "ਜਿਵ ਜਿਵ ਹੁਕਮੁ",
+   "prompt": "ਜਿਵ ਜਿਵ ਹੁਕਮੁ ਤਿਵੈ ਤਿਵ ਕਾਰ has no verb and no word for time. What does it relate to what?",
+   "parts": [
+    {
+     "md": "Pauri 37",
+     "paras": [
+      0,
+      0
+     ],
+     "skip": true
+    },
+    {
+     "verse": "Pauri 37",
+     "lines": [
+      11,
+      18
+     ],
+     "h2": "Pauri 37",
+     "hl": [
+      "ਕਰਿ",
+      "ਵੇਖੈ",
+      "ਹੁਕਮੁ",
+      "ਕਾਰ",
+      "ਵਿਗਸੈ"
+     ]
+    },
+    {
+     "md": "Pauri 37",
+     "paras": [
+      1,
+      1
+     ],
+     "notitle": true
+    },
+    {
+     "grammar": [
+      5
+     ],
+     "h2": "The study’s note on this line"
+    },
+    {
+     "md": "Pauri 2,",
+     "h2": "Pauri 2"
+    },
+    {
+     "deep": "kaar"
+    },
+    {
+     "map": {
+      "h2": "Where Jap says ਵਾਰ, and where it says ਕਾਰ",
+      "title": "Jap, pauri by pauri",
+      "intro": "Each square is one pauri. Pauris 16 to 19 and pauri 31 carry both words: “once” stands beside “work” twice in Jap.",
+      "sets": [
+       {
+        "k": "ਵਾਰ, counting times"
+       },
+       {
+        "k": "ਕਾਰ, work"
+       },
+       {
+        "k": "ਵਾਰ, a day of the week"
+       }
+      ],
+      "marks": [
+       {
+        "at": 1,
+        "set": 0,
+        "g": "ਲਖ ਵਾਰ",
+        "t": "a hundred thousand times: a person’s effort, counted"
+       },
+       {
+        "at": "16-19",
+        "set": 0,
+        "g": "ਏਕ ਵਾਰ",
+        "t": "not even once: what the speaker cannot offer"
+       },
+       {
+        "at": 31,
+        "set": 0,
+        "g": "ਏਕਾ ਵਾਰ",
+        "t": "once: the placing"
+       },
+       {
+        "at": "16-19",
+        "set": 1,
+        "g": "ਸਾਈ ਭਲੀ ਕਾਰ",
+        "t": "the good work is what pleases the One"
+       },
+       {
+        "at": 29,
+        "set": 1,
+        "g": "ਦੁਇ ਕਾਰ ਚਲਾਵਹਿ",
+        "t": "joining and parting, the two that keep the work running"
+       },
+       {
+        "at": 31,
+        "set": 1,
+        "g": "ਸਚੇ ਕੀ ਸਾਚੀ ਕਾਰ",
+        "t": "the true work of the True One"
+       },
+       {
+        "at": 37,
+        "set": 1,
+        "g": "ਜਿਵ ਜਿਵ ਹੁਕਮੁ ਤਿਵੈ ਤਿਵ ਕਾਰ",
+        "t": "as the Hukam, so the work"
+       },
+       {
+        "at": 38,
+        "set": 1,
+        "g": "ਤਿਨ ਕਾਰ",
+        "t": "the work of those on whom the glance rests"
+       },
+       {
+        "at": 21,
+        "set": 2,
+        "g": "ਕਵਣੁ ਵਾਰੁ",
+        "t": "which day of the week? The pauri answers that nobody knows"
+       },
+       {
+        "at": 34,
+        "set": 2,
+        "g": "ਥਿਤੀ ਵਾਰ",
+        "t": "dates and days of the week"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "s": "Limits",
+   "t": "What the word once does not prove",
+   "g": "ਰਹਣੁ ਰਜਾਈ",
+   "prompt": "“Everything was finished, so the Creator is absent now.” Which words of pauris 27, 30, 31 and 37 would you point to in reply?",
+   "parts": [
+    {
+     "objections": "all",
+     "h2": "Four objections, with the study’s replies"
+    },
+    {
+     "misreads": "all"
+    },
+    {
+     "voice": "all",
+     "h2": "Who speaks, and who acts"
+    },
+    {
+     "deps": true,
+     "h2": "How the passages lean on each other"
+    }
+   ]
+  },
+  {
+   "s": "Present",
+   "t": "Present understanding: a placing once given, a relation that goes on",
+   "g": "ਸਾਚੀ ਕਾਰ",
+   "prompt": "",
+   "parts": [
+    {
+     "resolve": [
+      {
+       "md": "Present understanding",
+       "h2": "The present reading"
+      }
+     ]
+    },
+    {
+     "figure": true
+    },
+    {
+     "examples": {
+      "title": "Three everyday pictures of “once” beside “still”",
+      "items": [
+       {
+        "pic": "well",
+        "h": "A well dug once",
+        "t": "A well is dug once, and water is drawn from it every day. “Once” belongs to the digging. It says nothing about the drawing. In line 2, ਏਕਾ ਵਾਰ belongs to ਪਾਇਆ, the placing. Line 3 has other verbs, and neither of them is said to be once.",
+        "stops": "A well has a date, its digger goes home, and it can run dry. Line 2 gives no date. Line 3 names the Creator as the one who sees. Prof. Sahib Singh’s teeka adds that these stores do not run out."
+       },
+       {
+        "pic": "ruled",
+        "h": "A line ruled once, letters written along it",
+        "t": "This picture is the study’s own. A scribe rules a guiding line once, and it stays meaningful through every letter written along it. The ruling is not done again for each letter, and the writing has not stopped because the ruling is finished.",
+        "stops": "The study says so itself: a human scribe is limited, and the picture cannot say what the stores hold. It shows how “once” and “still going on” can sit together, and nothing more."
+       },
+       {
+        "pic": "sail",
+        "h": "As the wind, so the sail",
+        "t": "“As the wind, so the sail” ties one thing to another and has no clock in it. You cannot ask of that sentence when, or how often. Pauri 37 has a line of the same shape: ਜਿਵ ਜਿਵ ਹੁਕਮੁ ਤਿਵੈ ਤਿਵ ਕਾਰ, as the Hukam, so the work. The work is tied to Hukam and not to a time.",
+        "stops": "Wind is one force among others, and a sailor can set the sail against it. Pauri 2 says there is nothing outside Hukam."
+       }
+      ]
+     }
+    },
+    {
+     "glossary": "all"
+    },
+    {
+     "md": "As a scribe"
+    },
+    {
+     "remaining": true
+    },
+    {
+     "kids": true
+    },
+    {
+     "notes": true
+    },
+    {
+     "status": true
+    }
+   ]
+  }
+ ]
 }

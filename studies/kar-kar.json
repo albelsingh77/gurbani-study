@@ -1,109 +1,650 @@
 {
-  "question_id": "AQ-2d2a87a9da23cd3e6ca41ebc",
-  "slug": "kar-kar",
-  "short": "ਕਰਿ ਕਰਿ before three different verbs",
-  "source": "Jap, pauri 27, read with pauris 20, 31, 33 and 37",
-  "lines": ["ਗਾਵਹਿ ਖੰਡ ਮੰਡਲ ਵਰਭੰਡਾ ਕਰਿ ਕਰਿ ਰਖੇ ਧਾਰੇ ॥", "ਕਰਿ ਕਰਿ ਵੇਖੈ ਕੀਤਾ ਆਪਣਾ ਜਿਵ ਤਿਸ ਦੀ ਵਡਿਆਈ ॥"],
-  "expand_p": true,
-  "unused": ["Distributional comparison", "Voice, movement and living glossary", "Comparison with prior study", "Remaining questions"],
-  "checked_lines": [
-    {"text": "ਕਥਿ ਕਥਿ ਕਥੀ ਕੋਟੀ ਕੋਟਿ ਕੋਟਿ ॥", "ang": 2, "checked": "SGGS Ang 2, 2026-12-03"},
-    {"text": "ਸੁਣਿਐ ਪੜਿ ਪੜਿ ਪਾਵਹਿ ਮਾਨੁ ॥", "ang": 3, "checked": "SGGS Ang 3, 2026-12-03"},
-    {"text": "ਕੇਤੇ ਲੈ ਲੈ ਮੁਕਰੁ ਪਾਹਿ ॥", "ang": 5, "checked": "SGGS Ang 5, 2026-12-03"},
-    {"text": "ਆਖਿ ਆਖਿ ਰਹੇ ਲਿਵ ਲਾਇ ॥", "ang": 5, "checked": "SGGS Ang 5, 2026-12-03"},
-    {"text": "ਕੇਤੇ ਕਹਿ ਕਹਿ ਉਠਿ ਉਠਿ ਜਾਹਿ ॥", "ang": 6, "checked": "SGGS Ang 6, 2026-12-03"}
-  ],
-  "terms": [
-    {"g": "ਕਰਿ ਕਰਿ ਰਖੇ ਧਾਰੇ", "e": "made and made, kept and held in place", "p": 2},
-    {"g": "ਜਿਨਿ ਉਪਾਈ", "e": "who brought forth: a finished act, among many kinds", "p": 3},
-    {"g": "ਕਰਿ ਕਰਿ ਵੇਖੈ ਕੀਤਾ ਆਪਣਾ", "e": "having made, sees what is his own making", "p": 3},
-    {"g": "ਲਿਖਿ ਲਿਖਿ", "e": "another doubled form in pauri 27, with other doers", "p": 5}
-  ],
-  "pages": [
+ "question_id": "AQ-2d2a87a9da23cd3e6ca41ebc",
+ "slug": "kar-kar",
+ "short": "ਕਰਿ ਕਰਿ before three different verbs",
+ "source": "Jap, pauri 27, read with pauris 20, 31, 33 and 37",
+ "lines": [
+  "ਗਾਵਹਿ ਖੰਡ ਮੰਡਲ ਵਰਭੰਡਾ ਕਰਿ ਕਰਿ ਰਖੇ ਧਾਰੇ ॥",
+  "ਕਰਿ ਕਰਿ ਵੇਖੈ ਕੀਤਾ ਆਪਣਾ ਜਿਵ ਤਿਸ ਦੀ ਵਡਿਆਈ ॥"
+ ],
+ "expand_p": true,
+ "unused": [
+  "Distributional comparison",
+  "Voice, movement and living glossary",
+  "Comparison with prior study",
+  "Remaining questions"
+ ],
+ "checked_lines": [
+  {
+   "text": "ਕਥਿ ਕਥਿ ਕਥੀ ਕੋਟੀ ਕੋਟਿ ਕੋਟਿ ॥",
+   "ang": 2,
+   "checked": "SGGS Ang 2, 2026-12-03"
+  },
+  {
+   "text": "ਸੁਣਿਐ ਪੜਿ ਪੜਿ ਪਾਵਹਿ ਮਾਨੁ ॥",
+   "ang": 3,
+   "checked": "SGGS Ang 3, 2026-12-03"
+  },
+  {
+   "text": "ਕੇਤੇ ਲੈ ਲੈ ਮੁਕਰੁ ਪਾਹਿ ॥",
+   "ang": 5,
+   "checked": "SGGS Ang 5, 2026-12-03"
+  },
+  {
+   "text": "ਆਖਿ ਆਖਿ ਰਹੇ ਲਿਵ ਲਾਇ ॥",
+   "ang": 5,
+   "checked": "SGGS Ang 5, 2026-12-03"
+  },
+  {
+   "text": "ਕੇਤੇ ਕਹਿ ਕਹਿ ਉਠਿ ਉਠਿ ਜਾਹਿ ॥",
+   "ang": 6,
+   "checked": "SGGS Ang 6, 2026-12-03"
+  }
+ ],
+ "terms": [
+  {
+   "g": "ਕਰਿ ਕਰਿ ਰਖੇ ਧਾਰੇ",
+   "e": "made and made, kept and held in place",
+   "p": 2
+  },
+  {
+   "g": "ਜਿਨਿ ਉਪਾਈ",
+   "e": "who brought forth: a finished act, among many kinds",
+   "p": 3
+  },
+  {
+   "g": "ਕਰਿ ਕਰਿ ਵੇਖੈ ਕੀਤਾ ਆਪਣਾ",
+   "e": "having made, sees what is his own making",
+   "p": 3
+  },
+  {
+   "g": "ਲਿਖਿ ਲਿਖਿ",
+   "e": "another doubled form in pauri 27, with other doers",
+   "p": 5
+  }
+ ],
+ "pages": [
+  {
+   "s": "Tension",
+   "t": "One doubled word, three times in one pauri, before three different verbs",
+   "g": "ਕਰਿ ਕਰਿ",
+   "lede": "It is easy to settle on one English phrase for ਕਰਿ ਕਰਿ and carry it everywhere. Pauri 27 has the form three times, and each time it leans on a different word.",
+   "prompt": "Before reading on: in each of the three lines, find the word that ਕਰਿ ਕਰਿ leans on. Is it the same kind of word each time?",
+   "parts": [
     {
-      "s": "Tension", "t": "One doubled word, three times in one pauri, before three different verbs", "g": "ਕਰਿ ਕਰਿ",
-      "lede": "It is easy to settle on one English phrase for ਕਰਿ ਕਰਿ and carry it everywhere. Pauri 27 has the form three times, and each time it leans on a different word.",
-      "prompt": "Before reading on: in each of the three lines, find the word that ਕਰਿ ਕਰਿ leans on. Is it the same kind of word each time?",
-      "parts": [
-        {"md": "Question and method", "paras": [0, 0], "skip": true},
-        {"md": "Textual observation: three environments inside one pauri", "paras": [0, 0], "skip": true},
-        {"verse": "Complete pauri 27", "lines": [14, 14], "h": "Line 14", "hl": ["ਕਰਿ", "ਰਖੇ", "ਧਾਰੇ"]},
-        {"verse": "Complete pauri 27", "lines": [19, 19], "h": "Line 19", "hl": ["ਕਰਿ", "ਉਪਾਈ"]},
-        {"verse": "Complete pauri 27", "lines": [20, 20], "h": "Line 20", "hl": ["ਕਰਿ", "ਵੇਖੈ"]},
-        {"md": "Textual observation: three environments inside one pauri", "paras": [1, 1], "notitle": true, "until": "different verbal heads."},
-        {"md": "Question and method", "paras": [1, 1], "notitle": true, "since": "The numbered endings", "until": "anchor these units."}
-      ]
+     "md": "Question and method",
+     "paras": [
+      0,
+      0
+     ],
+     "skip": true
     },
     {
-      "s": "Line 14", "t": "Line 14: made, and held in place", "g": "ਰਖੇ ਧਾਰੇ",
-      "prompt": "The worlds are the ones who sing in this line. Who made them and holds them? The line does not name the maker. How do you know?",
-      "parts": [
-        {"verse": "Complete pauri 27", "lines": [1, 1], "hl": ["ਸਰਬ", "ਸਮਾਲੇ"]},
-        {"verse": "Complete pauri 27", "lines": [13, 15], "hl": ["ਗਾਵਹਿ", "ਖੰਡ", "ਮੰਡਲ", "ਵਰਭੰਡਾ", "ਕਰਿ", "ਰਖੇ", "ਧਾਰੇ"]},
-        {"md": "Textual observation: three environments inside one pauri", "paras": [1, 1], "h2": "Singers, and the one who holds them", "since": "In the first, ਗਾਵਹਿ"},
-        {"grammar": [0], "h2": "The study’s note on this line"}
-      ]
+     "md": "Textual observation: three environments inside one pauri",
+     "paras": [
+      0,
+      0
+     ],
+     "skip": true
     },
     {
-      "s": "Lines 19, 20", "t": "Lines 19 and 20: brought forth in many kinds, and seen", "g": "ਉਪਾਈ … ਵੇਖੈ",
-      "prompt": "Line 19 ends on a finished verb, ਉਪਾਈ. Line 20 has a present one, ਵੇਖੈ, and names its object as already made. What does ਕਰਿ ਕਰਿ contribute in each line, apart from those verbs?",
-      "parts": [
-        {"verse": "Complete pauri 27", "lines": [17, 22], "hl": ["ਰੰਗੀ", "ਭਾਤੀ", "ਕਰਿ", "ਜਿਨਸੀ", "ਜਿਨਿ", "ਉਪਾਈ", "ਵੇਖੈ", "ਕੀਤਾ", "ਆਪਣਾ", "ਕਰਸੀ"]},
-        {"md": "Textual observation: three environments inside one pauri", "paras": [2, 3], "h2": "Origination, then regard"},
-        {"grammar": [1, 2], "h2": "The study’s notes on these two lines"}
-      ]
+     "verse": "Complete pauri 27",
+     "lines": [
+      14,
+      14
+     ],
+     "h": "Line 14",
+     "hl": [
+      "ਕਰਿ",
+      "ਰਖੇ",
+      "ਧਾਰੇ"
+     ]
     },
     {
-      "s": "Pauris 31, 33, 37", "t": "Outside pauri 27: the same pair in pauris 31, 33 and 37", "g": "ਕਰਿ ਵੇਖੈ ਸੋਇ",
-      "prompt": "Pauri 33 has one ਕਰਿ where the others have two. If the doubling were taken away from pauri 31, what would the line still say?",
-      "parts": [
-        {"facing": [
-          {"verse": "Complete pauri 31", "lines": [3, 3], "h": "Pauri 31", "hl": ["ਕਰਿ", "ਵੇਖੈ", "ਸਿਰਜਣਹਾਰੁ"]},
-          {"verse": "Complete pauri 33", "lines": [7, 7], "h": "Pauri 33", "hl": ["ਕਰਿ", "ਵੇਖੈ", "ਸੋਇ"]}
-        ]},
-        {"verse": "Complete pauri 37", "lines": [11, 18], "h": "Pauri 37", "hl": ["ਨਿਰੰਕਾਰੁ", "ਕਰਿ", "ਵੇਖੈ", "ਹੁਕਮੁ", "ਕਾਰ", "ਕਥਨਾ"]},
-        {"md": "Controls and counterevidence", "paras": [0, 0], "h2": "With one ਕਰਿ, and with two"},
-        {"grammar": [3, 4, 5], "h2": "The study’s notes on the three lines"}
-      ]
+     "verse": "Complete pauri 27",
+     "lines": [
+      19,
+      19
+     ],
+     "h": "Line 19",
+     "hl": [
+      "ਕਰਿ",
+      "ਉਪਾਈ"
+     ]
     },
     {
-      "s": "Other doers", "t": "The doubled form with other doers: pauri 20, and ਲਿਖਿ ਲਿਖਿ", "g": "ਕਰਿ ਕਰਿ ਕਰਣਾ",
-      "prompt": "In line 5 of pauri 27 the one who writes and the one who weighs are not the same. What does that warn you about in line 14?",
-      "parts": [
-        {"verse": "Complete pauri 20", "lines": [7, 10], "h2": "Pauri 20: a person’s doing", "hl": ["ਕਰਿ", "ਕਰਣਾ", "ਲੈ", "ਜਾਹੁ", "ਬੀਜਿ", "ਖਾਹੁ"]},
-        {"verse": "Complete pauri 27", "lines": [5, 5], "h2": "Pauri 27, line 5: ਲਿਖਿ ਲਿਖਿ", "hl": ["ਚਿਤੁ", "ਗੁਪਤੁ", "ਲਿਖਿ", "ਧਰਮੁ", "ਵੀਚਾਰੇ"]},
-        {"md": "Controls and counterevidence", "paras": [1, 1], "notitle": true},
-        {"grammar": [6], "h2": "The study’s note on pauri 20"},
-        {"deep": "doubles"}
-      ]
+     "verse": "Complete pauri 27",
+     "lines": [
+      20,
+      20
+     ],
+     "h": "Line 20",
+     "hl": [
+      "ਕਰਿ",
+      "ਵੇਖੈ"
+     ]
     },
     {
-      "s": "Limits", "t": "What one gloss can cover, and what it cannot decide", "g": "ਕਰਸੀ",
-      "prompt": "“Completed acts can be repeated.” Give an example from ordinary work where both are true at once.",
-      "parts": [
-        {"md": "Controls and counterevidence", "paras": [2, 2], "h2": "The strongest objection, both ways"},
-        {"objections": "all", "h2": "Three further points the study grants"},
-        {"misreads": "all"},
-        {"voice": "all", "h2": "Who speaks, and who acts, in each pauri"},
-        {"deps": true, "h2": "How the passages lean on each other"}
-      ]
+     "md": "Textual observation: three environments inside one pauri",
+     "paras": [
+      1,
+      1
+     ],
+     "notitle": true,
+     "until": "different verbal heads."
     },
     {
-      "s": "Present", "t": "Present understanding: one form, read with the verb it leans on", "g": "ਕਰਿ ਕਰਿ",
-      "prompt": "",
-      "parts": [
-        {"resolve": [
-          {"md": "Distributional comparison", "paras": [1, 1], "h2": "What the comparison shows"},
-          {"md": "Misreads, guards and present understanding", "paras": [1, 2], "h2": "The present reading"}
-        ]},
-        {"md": "Misreads, guards and present understanding", "paras": [0, 0], "skip": true},
-        {"figure": true},
-        {"glossary": "all"},
-        {"md": "First-person scribing application", "h2": "As a scribe"},
-        {"remaining": true},
-        {"notes": true},
-        {"status": true}
-      ]
+     "md": "Question and method",
+     "paras": [
+      1,
+      1
+     ],
+     "notitle": true,
+     "since": "The numbered endings",
+     "until": "anchor these units."
     }
-  ]
+   ]
+  },
+  {
+   "s": "Line 14",
+   "t": "Line 14: made, and held in place",
+   "g": "ਰਖੇ ਧਾਰੇ",
+   "prompt": "The worlds are the ones who sing in this line. Who made them and holds them? The line does not name the maker. How do you know?",
+   "parts": [
+    {
+     "verse": "Complete pauri 27",
+     "lines": [
+      1,
+      1
+     ],
+     "hl": [
+      "ਸਰਬ",
+      "ਸਮਾਲੇ"
+     ]
+    },
+    {
+     "verse": "Complete pauri 27",
+     "lines": [
+      13,
+      15
+     ],
+     "hl": [
+      "ਗਾਵਹਿ",
+      "ਖੰਡ",
+      "ਮੰਡਲ",
+      "ਵਰਭੰਡਾ",
+      "ਕਰਿ",
+      "ਰਖੇ",
+      "ਧਾਰੇ"
+     ]
+    },
+    {
+     "md": "Textual observation: three environments inside one pauri",
+     "paras": [
+      1,
+      1
+     ],
+     "h2": "Singers, and the one who holds them",
+     "since": "In the first, ਗਾਵਹਿ"
+    },
+    {
+     "grammar": [
+      0
+     ],
+     "h2": "The study’s note on this line"
+    }
+   ]
+  },
+  {
+   "s": "Lines 19, 20",
+   "t": "Lines 19 and 20: brought forth in many kinds, and seen",
+   "g": "ਉਪਾਈ … ਵੇਖੈ",
+   "prompt": "Line 19 ends on a finished verb, ਉਪਾਈ. Line 20 has a present one, ਵੇਖੈ, and names its object as already made. What does ਕਰਿ ਕਰਿ contribute in each line, apart from those verbs?",
+   "parts": [
+    {
+     "verse": "Complete pauri 27",
+     "lines": [
+      17,
+      22
+     ],
+     "hl": [
+      "ਰੰਗੀ",
+      "ਭਾਤੀ",
+      "ਕਰਿ",
+      "ਜਿਨਸੀ",
+      "ਜਿਨਿ",
+      "ਉਪਾਈ",
+      "ਵੇਖੈ",
+      "ਕੀਤਾ",
+      "ਆਪਣਾ",
+      "ਕਰਸੀ"
+     ]
+    },
+    {
+     "md": "Textual observation: three environments inside one pauri",
+     "paras": [
+      2,
+      3
+     ],
+     "h2": "Origination, then regard"
+    },
+    {
+     "grammar": [
+      1,
+      2
+     ],
+     "h2": "The study’s notes on these two lines"
+    },
+    {
+     "align": {
+      "h2": "The three lines, one under another",
+      "title": "Pauri 27, lines 14, 19 and 20, part under part",
+      "slots": [
+       {
+        "k": "Before",
+        "t": "Before the pair: worlds that sing in line 14, colours and kinds in line 19, and nothing at all in line 20."
+       },
+       {
+        "k": "ਕਰਿ ਕਰਿ",
+        "t": "The same doubled word in all three lines."
+       },
+       {
+        "k": "Between",
+        "t": "Only line 19 puts other words between the pair and its verb."
+       },
+       {
+        "k": "What it leans on",
+        "t": "A different word each time. ਰਖੇ ਧਾਰੇ: kept, held in place. ਉਪਾਈ: brought forth. ਵੇਖੈ: sees."
+       },
+       {
+        "k": "After",
+        "t": "Only line 20 runs on after its verb, to what is seen: ਕੀਤਾ ਆਪਣਾ, his own making."
+       }
+      ],
+      "rows": [
+       {
+        "verse": "Complete pauri 27",
+        "line": 14,
+        "cut": [
+         4,
+         6,
+         6,
+         8
+        ]
+       },
+       {
+        "verse": "Complete pauri 27",
+        "line": 19,
+        "cut": [
+         3,
+         5,
+         8,
+         9
+        ]
+       },
+       {
+        "verse": "Complete pauri 27",
+        "line": 20,
+        "cut": [
+         0,
+         2,
+         2,
+         3
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "s": "Pauris 31, 33, 37",
+   "t": "Outside pauri 27: the same pair in pauris 31, 33 and 37",
+   "g": "ਕਰਿ ਵੇਖੈ ਸੋਇ",
+   "prompt": "Pauri 33 has one ਕਰਿ where the others have two. If the doubling were taken away from pauri 31, what would the line still say?",
+   "parts": [
+    {
+     "facing": [
+      {
+       "verse": "Complete pauri 31",
+       "lines": [
+        3,
+        3
+       ],
+       "h": "Pauri 31",
+       "hl": [
+        "ਕਰਿ",
+        "ਵੇਖੈ",
+        "ਸਿਰਜਣਹਾਰੁ"
+       ]
+      },
+      {
+       "verse": "Complete pauri 33",
+       "lines": [
+        7,
+        7
+       ],
+       "h": "Pauri 33",
+       "hl": [
+        "ਕਰਿ",
+        "ਵੇਖੈ",
+        "ਸੋਇ"
+       ]
+      }
+     ]
+    },
+    {
+     "verse": "Complete pauri 37",
+     "lines": [
+      11,
+      18
+     ],
+     "h": "Pauri 37",
+     "hl": [
+      "ਨਿਰੰਕਾਰੁ",
+      "ਕਰਿ",
+      "ਵੇਖੈ",
+      "ਹੁਕਮੁ",
+      "ਕਾਰ",
+      "ਕਥਨਾ"
+     ]
+    },
+    {
+     "md": "Controls and counterevidence",
+     "paras": [
+      0,
+      0
+     ],
+     "h2": "With one ਕਰਿ, and with two"
+    },
+    {
+     "grammar": [
+      3,
+      4,
+      5
+     ],
+     "h2": "The study’s notes on the three lines"
+    }
+   ]
+  },
+  {
+   "s": "Other doers",
+   "t": "The doubled form with other doers: pauri 20, and ਲਿਖਿ ਲਿਖਿ",
+   "g": "ਕਰਿ ਕਰਿ ਕਰਣਾ",
+   "prompt": "In line 5 of pauri 27 the one who writes and the one who weighs are not the same. What does that warn you about in line 14?",
+   "parts": [
+    {
+     "verse": "Complete pauri 20",
+     "lines": [
+      7,
+      10
+     ],
+     "h2": "Pauri 20: a person’s doing",
+     "hl": [
+      "ਕਰਿ",
+      "ਕਰਣਾ",
+      "ਲੈ",
+      "ਜਾਹੁ",
+      "ਬੀਜਿ",
+      "ਖਾਹੁ"
+     ]
+    },
+    {
+     "verse": "Complete pauri 27",
+     "lines": [
+      5,
+      5
+     ],
+     "h2": "Pauri 27, line 5: ਲਿਖਿ ਲਿਖਿ",
+     "hl": [
+      "ਚਿਤੁ",
+      "ਗੁਪਤੁ",
+      "ਲਿਖਿ",
+      "ਧਰਮੁ",
+      "ਵੀਚਾਰੇ"
+     ]
+    },
+    {
+     "md": "Controls and counterevidence",
+     "paras": [
+      1,
+      1
+     ],
+     "notitle": true
+    },
+    {
+     "grammar": [
+      6
+     ],
+     "h2": "The study’s note on pauri 20"
+    },
+    {
+     "deep": "doubles"
+    },
+    {
+     "map": {
+      "h2": "Every doubled act in Jap, pauri by pauri",
+      "title": "Twelve lines that double a “having done” form",
+      "sets": [
+       {
+        "k": "done by people, or by ਚਿਤੁ ਗੁਪਤੁ"
+       },
+       {
+        "k": "done by the One"
+       }
+      ],
+      "marks": [
+       {
+        "at": 3,
+        "set": 0,
+        "g": "ਕਥਿ ਕਥਿ",
+        "t": "telling: crores upon crores of tellers"
+       },
+       {
+        "at": 10,
+        "set": 0,
+        "g": "ਪੜਿ ਪੜਿ",
+        "t": "reading: many readers"
+       },
+       {
+        "at": 20,
+        "set": 0,
+        "g": "ਕਰਿ ਕਰਿ ਕਰਣਾ",
+        "t": "doing: one person’s many deeds"
+       },
+       {
+        "at": 25,
+        "set": 0,
+        "g": "ਲੈ ਲੈ",
+        "t": "taking: so many who take"
+       },
+       {
+        "at": 26,
+        "set": 0,
+        "g": "ਆਖਿ ਆਖਿ",
+        "t": "saying: many"
+       },
+       {
+        "at": 26,
+        "set": 0,
+        "g": "ਕਹਿ ਕਹਿ ਉਠਿ ਉਠਿ",
+        "t": "saying, and rising: so many"
+       },
+       {
+        "at": 27,
+        "set": 0,
+        "g": "ਲਿਖਿ ਲਿਖਿ",
+        "t": "writing: the many records that ਚਿਤੁ ਗੁਪਤੁ write"
+       },
+       {
+        "at": 27,
+        "set": 1,
+        "g": "ਕਰਿ ਕਰਿ ਰਖੇ ਧਾਰੇ",
+        "t": "made and held: ਖੰਡ ਮੰਡਲ ਵਰਭੰਡਾ"
+       },
+       {
+        "at": 27,
+        "set": 1,
+        "g": "ਕਰਿ ਕਰਿ … ਉਪਾਈ",
+        "t": "brought forth: colours and kinds"
+       },
+       {
+        "at": 27,
+        "set": 1,
+        "g": "ਕਰਿ ਕਰਿ ਵੇਖੈ",
+        "t": "sees ਕੀਤਾ ਆਪਣਾ, his own making"
+       },
+       {
+        "at": 31,
+        "set": 1,
+        "g": "ਕਰਿ ਕਰਿ ਵੇਖੈ",
+        "t": "what is made is not named in the line"
+       },
+       {
+        "at": 37,
+        "set": 1,
+        "g": "ਕਰਿ ਕਰਿ ਵੇਖੈ",
+        "t": "what is made is not named in the line"
+       }
+      ]
+     }
+    },
+    {
+     "tally": {
+      "title": "Who does the doubled act",
+      "unit": "line",
+      "rows": [
+       {
+        "label": "Many doers",
+        "n": 5,
+        "t": "pauris 3, 10 and 25, and pauri 26 twice"
+       },
+       {
+        "label": "One doer or a pair, many deeds",
+        "n": 2,
+        "t": "pauris 20 and 27"
+       },
+       {
+        "label": "The One",
+        "n": 5,
+        "t": "pauri 27 three times, pauris 31 and 37; the word is always ਕਰਿ ਕਰਿ"
+       }
+      ],
+      "sum": "Twelve lines in all. In each, something nearby is many: the doers, the deeds, or the things made."
+     }
+    }
+   ]
+  },
+  {
+   "s": "Limits",
+   "t": "What one gloss can cover, and what it cannot decide",
+   "g": "ਕਰਸੀ",
+   "prompt": "“Completed acts can be repeated.” Give an example from ordinary work where both are true at once.",
+   "parts": [
+    {
+     "md": "Controls and counterevidence",
+     "paras": [
+      2,
+      2
+     ],
+     "h2": "The strongest objection, both ways"
+    },
+    {
+     "objections": "all",
+     "h2": "Three further points the study grants"
+    },
+    {
+     "misreads": "all"
+    },
+    {
+     "voice": "all",
+     "h2": "Who speaks, and who acts, in each pauri"
+    },
+    {
+     "deps": true,
+     "h2": "How the passages lean on each other"
+    }
+   ]
+  },
+  {
+   "s": "Present",
+   "t": "Present understanding: one form, read with the verb it leans on",
+   "g": "ਕਰਿ ਕਰਿ",
+   "prompt": "",
+   "parts": [
+    {
+     "resolve": [
+      {
+       "md": "Distributional comparison",
+       "paras": [
+        1,
+        1
+       ],
+       "h2": "What the comparison shows"
+      },
+      {
+       "md": "Misreads, guards and present understanding",
+       "paras": [
+        1,
+        2
+       ],
+       "h2": "The present reading"
+      }
+     ]
+    },
+    {
+     "md": "Misreads, guards and present understanding",
+     "paras": [
+      0,
+      0
+     ],
+     "skip": true
+    },
+    {
+     "figure": true
+    },
+    {
+     "examples": {
+      "title": "Three everyday pictures of one form beside different verbs",
+      "items": [
+       {
+        "pic": "branch",
+        "h": "One “having washed”, three sentences",
+        "t": "“Having washed it, she hung it up.” “Having washed it, she put it away.” “Having washed it, she looks at it.” The first words are the same each time. What each sentence tells you comes from the verb they lean on. In pauri 27, ਕਰਿ ਕਰਿ leans on ਰਖੇ ਧਾਰੇ, then on ਉਪਾਈ, then on ਵੇਖੈ.",
+        "stops": "Washing is over before the hanging up begins. The study does not let that small “before” grow into a timetable. It reads each line with its own verb."
+       },
+       {
+        "pic": "bricks",
+        "h": "Each brick laid, the wall still rising",
+        "t": "A bricklayer lays a brick, and that brick is done. The laying goes on. “Laying, laying, she builds the wall” holds both: finished acts, and more of them. The study says the same of ਕਰਿ ਕਰਿ. Completed acts can be repeated, so “done” and “again” are not rivals.",
+        "stops": "A wall has a last brick, and a day when it is finished. Pauri 27 says ਕਰਸੀ, will do, and gives the making no last day. It also counts nothing."
+       },
+       {
+        "pic": "scale",
+        "h": "One writes, another weighs",
+        "t": "A clerk writes the record and a judge weighs it. In line 5 of pauri 27, ਚਿਤੁ ਗੁਪਤੁ write, ਲਿਖਿ ਲਿਖਿ, and ਧਰਮੁ weighs. The doubled word and the main verb have different doers there. So in line 14 it is worth asking who made and holds the worlds, and not taking it to be the worlds that sing.",
+        "stops": "A court is a human arrangement of separate offices. The study uses line 5 for one point of grammar only: check who does each verb."
+       }
+      ]
+     }
+    },
+    {
+     "glossary": "all"
+    },
+    {
+     "md": "First-person scribing application",
+     "h2": "As a scribe"
+    },
+    {
+     "remaining": true
+    },
+    {
+     "notes": true
+    },
+    {
+     "status": true
+    }
+   ]
+  }
+ ]
 }
