@@ -182,7 +182,7 @@ tr[data-k]:focus-visible{outline:2px solid var(--fline)}
 .mcap{margin:8px 0 0;font-size:16px;line-height:1.5;min-height:4.5em}
 @media(min-width:760px){.ms{grid-template-columns:minmax(0,1.6fr) minmax(0,1fr)}.msfig{height:320px}}
 
-/* deeper study: Claude's additions, marked to be checked */
+/* deeper study: additions to the study, marked to be checked */
 .deep{border:1.5px dashed var(--fline);border-radius:8px;padding:20px clamp(16px,3vw,28px) 8px;margin:30px 0}
 .deep .dh{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;margin-bottom:6px}
 .deep .dh b{font-size:15px;font-weight:650;color:var(--fline)}

@@ -52,11 +52,11 @@ Every built study page gets two things with no work in the plan: the highlighted
 - `align`: lines from different places set under each other in columns. `{"align": {"title": "…", "slots": [{"k": "…", "t": "…"}], "rows": [{"verse": "<label>", "line": n, "cut": [word counts where each column ends]}]}}`.
 - `map`: where something falls across Jap (the opening salok, pauris 1 to 38, the closing salok) or across an ashtpadi. `{"map": {"of": "jap", "title": "…", "sets": [{"k": "…"}], "marks": [{"at": 25 | "16-19" | "s1" | "s2", "set": 0, "g": "Gurmukhi phrase", "t": "note"}]}}`. Up to three sets, told apart by fill, ring and dot as well as by colour, and every mark is also listed in words.
 - `tally`: a count shown as one mark for each line. `{"tally": {"title": "…", "rows": [{"label": "…", "n": 5, "t": "where"}], "sum": "…"}}`.
-- `examples`: everyday comparisons, each with a small drawing from `tools/pictograms.py`. `{"examples": {"title": "…", "items": [{"pic": "<name>", "h": "…", "t": "…", "stops": "where the comparison stops fitting"}]}}`. The panel is headed "Examples" and says it was added by Claude. Every card must say where it stops fitting.
+- `examples`: everyday comparisons, each with a small drawing from `tools/pictograms.py`. `{"examples": {"title": "…", "items": [{"pic": "<name>", "h": "…", "t": "…", "stops": "where the comparison stops fitting"}]}}`. The panel is headed "Examples" and says it is an addition to the study. Every card must say where it stops fitting.
 
 Hand-built pages take the same figures. Put an empty slot, `<!-- fig:name --><!-- /fig:name -->`, where a figure should go in `q/hukam/N.html`, and describe the figure under `"figures": {"name": {"walk": {…}}}` in `studies/hukam.json`. Every build fills the slots again from the plan and touches nothing else on the page. The build stops if a slot has no figure, and warns if a figure has no slot. On a `walk` or `align`, `"note"` replaces the line saying who wrote the steps; use it for a figure inside a Deeper study panel.
 
-All text in these figures passes the same Gurmukhi check as the Deeper study panels. The figures are complete without movement: with JavaScript off, or with "reduce motion" set on the device, everything is shown at once and nothing plays. Step captions, maps, counts and examples are Claude's additions and say so on the page.
+All text in these figures passes the same Gurmukhi check as the Deeper study panels. The figures are complete without movement: with JavaScript off, or with "reduce motion" set on the device, everything is shown at once and nothing plays. Step captions, maps, counts and examples are additions to the study and say so on the page.
 
 ## Adding a question by hand
 
@@ -69,6 +69,7 @@ All text in these figures passes the same Gurmukhi check as the Deeper study pan
 
 - Gurbani is copied exactly from the source material. Each verse gets its pauri and Ang, cited as "SGGS Ang x". The pages do not name or link to any website for the text.
 - The user's own discussion is the main text. Claude's additions go in `<div class="deep">` panels marked "Deeper study", to be checked against a teeka.
+- Study pages do not name Claude or AI. Panels, captions and examples are marked as additions to the study ("An addition to the study, not part of it"). The home page says once, under "How the pages work", who wrote the additions.
 - A study is shown as a provisional reading with its revision number until it is agreed as resolved in the database.
 - Summary tables that give the answer away belong on the last page, not the first.
 - Pages run in order: the tension first, the resolution last. Each page except the last ends with a pause prompt.

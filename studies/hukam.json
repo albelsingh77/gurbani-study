@@ -88,7 +88,7 @@
         "join": "Pauri 2, final two lines",
         "by": "word",
         "title": "The whole pauri, form by form",
-        "note": "Steps written by Claude, as part of this panel.",
+        "note": "Step captions belong to this panel.",
         "steps": [
           {
             "k": "ਹੁਕਮੁ",
@@ -272,7 +272,7 @@
     "p3-align": {
       "align": {
         "title": "Three lines built the same way",
-        "note": "Steps written by Claude, as part of this panel.",
+        "note": "Step captions belong to this panel.",
         "slots": [
           {
             "k": "Named first",

@@ -3,8 +3,8 @@ composition, tallies and example cards.
 
 Every Gurmukhi line shown by a walk or a comparison is taken from the study's own
 verse passages in the database, never typed into a plan. Words a plan asks to light
-must be found in those lines, or the build stops. Captions are Claude's wording and
-each figure says so.
+must be found in those lines, or the build stops. Captions are additions to the study
+and each figure says so, without naming who wrote them.
 
 A plan names these parts as {"walk": {...}}, {"align": {...}}, {"map": {...}},
 {"tally": {...}} and {"examples": {...}}; see README.md for the fields.
@@ -14,9 +14,9 @@ import re
 from pictograms import PICS
 
 DANDA_RE = re.compile(r"\s*(॥(?:[੦-੯]+॥)*(?: ?ਰਹਾਉ(?: ਦੂਜਾ)? ॥)?)\s*$")
-BY_WALK = "Steps written by Claude from the study’s reading."
-BY_MAP = "Drawn by Claude. Each place was checked against the SGGS text."
-EX_NOTE = ("Added by Claude, not part of the study. Everyday comparisons only: "
+BY_WALK = "Step captions are an addition, written from the study’s reading."
+BY_MAP = "Each place was checked against the SGGS text."
+EX_NOTE = ("An addition to the study, not part of it. Everyday comparisons only: "
            "each one says where it stops fitting.")
 
 
@@ -252,7 +252,7 @@ def tally(H, st, spec, env):
         total = f'<p class="tsum">{H.inline(spec["sum"])}</p>'
     return (intro(H, st, env, spec, "tally intro") +
             f'<figure class="vis tally">{head(H, spec)}{"".join(rows)}{total}'
-            f'<figcaption><small>One mark for each {unit}. Counted by Claude from the SGGS text shown in this study.</small></figcaption></figure>')
+            f'<figcaption><small>One mark for each {unit}, counted from the SGGS text shown in this study.</small></figcaption></figure>')
 
 
 # ---------------------------------------------------------------- examples

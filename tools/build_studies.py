@@ -748,7 +748,7 @@ def figure_html(st):
 
 # ---------------------------------------------------------------- pages
 
-DEEP_NOTE = "Added by Claude, not part of the study. Check against a teeka before relying on it."
+DEEP_NOTE = "An addition to the study, not part of it. Check against a teeka before relying on it."
 
 
 def expand_fragment(st, text, env):
@@ -959,7 +959,7 @@ def render_page(st, plan, n, env):
 {main}
 
 <footer class="band gut"><div class="col">
-  <p>Gurbani from Sri Guru Granth Sahib (SGGS); each citation gives its Ang. The study text is a {esc(status_text(st)[0].lower() + status_text(st)[1:])}. Panels marked Deeper study or Examples, and the step-by-step drawings, were added by Claude and should be checked against a teeka.</p>
+  <p>Gurbani from Sri Guru Granth Sahib (SGGS); each citation gives its Ang. The study text is a {esc(status_text(st)[0].lower() + status_text(st)[1:])}. Panels marked Deeper study or Examples, and the step-by-step drawings, are additions to the study and should be checked against a teeka.</p>
 </div></footer>
 <script src="../../assets/lib.js" charset="utf-8"></script>
 <script src="../../assets/lib-studies.js" charset="utf-8"></script>
