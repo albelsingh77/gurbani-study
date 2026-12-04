@@ -320,6 +320,9 @@ def unit_of(lab, comp=""):
     m = re.search(r"pauri\s+(\d+)", lab, re.I)
     if m:
         return "pauri", int(m.group(1))
+    m = re.search(r"ਪਉੜੀ\s+([੦-੯]+)", lab)
+    if m:
+        return "pauri", int("".join(str(ord(d) - 0x0A66) for d in m.group(1)))
     m = re.search(r"ashtpadi\s+(\d+)", lab, re.I)
     if m:
         return "ashtpadi", int(m.group(1))
@@ -328,7 +331,7 @@ def unit_of(lab, comp=""):
         return "ashtpadi", int("".join(str(ord(d) - 0x0A66) for d in m.group(1)))
     if "opening salok" in lab.lower():
         return "opening salok", None
-    if "salok" in lab.lower():
+    if "salok" in lab.lower() or "ਸਲੋਕੁ" in lab:
         return "closing salok", None
     return "", None
 
@@ -434,9 +437,9 @@ def render_blocks(blocks, st, env, style=None):
             if prev and prev[0] == "verse" and "Ang" in val and (val.startswith("—") or is_label(val.rstrip("."))):
                 continue
             m = re.match(r"\*\*(.+?)\*\*\s*(.+)", val, re.S)
-            w = WORD_RE.match(val) if style == "words" else None
+            w = WORD_RE.match(re.sub(r"^\*\*(.+?):?\*\*:?\s*(?:—\s*)?", r"\1 — ", val)) if style == "words" else None
             if w:
-                bits = re.split(r"\s+(Metaphor|State of being|State):\s+", w.group(2))
+                bits = re.split(r"\s+(Metaphor|Illustrative metaphor|Illustrative analogy|Illustration|Analogy|Guard|State of being|State):\s+", w.group(2))
                 body = f"<p>{inline(bits[0])}</p>" + "".join(
                     f"<p><b>{esc(label(k.lower().replace(' ', '_')))}.</b> {inline(t[:1].upper() + t[1:])}</p>" for k, t in zip(bits[1::2], bits[2::2]))
                 out.append(f'<div class="word"><h3 lang="pa">{esc(w.group(1))}</h3><div>{body}</div></div>')
@@ -509,7 +512,9 @@ LABELS = {
     "anchor": "Anchor", "addressee": "Addressee", "mood": "Mood", "speaker": "Speaker",
     "from": "From", "to": "To", "relation": "Relation", "relationship": "Relation", "observation": "What is written",
     "pivot": "Closing line", "sense": "Sense", "illustration": "Picture", "analysis": "Reading",
-    "stanzas_2_7": "Stanzas 2 to 7",
+    "stanzas_2_7": "Stanzas 2 to 7", "illustrative_metaphor": "Picture", "illustrative_analogy": "Picture",
+    "analogy": "Picture", "experiential_marker": "Marker", "role": "What it does", "agency": "Who acts",
+    "definition": "Sense", "reply": "Reply",
 }
 ORDER = ["observation", "reading", "alternatives", "preferred", "alternative", "present_preference", "confidence", "guard",
          "working_understanding", "living_definition", "metaphor", "state_of_being", "state"]
@@ -555,7 +560,7 @@ def grammar_html(items):
     return '<div class="gram">' + "".join(out) + "</div>"
 
 
-GLOSS_MAIN = ("working_understanding", "living_definition", "living_sense", "sense")
+GLOSS_MAIN = ("working_understanding", "living_definition", "living_sense", "sense", "definition")
 
 
 def glossary_html(items):
@@ -588,7 +593,7 @@ def objections_html(items):
     out = []
     for it in items:
         if isinstance(it, dict):
-            out.append(f'<details class="ask"><summary>{inline(str(it.get("objection", "")))}</summary><div><p>{inline(str(it.get("response", "")))}</p></div></details>')
+            out.append(f'<details class="ask"><summary>{inline(str(it.get("objection", "")))}</summary><div><p>{inline(str(it.get("response") or it.get("reply") or ""))}</p></div></details>')
         else:
             out.append(f"<p>{inline(str(it))}</p>")
     return "".join(out)

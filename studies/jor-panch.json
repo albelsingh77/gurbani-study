@@ -1,0 +1,666 @@
+{
+ "question_id": "AQ-928a4e33be5b410ccbd51600",
+ "slug": "jor-panch",
+ "short": "ਜੋਰੁ • ਪੰਚ ਪਰਵਾਣੁ",
+ "source": "Jap, pauris 33 and 34",
+ "lines": [
+  "ਨਾਨਕ ਉਤਮੁ ਨੀਚੁ ਨ ਕੋਇ ॥੩੩॥",
+  "ਤਿਥੈ ਸੋਹਨਿ ਪੰਚ ਪਰਵਾਣੁ ॥"
+ ],
+ "unused": [
+  "Complete primary texts",
+  "Grammatical alternatives, voice and guards",
+  "Voice map",
+  "Living glossary",
+  "Objections",
+  "Misreads and textual guards",
+  "Comparison with archive"
+ ],
+ "replace": [
+  [
+   "; the specific argument below rests on the verified six units.",
+   "."
+  ]
+ ],
+ "payload_replace": [
+  [
+   "The prior GAT-008 question on ਸਗਲ ਜਮਾਤੀ",
+   "Question 8 on ਸਗਲ ਜਮਾਤੀ"
+  ]
+ ],
+ "checked_lines": [
+  {
+   "text": "ਨਾਨਕੁ ਨੀਚੁ ਕਹੈ ਵੀਚਾਰੁ ॥",
+   "ang": 4,
+   "checked": "SGGS Ang 4, 2026-12-04"
+  }
+ ],
+ "terms": [
+  {
+   "g": "ਜੋਰੁ",
+   "e": "power, strength",
+   "p": 1
+  },
+  {
+   "g": "ਉਤਮੁ ਨੀਚੁ",
+   "e": "high and low",
+   "p": 1
+  },
+  {
+   "g": "ਜਿਸੁ ਹਥਿ",
+   "e": "in whose hand",
+   "p": 2
+  },
+  {
+   "g": "ਨੀਸਾਣੁ",
+   "e": "the mark",
+   "p": 3
+  },
+  {
+   "g": "ਕਰਮ ਖੰਡ",
+   "e": "the realm named in pauri 37, whose character is ਜੋਰੁ",
+   "p": 4
+  },
+  {
+   "g": "ਕਾਰ",
+   "e": "work, task",
+   "p": 5
+  }
+ ],
+ "pages": [
+  {
+   "s": "Tension",
+   "t": "No one high or low. In the next pauri, the accepted.",
+   "g": "ਉਤਮੁ ਨੀਚੁ ਨ ਕੋਇ • ਪੰਚ ਪਰਵਾਣੁ",
+   "lede": "Pauri 33 says, line after line, that power is not ours, and ends: no one is high or low. The very next pauri speaks of deeds weighed, of the ਪੰਚ shining, of raw and ripe. The two stand side by side in Jap with nothing between them.",
+   "prompt": "Before reading on: does pauri 34 take back the last line of pauri 33? If you think not, say what kind of difference pauri 34 speaks of that pauri 33 did not deny.",
+   "parts": [
+    {
+     "md": "Question and reading anchor",
+     "paras": [
+      0,
+      0
+     ],
+     "skip": true
+    },
+    {
+     "facing": [
+      {
+       "verse": "Pauri 33",
+       "lines": [
+        7,
+        8
+       ],
+       "hl": [
+        "ਜਿਸੁ ਹਥਿ ਜੋਰੁ",
+        "ਉਤਮੁ ਨੀਚੁ ਨ ਕੋਇ"
+       ],
+       "h": "Pauri 33 ends"
+      },
+      {
+       "verse": "Pauri 34",
+       "lines": [
+        6,
+        10
+       ],
+       "hl": [
+        "ਕਰਮੀ ਕਰਮੀ",
+        "ਪੰਚ ਪਰਵਾਣੁ",
+        "ਨਦਰੀ ਕਰਮਿ",
+        "ਕਚ ਪਕਾਈ"
+       ],
+       "h": "Pauri 34 goes on"
+      }
+     ]
+    },
+    {
+     "md": "Question and reading anchor",
+     "paras": [
+      1,
+      1
+     ],
+     "notitle": true
+    }
+   ]
+  },
+  {
+   "s": "Pauri 33",
+   "t": "Pauri 33: what is denied, and where the power is placed",
+   "g": "ਜਿਸੁ ਹਥਿ ਜੋਰੁ",
+   "prompt": "The list has speaking and silence, asking and giving, living and dying. It denies power over both sides of each pair. What does that tell you about what is being denied?",
+   "parts": [
+    {
+     "walk": {
+      "verse": "Pauri 33",
+      "lines": [
+       1,
+       8
+      ],
+      "title": "Pauri 33, line by line",
+      "steps": [
+       {
+        "k": "Speaking, silence",
+        "t": "No power in speaking, none in keeping silent. Both sides of the pair are covered.",
+        "hl": [
+         "ਆਖਣਿ",
+         "ਚੁਪੈ",
+         "ਜੋਰੁ"
+        ],
+        "ln": 1
+       },
+       {
+        "k": "Asking, giving",
+        "t": "None in asking, none in giving.",
+        "hl": [
+         "ਮੰਗਣਿ",
+         "ਦੇਣਿ",
+         "ਜੋਰੁ"
+        ],
+        "ln": 2
+       },
+       {
+        "k": "Living, dying",
+        "t": "None in living, none in dying.",
+        "hl": [
+         "ਜੀਵਣਿ",
+         "ਮਰਣਿ",
+         "ਜੋਰੁ"
+        ],
+        "ln": 3
+       },
+       {
+        "k": "Rule, wealth",
+        "t": "None in rule and wealth, with the stir they raise in the mind.",
+        "hl": [
+         "ਰਾਜਿ",
+         "ਮਾਲਿ",
+         "ਜੋਰੁ"
+        ],
+        "ln": 4
+       },
+       {
+        "k": "Understanding",
+        "t": "None in awareness, knowledge or reflection. Even insight is on the list.",
+        "hl": [
+         "ਸੁਰਤੀ",
+         "ਗਿਆਨਿ",
+         "ਵੀਚਾਰਿ",
+         "ਜੋਰੁ"
+        ],
+        "ln": 5
+       },
+       {
+        "k": "Release",
+        "t": "None in the method by which one is freed from the world.",
+        "hl": [
+         "ਜੁਗਤੀ",
+         "ਛੁਟੈ",
+         "ਜੋਰੁ"
+        ],
+        "ln": 6
+       },
+       {
+        "k": "ਜਿਸੁ ਹਥਿ",
+        "t": "The seventh line does not deny. It says where the power is: in whose hand it lies, that One acts and watches.",
+        "hl": [
+         "ਜਿਸੁ",
+         "ਹਥਿ",
+         "ਜੋਰੁ",
+         "ਸੋਇ"
+        ],
+        "ln": 7
+       },
+       {
+        "k": "ਉਤਮੁ ਨੀਚੁ",
+        "t": "Then the close: no one is high or low. It comes straight after the line that placed the power.",
+        "hl": [
+         "ਉਤਮੁ",
+         "ਨੀਚੁ",
+         "ਕੋਇ"
+        ],
+        "ln": 8
+       }
+      ],
+      "by": "line"
+     }
+    },
+    {
+     "md": "What is denied",
+     "h2": "Opposites on the list, and a hand at the end"
+    },
+    {
+     "grammar": [
+      0,
+      1,
+      2
+     ],
+     "h2": "The study’s notes on the forms"
+    }
+   ]
+  },
+  {
+   "s": "Pauri 34",
+   "t": "Pauri 34: differences kept, in a true setting",
+   "g": "ਹੋਇ • ਸੋਹਨਿ • ਪਵੈ • ਪਾਇ",
+   "prompt": "Follow the verbs: ਹੋਇ, ਸੋਹਨਿ, ਪਵੈ, ਪਾਇ. Who or what is the subject of each? Is any of them a person claiming something?",
+   "parts": [
+    {
+     "walk": {
+      "verse": "Pauri 34",
+      "lines": [
+       1,
+       11
+      ],
+      "title": "Pauri 34, verb by verb",
+      "steps": [
+       {
+        "k": "ਤਿਸੁ ਵਿਚਿ",
+        "t": "Twice: within that. The earth is set within time and the elements, and the beings within the earth. The pauri begins with a place for everyone.",
+        "hl": [
+         "ਤਿਸੁ",
+         "ਵਿਚਿ"
+        ],
+        "ln": [
+         3,
+         4
+        ]
+       },
+       {
+        "k": "ਹੋਇ",
+        "t": "Weighing takes place, deed by deed. The subject is ਵੀਚਾਰੁ. No weigher is named.",
+        "hl": [
+         "ਕਰਮੀ",
+         "ਹੋਇ",
+         "ਵੀਚਾਰੁ"
+        ],
+        "ln": 6
+       },
+       {
+        "k": "ਸੋਹਨਿ",
+        "t": "A plural verb: the ਪੰਚ shine, there, in the court named in the line before.",
+        "hl": [
+         "ਤਿਥੈ",
+         "ਸੋਹਨਿ",
+         "ਪੰਚ"
+        ],
+        "ln": 8
+       },
+       {
+        "k": "ਪਵੈ",
+        "t": "The subject changes. A singular verb: the mark falls. The ਪੰਚ do not award it.",
+        "hl": [
+         "ਪਵੈ",
+         "ਨੀਸਾਣੁ"
+        ],
+        "ln": 9
+       },
+       {
+        "k": "ਪਾਇ",
+        "t": "Raw and ripe are found out there. Who finds is not said.",
+        "hl": [
+         "ਕਚ",
+         "ਪਕਾਈ",
+         "ਓਥੈ",
+         "ਪਾਇ"
+        ],
+        "ln": 10
+       },
+       {
+        "k": "ਜਾਪੈ ਜਾਇ",
+        "t": "Known on going. The pauri ends by holding back what it claims to know.",
+        "hl": [
+         "ਗਇਆ",
+         "ਜਾਪੈ",
+         "ਜਾਇ"
+        ],
+        "ln": 11
+       }
+      ]
+     }
+    },
+    {
+     "md": "The immediate sequel",
+     "h2": "The sequel keeps the differences"
+    },
+    {
+     "grammar": [
+      3,
+      4,
+      5,
+      6
+     ],
+     "h2": "The study’s notes on the forms"
+    }
+   ]
+  },
+  {
+   "s": "Pauris 2 and 37",
+   "t": "The strongest counterevidence, from inside Jap",
+   "g": "ਹੁਕਮੀ ਉਤਮੁ ਨੀਚੁ • ਬਾਣੀ ਜੋਰੁ",
+   "prompt": "Pauri 2 says ਹੁਕਮੀ ਉਤਮੁ ਨੀਚੁ. Pauri 33 says ਉਤਮੁ ਨੀਚੁ ਨ ਕੋਇ. Pauri 37 says ਬਾਣੀ ਜੋਰੁ. Can all three be true at once? What would each have to mean?",
+   "parts": [
+    {
+     "verse": "Pauri 2",
+     "hl": [
+      "ਹੁਕਮੀ ਉਤਮੁ ਨੀਚੁ",
+      "ਸਭੁ ਕੋ",
+      "ਜੇ ਬੁਝੈ",
+      "ਹਉਮੈ"
+     ],
+     "h": "Pauri 2"
+    },
+    {
+     "md": "The strongest counterevidence",
+     "paras": [
+      0,
+      0
+     ],
+     "h2": "Pauri 2: high and low, inside Hukam"
+    },
+    {
+     "walk": {
+      "verse": "Pauri 37",
+      "lines": [
+       1,
+       4
+      ],
+      "title": "The opening of pauri 37, a step at a time",
+      "steps": [
+       {
+        "k": "ਬਾਣੀ ਜੋਰੁ",
+        "t": "The same written word as in pauri 33, and here it is affirmed: the character of ਕਰਮ ਖੰਡ is ਜੋਰੁ.",
+        "hl": [
+         "ਕਰਮ",
+         "ਖੰਡ",
+         "ਬਾਣੀ",
+         "ਜੋਰੁ"
+        ],
+        "ln": 1
+       },
+       {
+        "k": "ਹੋਰੁ ਨ ਕੋਈ",
+        "t": "There, no other is.",
+        "hl": [
+         "ਤਿਥੈ",
+         "ਹੋਰੁ",
+         "ਕੋਈ"
+        ],
+        "ln": 2
+       },
+       {
+        "k": "ਮਹਾਬਲ",
+        "t": "There are warriors of great strength. Strong people are named without embarrassment.",
+        "hl": [
+         "ਜੋਧ",
+         "ਮਹਾਬਲ",
+         "ਸੂਰ"
+        ],
+        "ln": 3
+       },
+       {
+        "k": "ਤਿਨ ਮਹਿ ਰਾਮੁ",
+        "t": "And at once: in them ਰਾਮੁ is, filled full. The strength is named, and so is what fills it.",
+        "hl": [
+         "ਤਿਨ",
+         "ਮਹਿ",
+         "ਰਾਮੁ",
+         "ਭਰਪੂਰ"
+        ],
+        "ln": 4
+       }
+      ]
+     }
+    },
+    {
+     "verse": "Pauri 37",
+     "lines": [
+      11,
+      18
+     ],
+     "hl": [
+      "ਕਰਿ ਕਰਿ ਵੇਖੈ",
+      "ਜਿਵ ਜਿਵ ਹੁਕਮੁ ਤਿਵੈ ਤਿਵ ਕਾਰ"
+     ],
+     "h": "Later in pauri 37"
+    },
+    {
+     "md": "The strongest counterevidence",
+     "paras": [
+      1,
+      1
+     ],
+     "h2": "Pauri 37: ਜੋਰੁ, said with approval"
+    },
+    {
+     "map": {
+      "of": "jap",
+      "title": "ਜੋਰੁ, ਉਤਮੁ and ਨੀਚੁ across Jap",
+      "sets": [
+       {
+        "k": "ਜੋਰੁ"
+       },
+       {
+        "k": "ਉਤਮੁ, ਨੀਚੁ"
+       }
+      ],
+      "marks": [
+       {
+        "at": 16,
+        "set": 0,
+        "g": "ਕਵਣੁ ਜੋਰੁ",
+        "t": "asked as a question"
+       },
+       {
+        "at": 33,
+        "set": 0,
+        "g": "ਜੋਰੁ ਨ",
+        "t": "ten times in seven lines"
+       },
+       {
+        "at": 37,
+        "set": 0,
+        "g": "ਬਾਣੀ ਜੋਰੁ",
+        "t": "affirmed"
+       },
+       {
+        "at": 2,
+        "set": 1,
+        "g": "ਹੁਕਮੀ ਉਤਮੁ ਨੀਚੁ",
+        "t": "both, inside Hukam"
+       },
+       {
+        "at": 18,
+        "set": 1,
+        "g": "ਨਾਨਕੁ ਨੀਚੁ",
+        "t": "said by the speaker of himself"
+       },
+       {
+        "at": 33,
+        "set": 1,
+        "g": "ਉਤਮੁ ਨੀਚੁ ਨ ਕੋਇ",
+        "t": "both, denied"
+       }
+      ],
+      "h2": "The words across Jap",
+      "intro": "The panel below reads these places one by one."
+     }
+    },
+    {
+     "deep": "jor"
+    }
+   ]
+  },
+  {
+   "s": "Effort",
+   "t": "Effort: neither a purchase nor an illusion",
+   "g": "ਜਿਨ ਕਉ ਨਦਰਿ ਕਰਮੁ ਤਿਨ ਕਾਰ",
+   "prompt": "If power is not ours and recognition is given, why does Jap end with a workshop? What would be lost if pauri 38 were left out?",
+   "parts": [
+    {
+     "walk": {
+      "verse": "Pauri 38",
+      "lines": [
+       1,
+       7
+      ],
+      "title": "Pauri 38, in four movements",
+      "steps": [
+       {
+        "k": "The workshop",
+        "t": "A goldsmith’s shop where every tool is a way of living. Five lines of making.",
+        "hl": [
+         "ਜਤੁ",
+         "ਧੀਰਜੁ",
+         "ਮਤਿ",
+         "ਭਉ",
+         "ਭਾਉ"
+        ],
+        "ln": [
+         1,
+         4
+        ]
+       },
+       {
+        "k": "ਘੜੀਐ",
+        "t": "The Sabad is struck in the true mint. The verb is one of shaping.",
+        "hl": [
+         "ਘੜੀਐ",
+         "ਸਬਦੁ",
+         "ਟਕਸਾਲ"
+        ],
+        "ln": 5
+       },
+       {
+        "k": "ਤਿਨ ਕਾਰ",
+        "t": "Whose work is this? Those on whom ਨਦਰਿ and ਕਰਮੁ rest. The workshop is not closed when grace is named.",
+        "hl": [
+         "ਨਦਰਿ",
+         "ਕਰਮੁ",
+         "ਤਿਨ",
+         "ਕਾਰ"
+        ],
+        "ln": 6
+       },
+       {
+        "k": "ਨਿਹਾਲ",
+        "t": "The last line of the last pauri: under the gracious glance.",
+        "hl": [
+         "ਨਦਰੀ",
+         "ਨਦਰਿ",
+         "ਨਿਹਾਲ"
+        ],
+        "ln": 7
+       }
+      ],
+      "by": "line"
+     }
+    },
+    {
+     "md": "Effort is neither",
+     "h2": "The workshop is kept, and so is the gracious glance"
+    },
+    {
+     "verse": "Closing salok",
+     "lines": [
+      4,
+      7
+     ],
+     "hl": [
+      "ਕਰਮੀ ਆਪੋ ਆਪਣੀ",
+      "ਕੇ ਨੇੜੈ ਕੇ ਦੂਰਿ",
+      "ਮਸਕਤਿ ਘਾਲਿ",
+      "ਕੇਤੀ ਛੁਟੀ ਨਾਲਿ"
+     ],
+     "h": "The closing salok"
+    },
+    {
+     "md": "A concrete scribing analogy",
+     "h2": "The study’s own picture: two scribes"
+    }
+   ]
+  },
+  {
+   "s": "Limits",
+   "t": "What the study does not claim",
+   "g": "ਗਇਆ ਜਾਪੈ ਜਾਇ",
+   "prompt": "The study says power is not independently owned. The word “independent” is not in pauri 33. Is the study entitled to it? What in the pauri would you point to?",
+   "parts": [
+    {
+     "objections": "all",
+     "h2": "Four objections"
+    },
+    {
+     "misreads": "all"
+    },
+    {
+     "voice": "all",
+     "h2": "Who speaks, and who acts, in each pauri"
+    },
+    {
+     "deps": true,
+     "h2": "How the passages lean on each other"
+    }
+   ]
+  },
+  {
+   "s": "Present",
+   "t": "Present understanding: capacity that is not owned, recognition that is not rank",
+   "g": "ਜੋਰੁ • ਨੀਸਾਣੁ",
+   "prompt": "",
+   "parts": [
+    {
+     "resolve": [
+      {
+       "md": "Present understanding",
+       "h2": "The present reading"
+      }
+     ]
+    },
+    {
+     "figure": true
+    },
+    {
+     "examples": {
+      "title": "Three everyday pictures of strength that is real and not owned",
+      "items": [
+       {
+        "pic": "string",
+        "h": "A string and the hand",
+        "t": "A plucked string sounds, and the sound is truly that string’s, at its own pitch. No string plays itself. Pauri 33 does not say that nothing sounds. It says where the power to sound lies: ਜਿਸੁ ਹਥਿ ਜੋਰੁ.",
+        "stops": "A string has no part in how it is tuned or kept. Pauri 34 weighs conduct, and pauri 38 gives a workshop. The study calls the human part dependent participation, which is more than a string has."
+       },
+       {
+        "pic": "mirror",
+        "h": "Bright without owning the light",
+        "t": "A mirror in the sun is bright, and brighter than the wall beside it. The difference is real. The mirror did not make the light. Pauri 37 speaks the same way: warriors of great strength, and in them ਰਾਮੁ, filled full. The strength is affirmed. Ownership of it is not.",
+        "stops": "A mirror cannot be asked where it was pointing. Jap keeps the weighing of conduct, ਕਰਮੀ ਕਰਮੀ ਹੋਇ ਵੀਚਾਰੁ, in the pauri straight after the one that denies owned power."
+       },
+       {
+        "pic": "anvil",
+        "h": "The goldsmith’s shop",
+        "t": "Pauri 38 pictures a goldsmith’s shop, with patience as the smith and understanding as the anvil. The work is real work. Then the pauri says whose it is: those on whom the gracious glance rests. Naming the glance does not shut the shop.",
+        "stops": "A smith owns the tools and sells what is made. Pauri 38 gives the work to those on whom ਨਦਰਿ and ਕਰਮੁ rest, and pauri 33 has already said in whose hand the ਜੋਰੁ lies. The effort is real, and it makes no claim."
+       }
+      ]
+     }
+    },
+    {
+     "glossary": "all"
+    },
+    {
+     "md": "As a scribe",
+     "h2": "As a scribe"
+    },
+    {
+     "remaining": true
+    },
+    {
+     "notes": true
+    },
+    {
+     "status": true
+    }
+   ]
+  }
+ ]
+}

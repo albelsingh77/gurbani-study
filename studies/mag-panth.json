@@ -1,0 +1,767 @@
+{
+ "question_id": "AQ-7c3b1e5bc98920fe1561852f",
+ "slug": "mag-panth",
+ "short": "ਮਗੁ ਨ ਚਲੈ ਪੰਥੁ",
+ "source": "Jap, pauri 14",
+ "lines": [
+  "ਮੰਨੈ ਮਗੁ ਨ ਚਲੈ ਪੰਥੁ ॥",
+  "ਭਰਮੁ ਜਰਾਇ ਚਰਾਈ ਬਿਭੂਤਾ ਪੰਥੁ ਏਕੁ ਕਰਿ ਪੇਖਿਆ ॥"
+ ],
+ "unused": [
+  "Source text and boundaries",
+  "Voice, agency, mood and line dependencies",
+  "Living glossary",
+  "Strong objections",
+  "Misreads and source-based guards",
+  "Comparison with archived context",
+  "Remaining questions"
+ ],
+ "checked_lines": [
+  {
+   "text": "ਹੁਕਮੀ ਹੁਕਮੁ ਚਲਾਏ ਰਾਹੁ ॥",
+   "ang": 2,
+   "checked": "SGGS Ang 2, 2026-12-04"
+  },
+  {
+   "text": "ਸੁਣਿਐ ਅੰਧੇ ਪਾਵਹਿ ਰਾਹੁ ॥",
+   "ang": 3,
+   "checked": "SGGS Ang 3, 2026-12-04"
+  },
+  {
+   "text": "ਏਤੁ ਰਾਹਿ ਪਤਿ ਪਵੜੀਆ ਚੜੀਐ ਹੋਇ ਇਕੀਸ ॥",
+   "ang": 7,
+   "checked": "SGGS Ang 7, 2026-12-04"
+  }
+ ],
+ "terms": [
+  {
+   "g": "ਮੰਨੈ",
+   "e": "on accepting; the study reads it as a condition that frames each line",
+   "p": 1
+  },
+  {
+   "g": "ਮਾਰਗਿ",
+   "e": "on the path",
+   "p": 1
+  },
+  {
+   "g": "ਮਗੁ",
+   "e": "path, road",
+   "p": 1
+  },
+  {
+   "g": "ਪੰਥੁ",
+   "e": "a path, or an order that follows one; in this line possibly the one who walks",
+   "p": 1
+  },
+  {
+   "g": "ਸਨਬੰਧੁ",
+   "e": "bond, relationship",
+   "p": 2
+  },
+  {
+   "g": "ਪੰਥੀ",
+   "e": "one who belongs to a ਪੰਥ",
+   "p": 4
+  },
+  {
+   "g": "ਜੋਗ ਜੁਗਤਿ",
+   "e": "the way of yoga",
+   "p": 5
+  }
+ ],
+ "pages": [
+  {
+   "s": "Tension",
+   "t": "A path kept and a path not walked, in one pauri",
+   "g": "ਮੰਨੈ ਮਗੁ ਨ ਚਲੈ ਪੰਥੁ",
+   "lede": "Pauri 14 says the one who accepts meets no block on the path. Two lines later it says ਮਗੁ ਨ ਚਲੈ ਪੰਥੁ. In pauri 28 a yogi is called ਆਈ ਪੰਥੀ. Is Jap saying something about paths and orders, and does one line explain the other?",
+   "prompt": "Line 1 keeps a path. Line 3 has ਨ ਚਲੈ. Before reading on: what do you think is not walked, and by whom?",
+   "parts": [
+    {
+     "align": {
+      "title": "The first four lines of pauri 14, word under word",
+      "slots": [
+       {
+        "k": "ਮੰਨੈ",
+        "t": "Every line opens with the same word."
+       },
+       {
+        "k": "What follows",
+        "t": "A path with no block on it. Going with honour. Something that is not walked. A bond with ਧਰਮ. Two of the four lines have ਨ."
+       }
+      ],
+      "rows": [
+       {
+        "verse": "Pauri 14",
+        "line": 1,
+        "cut": [
+         1
+        ]
+       },
+       {
+        "verse": "Pauri 14",
+        "line": 2,
+        "cut": [
+         1
+        ]
+       },
+       {
+        "verse": "Pauri 14",
+        "line": 3,
+        "cut": [
+         1
+        ]
+       },
+       {
+        "verse": "Pauri 14",
+        "line": 4,
+        "cut": [
+         1
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "facing": [
+      {
+       "verse": "Pauri 14",
+       "lines": [
+        3,
+        3
+       ],
+       "hl": [
+        "ਪੰਥੁ"
+       ],
+       "h": "Pauri 14, line 3"
+      },
+      {
+       "verse": "Pauri 28",
+       "lines": [
+        3,
+        3
+       ],
+       "hl": [
+        "ਪੰਥੀ"
+       ],
+       "h": "Pauri 28, line 3"
+      }
+     ]
+    },
+    {
+     "map": {
+      "of": "jap",
+      "title": "Where the two lines stand in Jap",
+      "sets": [
+       {
+        "k": "ਮਗੁ ਨ ਚਲੈ ਪੰਥੁ"
+       },
+       {
+        "k": "ਆਈ ਪੰਥੀ"
+       }
+      ],
+      "marks": [
+       {
+        "at": 14,
+        "set": 0,
+        "g": "ਮਗੁ ਨ ਚਲੈ ਪੰਥੁ",
+        "t": "the third of the four ਮੰਨੈ pauris"
+       },
+       {
+        "at": 28,
+        "set": 1,
+        "g": "ਆਈ ਪੰਥੀ",
+        "t": "the first pauri that ends with ਆਦੇਸੁ"
+       }
+      ],
+      "intro": "The two lines stand fourteen pauris apart. ਪੰਥੁ and ਪੰਥੀ look alike, and the question asks whether one line bears on the other."
+     }
+    }
+   ]
+  },
+  {
+   "s": "ਮੰਨੈ",
+   "t": "The setting: four pauris of ਮੰਨੈ",
+   "g": "ਮੰਨੇ • ਮੰਨੈ • ਮੰਨਿ",
+   "prompt": "Each of the four pauris ends by saying how this is known: ਜੇ ਕੋ ਮੰਨਿ ਜਾਣੈ ਮਨਿ ਕੋਇ. What does that ending do to any quick definition of ਮੰਨੈ?",
+   "parts": [
+    {
+     "walk": {
+      "verse": "Pauri 14",
+      "lines": [
+       1,
+       6
+      ],
+      "title": "Pauri 14, in five movements",
+      "steps": [
+       {
+        "k": "ਮਾਰਗਿ",
+        "t": "On the path, no obstruction is met. The path is kept. What is negated is the block.",
+        "hl": [
+         "ਮਾਰਗਿ",
+         "ਠਾਕ",
+         "ਨ",
+         "ਪਾਇ"
+        ],
+        "ln": 1
+       },
+       {
+        "k": "ਪਤਿ ਸਿਉ",
+        "t": "Goes with honour, and openly.",
+        "hl": [
+         "ਪਤਿ",
+         "ਸਿਉ",
+         "ਪਰਗਟੁ",
+         "ਜਾਇ"
+        ],
+        "ln": 2
+       },
+       {
+        "k": "ਨ ਚਲੈ",
+        "t": "The line in question. Here ਨ stands before the verb of walking.",
+        "hl": [
+         "ਮਗੁ",
+         "ਨ",
+         "ਚਲੈ",
+         "ਪੰਥੁ"
+        ],
+        "ln": 3
+       },
+       {
+        "k": "ਸਨਬੰਧੁ",
+        "t": "A bond with ਧਰਮ. The line after the negative is a positive one.",
+        "hl": [
+         "ਧਰਮ",
+         "ਸੇਤੀ",
+         "ਸਨਬੰਧੁ"
+        ],
+        "ln": 4
+       },
+       {
+        "k": "The ending",
+        "t": "Such is the Name, ਨਿਰੰਜਨੁ. If anyone, accepting, comes to know it within. These two lines close all four pauris.",
+        "hl": [
+         "ਨਾਮੁ",
+         "ਨਿਰੰਜਨੁ",
+         "ਮੰਨਿ",
+         "ਜਾਣੈ",
+         "ਮਨਿ"
+        ],
+        "ln": [
+         5,
+         6
+        ]
+       }
+      ],
+      "by": "line"
+     }
+    },
+    {
+     "md": "Evidence-led investigation",
+     "paras": [
+      1,
+      1
+     ],
+     "h2": "ਮੰਨੈ is known by its effects"
+    },
+    {
+     "verse": "Pauri 12",
+     "hl": [
+      "ਮੰਨੇ",
+      "ਕਹੀ ਨ ਜਾਇ"
+     ],
+     "h": "Pauri 12"
+    },
+    {
+     "facing": [
+      {
+       "verse": "Pauri 13",
+       "hl": [
+        "ਮੰਨੈ",
+        "ਸੁਰਤਿ",
+        "ਮਨਿ ਬੁਧਿ"
+       ],
+       "h": "Pauri 13"
+      },
+      {
+       "verse": "Pauri 15",
+       "hl": [
+        "ਮੰਨੈ",
+        "ਪਰਵਾਰੈ ਸਾਧਾਰੁ",
+        "ਤਰੈ ਤਾਰੇ"
+       ],
+       "h": "Pauri 15"
+      }
+     ]
+    },
+    {
+     "tally": {
+      "h2": "The word at the head of the line",
+      "title": "Lines that open with ਮੰਨੈ",
+      "unit": "line",
+      "rows": [
+       {
+        "label": "Pauri 12",
+        "n": 0,
+        "t": "it has ਮੰਨੇ instead, in lines 1 and 4"
+       },
+       {
+        "label": "Pauri 13",
+        "n": 4,
+        "t": "lines 1 to 4"
+       },
+       {
+        "label": "Pauri 14",
+        "n": 4,
+        "t": "lines 1 to 4"
+       },
+       {
+        "label": "Pauri 15",
+        "n": 4,
+        "t": "lines 1 to 4"
+       }
+      ],
+      "sum": "Twelve lines open with ਮੰਨੈ. All four pauris close on the same two lines, and the last of them has a third form, ਮੰਨਿ."
+     }
+    },
+    {
+     "grammar": [
+      0
+     ],
+     "h2": "The study’s note on the three forms"
+    }
+   ]
+  },
+  {
+   "s": "The line",
+   "t": "The line itself: ਮਗੁ ਨ ਚਲੈ ਪੰਥੁ",
+   "g": "ਮਗੁ • ਪੰਥੁ",
+   "prompt": "The line has two nouns and one verb, and no word that says how the nouns relate. Which of the three readings needs the least added to the line?",
+   "parts": [
+    {
+     "walk": {
+      "verse": "Pauri 14",
+      "lines": [
+       3,
+       3
+      ],
+      "title": "Three ways of taking the line",
+      "steps": [
+       {
+        "k": "A. Two things not walked",
+        "t": "ਮਗੁ and ਪੰਥੁ are both what is not walked. They may be near-synonyms, or a pair said together. The study keeps this open.",
+        "hl": [
+         "ਮਗੁ",
+         "ਪੰਥੁ"
+        ]
+       },
+       {
+        "k": "B. ਪੰਥੁ as the walker",
+        "t": "ਪੰਥੁ is the one walking, a path-goer, and ਮਗੁ is what is not walked. The form allows it. If so, the line does not set two kinds of road against each other.",
+        "hl": [
+         "ਪੰਥੁ",
+         "ਚਲੈ"
+        ]
+       },
+       {
+        "k": "C. The orders’ roads",
+        "t": "The road of the separate orders is not walked. The study finds this plausible, more so beside pauri 28. It notes that the line has no word meaning customary, empty or other.",
+        "hl": [
+         "ਮਗੁ",
+         "ਪੰਥੁ"
+        ]
+       }
+      ],
+      "mode": "readings",
+      "intro": "Choose a reading to see which words it turns on. The study’s account follows below."
+     }
+    },
+    {
+     "md": "Evidence-led investigation",
+     "paras": [
+      0,
+      0
+     ],
+     "h2": "Movement is not rejected"
+    },
+    {
+     "align": {
+      "title": "Line 1 and line 3, word under word",
+      "slots": [
+       {
+        "k": "ਮੰਨੈ",
+        "t": "The same opening."
+       },
+       {
+        "k": "The path word",
+        "t": "ਮਾਰਗਿ ends with a sihari: on the path. ਮਗੁ ends with an aunkar: the path, named as a thing. The study says the two endings give grammar. They do not hand us a good road and a bad one."
+       },
+       {
+        "k": "What follows",
+        "t": "In line 1 the ਨ goes with meeting a block: none is met. In line 3 it goes with ਚਲੈ: is not walked."
+       }
+      ],
+      "rows": [
+       {
+        "verse": "Pauri 14",
+        "line": 1,
+        "cut": [
+         1,
+         2
+        ]
+       },
+       {
+        "verse": "Pauri 14",
+        "line": 3,
+        "cut": [
+         1,
+         2
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "md": "Form-level analysis",
+     "paras": [
+      0,
+      0
+     ],
+     "skip": true
+    },
+    {
+     "md": "Form-level analysis",
+     "paras": [
+      1,
+      1
+     ],
+     "h2": "Why the alternatives matter"
+    },
+    {
+     "grammar": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "h2": "The study’s notes, form by form"
+    },
+    {
+     "map": {
+      "of": "jap",
+      "title": "Path words across Jap",
+      "sets": [
+       {
+        "k": "a word for path or way"
+       },
+       {
+        "k": "the ਮੰਨੈ pauris"
+       }
+      ],
+      "marks": [
+       {
+        "at": 3,
+        "set": 0,
+        "g": "ਰਾਹੁ",
+        "t": "Hukam keeps the way going"
+       },
+       {
+        "at": 11,
+        "set": 0,
+        "g": "ਰਾਹੁ",
+        "t": "by hearing, the blind find the way"
+       },
+       {
+        "at": 14,
+        "set": 0,
+        "g": "ਮਾਰਗਿ • ਮਗੁ • ਪੰਥੁ",
+        "t": "three path words in one pauri"
+       },
+       {
+        "at": 28,
+        "set": 0,
+        "g": "ਪੰਥੀ",
+        "t": "one who belongs to a ਪੰਥ"
+       },
+       {
+        "at": 32,
+        "set": 0,
+        "g": "ਰਾਹਿ",
+        "t": "on this way the steps are climbed"
+       },
+       {
+        "at": "12-15",
+        "set": 1,
+        "g": "ਮੰਨੇ • ਮੰਨੈ",
+        "t": "four pauris with one shared ending"
+       }
+      ],
+      "h2": "Where Jap speaks of a path",
+      "intro": "The panel below reads these lines one by one."
+     }
+    },
+    {
+     "deep": "paths"
+    }
+   ]
+  },
+  {
+   "s": "Pauri 28",
+   "t": "Pauri 28: ਪੰਥੀ, another form in another build",
+   "g": "ਆਈ ਪੰਥੀ ਸਗਲ ਜਮਾਤੀ",
+   "prompt": "ਪੰਥੁ and ਪੰਥੀ share a root. Is that enough to read pauri 14 through pauri 28? What else do the two lines share, if anything?",
+   "parts": [
+    {
+     "align": {
+      "title": "ਪੰਥੁ and ਪੰਥੀ, each in its line",
+      "slots": [
+       {
+        "k": "Before",
+        "t": "In pauri 14 the word closes the line, after the verb. In pauri 28 it is the second word."
+       },
+       {
+        "k": "The word",
+        "t": "One root in two written forms. The study will not argue from the shared root."
+       },
+       {
+        "k": "After",
+        "t": "Nothing follows ਪੰਥੁ. After ਪੰਥੀ come ਸਗਲ ਜਮਾਤੀ, and then the mind."
+       }
+      ],
+      "rows": [
+       {
+        "verse": "Pauri 14",
+        "line": 3,
+        "cut": [
+         4,
+         5
+        ]
+       },
+       {
+        "verse": "Pauri 28",
+        "line": 3,
+        "cut": [
+         1,
+         2
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "verse": "Pauri 28",
+     "hl": [
+      "ਸੰਤੋਖੁ",
+      "ਧਿਆਨ",
+      "ਪਰਤੀਤਿ",
+      "ਆਈ ਪੰਥੀ ਸਗਲ ਜਮਾਤੀ",
+      "ਮਨਿ ਜੀਤੈ",
+      "ਤਿਸੈ"
+     ],
+     "h": "Pauri 28"
+    },
+    {
+     "md": "Evidence-led investigation",
+     "paras": [
+      2,
+      2
+     ],
+     "h2": "Belonging turned towards the mind"
+    },
+    {
+     "grammar": [
+      6
+     ],
+     "h2": "The study’s note on the phrase"
+    }
+   ]
+  },
+  {
+   "s": "Gauree",
+   "t": "Gauree, Ang 208: ਪੰਥੁ said with approval",
+   "g": "ਪੰਥੁ ਏਕੁ ਕਰਿ ਪੇਖਿਆ",
+   "prompt": "Here the very form ਪੰਥੁ is spoken with approval. What stands beside it in this sabad that is missing from line 3 of pauri 14?",
+   "parts": [
+    {
+     "verse": "Complete Sabad 5|11|132, including heading and Rahao",
+     "lines": [
+      2,
+      3
+     ],
+     "hl": [
+      "ਜੋਗ ਜੁਗਤਿ",
+      "ਗੁਰ ਤੇ",
+      "ਸਤਿਗੁਰ ਸਬਦਿ"
+     ],
+     "h": "The Rahao"
+    },
+    {
+     "walk": {
+      "verse": "Complete Sabad 5|11|132, including heading and Rahao",
+      "lines": [
+       4,
+       13
+      ],
+      "title": "The stanzas, a step at a time",
+      "steps": [
+       {
+        "k": "ਮੁੰਦ੍ਰਾ",
+        "t": "The Guru’s teaching is the earrings in the ears. A yogi’s kit is recast, as in Jap 28.",
+        "hl": [
+         "ਦੀਖਿਆ",
+         "ਗੁਰ",
+         "ਮੁੰਦ੍ਰਾ",
+         "ਕਾਨੀ"
+        ],
+        "ln": 5
+       },
+       {
+        "k": "ਬਿਭੂਤਾ",
+        "t": "Doubt is burnt, and that is the ash worn.",
+        "hl": [
+         "ਭਰਮੁ",
+         "ਜਰਾਇ",
+         "ਬਿਭੂਤਾ"
+        ],
+        "ln": 8
+       },
+       {
+        "k": "ਪੰਥੁ ਏਕੁ",
+        "t": "The same written form as in pauri 14, and here it is owned: ਪੰਥੁ, with ਏਕੁ beside it, and a verb of seeing.",
+        "hl": [
+         "ਪੰਥੁ",
+         "ਏਕੁ",
+         "ਕਰਿ",
+         "ਪੇਖਿਆ"
+        ],
+        "ln": 8
+       },
+       {
+        "k": "ਡੰਡਾ",
+        "t": "Reflection on what is essential is kept as the staff, and the method is the Name.",
+        "hl": [
+         "ਤਤੁ",
+         "ਬੀਚਾਰੁ",
+         "ਡੰਡਾ",
+         "ਜੁਗਤਿ",
+         "ਨਾਮੁ"
+        ],
+        "ln": 11
+       },
+       {
+        "k": "ਐਸਾ ਜੋਗੀ",
+        "t": "Such a yogi is honoured: one who cuts the bonds of maya. The name yogi is kept.",
+        "hl": [
+         "ਐਸਾ",
+         "ਜੋਗੀ",
+         "ਬੰਧਨ",
+         "ਕਾਟੈ"
+        ],
+        "ln": 12
+       }
+      ]
+     }
+    },
+    {
+     "md": "Evidence-led investigation",
+     "paras": [
+      3,
+      3
+     ],
+     "h2": "ਪੰਥੁ is not a bad word in itself"
+    },
+    {
+     "grammar": [
+      7
+     ],
+     "h2": "The study’s note on the phrase"
+    }
+   ]
+  },
+  {
+   "s": "Limits",
+   "t": "What the comparison does not prove",
+   "g": "ਨ ਚਲੈ",
+   "prompt": "The study will not say that ਮਗੁ is a worldly road and ਪੰਥੁ a sectarian one. What in the line would it need to see before saying so?",
+   "parts": [
+    {
+     "objections": "all",
+     "h2": "Four objections"
+    },
+    {
+     "misreads": "all"
+    },
+    {
+     "voice": "all",
+     "h2": "Who speaks in each passage"
+    },
+    {
+     "deps": true,
+     "h2": "How the lines lean on each other"
+    }
+   ]
+  },
+  {
+   "s": "Present",
+   "t": "Present understanding: the path stays; the manner of walking is tested",
+   "g": "ਮਾਰਗਿ • ਮਗੁ • ਪੰਥੁ",
+   "prompt": "",
+   "parts": [
+    {
+     "resolve": [
+      {
+       "md": "Present understanding",
+       "h2": "The present reading"
+      }
+     ]
+    },
+    {
+     "figure": true
+    },
+    {
+     "examples": {
+      "title": "Three everyday pictures of a path and how it is walked",
+      "items": [
+       {
+        "pic": "sign",
+        "h": "One lane closed, the road kept",
+        "t": "A sign that closes one lane does not close the road. Pauri 14 keeps the path in line 1, ਮਾਰਗਿ ਠਾਕ ਨ ਪਾਇ, and says ਨ ਚਲੈ of something in line 3. Whatever line 3 shuts, the traveller is still travelling, and line 4 gives the bond that goes with them.",
+        "stops": "A road sign names the lane it closes. Line 3 does not. It has no word for customary or for other, and the study leaves open even whether ਪੰਥੁ is a road or the one who walks."
+       },
+       {
+        "pic": "pen",
+        "h": "A correction carried into the next line",
+        "t": "The study’s own picture of ਮੰਨੈ is taking a correction into the next handwritten line, where merely nodding at it would change nothing on the page. ਮੰਨੈ is known by what the next line looks like.",
+        "stops": "A scribe can look at the next line and check it. Pauri 12 says the state of one who has accepted cannot be told, and all four pauris end ਜੇ ਕੋ ਮੰਨਿ ਜਾਣੈ ਮਨਿ ਕੋਇ. It is known within."
+       },
+       {
+        "pic": "ruled",
+        "h": "Ruled lines are not the writing",
+        "t": "Ruled lines keep a page straight, and belonging to a ਪੰਥ can be that kind of help. Gauree speaks of ਪੰਥੁ with approval where the Guru’s Sabad has made its meaning plain. The lines on the page are still not the writing. In the study’s words, membership of a scribing group is not the same as writing faithfully.",
+        "stops": "Ruled lines are the same for every writer and ask nothing of them. Jap 28 asks something of the one who belongs: ਸਗਲ ਜਮਾਤੀ, and ਮਨਿ ਜੀਤੈ."
+       }
+      ]
+     }
+    },
+    {
+     "glossary": "all"
+    },
+    {
+     "md": "First-person scribing application",
+     "h2": "As a scribe"
+    },
+    {
+     "remaining": true
+    },
+    {
+     "notes": true
+    },
+    {
+     "status": true
+    }
+   ]
+  }
+ ]
+}

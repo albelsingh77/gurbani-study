@@ -1045,6 +1045,485 @@
     }
    ],
    "parent": "eka-vaar"
+  },
+  {
+   "id": "panch-jamati",
+   "n": "8",
+   "title": "How does special recognition of ਪੰਚ relate to the wide fellowship expressed by ਸਗਲ ਜਮਾਤੀ, without turning either into a rigid human ranking?",
+   "source": "Jap, pauris 16 and 28",
+   "lines": [
+    "ਪੰਚ ਪਰਵਾਣ ਪੰਚ ਪਰਧਾਨੁ ॥",
+    "ਆਈ ਪੰਥੀ ਸਗਲ ਜਮਾਤੀ ਮਨਿ ਜੀਤੈ ਜਗੁ ਜੀਤੁ ॥"
+   ],
+   "where": [
+    "Jap, pauri 16, SGGS Ang 3",
+    "Jap, pauri 28, SGGS Ang 6"
+   ],
+   "status": "Provisional reading, revision 1: still open to correction",
+   "pages": [
+    {
+     "s": "Tension",
+     "t": "Some are named as accepted. All are named as fellows.",
+     "g": "ਪੰਚ ਪਰਵਾਣ • ਸਗਲ ਜਮਾਤੀ",
+     "prompt": "Before reading on: if some are singled out and everyone is a fellow, what would have to be true for both lines to stand? Try to answer without ranking anyone."
+    },
+    {
+     "s": "Pauri 16",
+     "t": "Pauri 16: where the praise of the ਪੰਚ leads",
+     "g": "ਪੰਚਾ ਕਾ ਗੁਰੁ ਏਕੁ ਧਿਆਨੁ",
+     "prompt": "The ਪੰਚ fill four lines of a pauri of twenty-four. Read the other twenty. Who is at the centre by the end, and what does that do to the praise at the start?"
+    },
+    {
+     "s": "Pauri 28",
+     "t": "Pauri 28: all as fellows, and the mind to be won",
+     "g": "ਮਨਿ ਜੀਤੈ ਜਗੁ ਜੀਤੁ",
+     "prompt": "ਸਗਲ ਜਮਾਤੀ is followed at once by ਮਨਿ ਜੀਤੈ. Why might those two stand in one line? Whose mind is in view?"
+    },
+    {
+     "s": "Pauris 33–34",
+     "t": "Pauris 33 and 34: no one high or low, and conduct still weighed",
+     "g": "ਉਤਮੁ ਨੀਚੁ ਨ ਕੋਇ",
+     "prompt": "Pauri 33 ends: no one is high or low. The next pauri speaks of the accepted, and of raw and ripe. Does 34 take back what 33 said? If not, what kind of difference does 34 keep?"
+    },
+    {
+     "s": "Siri Raag",
+     "t": "A sabad that says both: Siri Raag, Ang 62",
+     "g": "ਨੀਚੁ ਨ ਦੀਸੈ ਕੋਇ • ਵਿਰਲੇ ਕਉ ਸੋਝੀ",
+     "prompt": "Stanza 6 says no one is to be seen as low. Stanza 8 says understanding has come to a rare one. Both are in one sabad, under one Rahao. Can you say each in your own words so that neither cancels the other?"
+    },
+    {
+     "s": "Limits",
+     "t": "What the two lines do not say",
+     "g": "ਹੁਕਮੀ ਉਤਮੁ ਨੀਚੁ",
+     "prompt": "Which of the four objections is hardest to answer? Pauri 2 itself says ਹੁਕਮੀ ਉਤਮੁ ਨੀਚੁ. What keeps that line from undoing ਉਤਮੁ ਨੀਚੁ ਨ ਕੋਇ?"
+    },
+    {
+     "s": "Present",
+     "t": "Present understanding: two different things are being said",
+     "g": "ਪੰਚ • ਜਮਾਤੀ",
+     "prompt": ""
+    }
+   ]
+  },
+  {
+   "id": "panch",
+   "n": "8.1",
+   "title": "What is the referent of ਪੰਚ? A numeral, exemplary persons, or a technical category? What Gurbani parallels can decide?",
+   "source": "Jap, pauris 16 and 34",
+   "lines": [
+    "ਪੰਚ ਪਰਵਾਣ ਪੰਚ ਪਰਧਾਨੁ ॥",
+    "ਪੰਚਮਿ ਪੰਚ ਪ੍ਰਧਾਨ ਤੇ ਜਿਹ ਜਾਨਿਓ ਪਰਪੰਚੁ ॥"
+   ],
+   "where": [
+    "Jap, pauri 16, SGGS Ang 3",
+    "ਥਿਤੀ ਗਉੜੀ ਮਹਲਾ ੫, pauri 5, SGGS Ang 297"
+   ],
+   "status": "Provisional reading, revision 1: still open to correction",
+   "pages": [
+    {
+     "s": "Tension",
+     "t": "One word, three ways to take it",
+     "g": "ਪੰਚ",
+     "prompt": "Before reading on: what would you expect to find in the lines if ਪੰਚ were a count? What if it named a kind of person? Write down one test for each."
+    },
+    {
+     "s": "Pauri 16",
+     "t": "Pauri 16: what the forms can show, and what they cannot",
+     "g": "ਪੰਚ • ਪੰਚੇ • ਪੰਚਾ",
+     "prompt": "The verbs are plural. Does a plural verb tell you how many? Which word in these four lines is plainly a number?"
+    },
+    {
+     "s": "Thiti",
+     "t": "Thiti, Ang 297: the same pairing, and a clause that says who",
+     "g": "ਪੰਚ ਬਿਕਾਰ • ਪੰਚ ਪ੍ਰਧਾਨ",
+     "prompt": "ਪੰਚ comes twice within a few lines, once before ਬਿਕਾਰ and once before ਪ੍ਰਧਾਨ. What is different about the words that follow it each time?"
+    },
+    {
+     "s": "Soratth",
+     "t": "Soratth, Ang 600: here the five are named",
+     "g": "ਪੰਚ ਚੋਰ",
+     "prompt": "In Soratth the five are listed one by one. Jap 16 has no list. Is the missing list an accident, or is it evidence? What would it take to carry a list of five from one sabad into another?"
+    },
+    {
+     "s": "Back to Jap",
+     "t": "Back to Jap: pauris 33, 34 and 28",
+     "g": "ਤਿਥੈ ਸੋਹਨਿ ਪੰਚ ਪਰਵਾਣੁ",
+     "prompt": "Pauri 16 has ਪੰਚ ਪਰਵਾਣ. Pauri 34 has ਪੰਚ ਪਰਵਾਣੁ. What is the same around the word in the two lines, and what differs?"
+    },
+    {
+     "s": "Limits",
+     "t": "What the parallels do not settle",
+     "g": "ਪੰਚਮਿ ਪੰਚ",
+     "prompt": "The Thiti pauri is the fifth, and it opens ਪੰਚਮਿ ਪੰਚ. Is that a play on five? If it is, does it turn the ਪੰਚ into five people?"
+    },
+    {
+     "s": "Present",
+     "t": "Present understanding: read the neighbours before the number",
+     "g": "ਪੰਚ",
+     "prompt": ""
+    }
+   ],
+   "parent": "panch-jamati"
+  },
+  {
+   "id": "aai-panthi",
+   "n": "8.2",
+   "title": "How should ਆਈ ਪੰਥੀ be segmented and understood? What does ਸਗਲ ਜਮਾਤੀ qualify?",
+   "source": "Jap, pauri 28",
+   "lines": [
+    "ਆਈ ਪੰਥੀ ਸਗਲ ਜਮਾਤੀ ਮਨਿ ਜੀਤੈ ਜਗੁ ਜੀਤੁ ॥",
+    "ਏਕ ਦ੍ਰਿਸਟਿ ਕਰਿ ਸਮਸਰਿ ਜਾਣੈ ਜੋਗੀ ਕਹੀਐ ਸੋਈ ॥੧॥ ਰਹਾਉ ॥"
+   ],
+   "where": [
+    "Jap, pauri 28, SGGS Ang 6",
+    "ਸੂਹੀ ਮਹਲਾ ੧ ਘਰੁ ੭, SGGS Ang 730"
+   ],
+   "status": "Provisional reading, revision 1: still open to correction",
+   "pages": [
+    {
+     "s": "Tension",
+     "t": "One line, four words, and no verb to join them",
+     "g": "ਆਈ ਪੰਥੀ ਸਗਲ ਜਮਾਤੀ",
+     "prompt": "Supply the missing verb yourself. Write the first half of the line in your own words in as many ways as you can. Which way did you reach for first?"
+    },
+    {
+     "s": "Lines 1–2",
+     "t": "Before the line: a yogi’s kit, set beside other things",
+     "g": "ਮੁੰਦਾ ਸੰਤੋਖੁ",
+     "prompt": "Six times a thing a yogi wears or carries is set beside something that cannot be worn. The third line opens with the name of an order. What would you expect to be set beside that?"
+    },
+    {
+     "s": "The line",
+     "t": "The line itself: three ways of joining it",
+     "g": "ਆਈ ਪੰਥੀ • ਸਗਲ ਜਮਾਤੀ",
+     "prompt": "Two of the three readings sit close together and the third reverses them. What in the first two lines of the pauri helps you choose?"
+    },
+    {
+     "s": "Suhi",
+     "t": "Suhi, Ang 730: the same kit, and who is to be called a yogi",
+     "g": "ਏਕ ਦ੍ਰਿਸਟਿ ਕਰਿ ਸਮਸਰਿ ਜਾਣੈ",
+     "prompt": "Suhi’s Rahao says who is to be called a yogi. Where does it put the name: in what a person carries, or in something else? Read Jap’s line again with that in mind."
+    },
+    {
+     "s": "Kanra",
+     "t": "Kanra, Ang 1299: whose regard has changed?",
+     "g": "ਸਗਲ ਸੰਗਿ ਹਮ ਕਉ ਬਨਿ ਆਈ",
+     "prompt": "The speaker says: no one is an enemy to me, no one a stranger. Has everyone else changed, or has the speaker? What does your answer do to ਸਗਲ ਜਮਾਤੀ?"
+    },
+    {
+     "s": "Limits",
+     "t": "What the line does not say",
+     "g": "ਸਗਲ",
+     "prompt": "Does calling someone a fellow mean accepting whatever they do? Find the words in the two sabads that keep discernment in place."
+    },
+    {
+     "s": "Present",
+     "t": "Present understanding: belonging, tested by how one regards others",
+     "g": "ਆਈ ਪੰਥੀ • ਸਗਲ ਜਮਾਤੀ",
+     "prompt": ""
+    }
+   ],
+   "parent": "panch-jamati"
+  },
+  {
+   "id": "dargah-maan",
+   "n": "8.3",
+   "title": "Can the distinction between ਬਾਹਰਲੀ ਜਮਾਤ and ਦਰਗਹਿ ਮਾਨ be established from the text, or is that imported?",
+   "source": "Jap, pauris 16 and 28",
+   "lines": [
+    "ਪੰਚੇ ਪਾਵਹਿ ਦਰਗਹਿ ਮਾਨੁ ॥",
+    "ਅੰਦਰਹੁ ਝੂਠੇ ਪੈਜ ਬਾਹਰਿ ਦੁਨੀਆ ਅੰਦਰਿ ਫੈਲੁ ॥"
+   ],
+   "where": [
+    "Jap, pauri 16, SGGS Ang 3",
+    "ਆਸਾ ਕੀ ਵਾਰ, pauri 20, SGGS Ang 473"
+   ],
+   "status": "Provisional reading, revision 1: still open to correction",
+   "pages": [
+    {
+     "s": "Tension",
+     "t": "An outer fellowship, and honour at the court: is that contrast in the text?",
+     "g": "ਜਮਾਤੀ • ਦਰਗਹਿ ਮਾਨੁ",
+     "prompt": "Before reading on: think of someone who is honoured in public. Who gave the honour? Now read ਪੰਚੇ ਪਾਵਹਿ ਦਰਗਹਿ ਮਾਨੁ. Who gives it there? Does the line say?"
+    },
+    {
+     "s": "Pauri 16",
+     "t": "Pauri 16: honour that is received",
+     "g": "ਪੰਚੇ ਪਾਵਹਿ ਦਰਗਹਿ ਮਾਨੁ",
+     "prompt": "The verb is ਪਾਵਹਿ, they receive. What would change if the line had said they claim it, or they hold it?"
+    },
+    {
+     "s": "Pauri 28",
+     "t": "Pauri 28: is fellowship only outward?",
+     "g": "ਸਗਲ ਜਮਾਤੀ • ਮਨਿ ਜੀਤੈ",
+     "prompt": "If ਸਗਲ ਜਮਾਤੀ were only a matter of outward membership, why would the same line go on to the mind?"
+    },
+    {
+     "s": "Pauri 34",
+     "t": "Pauri 34: the bridge between the two",
+     "g": "ਤਿਥੈ ਸੋਹਨਿ ਪੰਚ ਪਰਵਾਣੁ",
+     "prompt": "Pauri 34 has many kinds of beings, a weighing of conduct, and the accepted, all in eleven lines. Who does the weighing? Is any person in the pauri given that work?"
+    },
+    {
+     "s": "Asa di Vaar",
+     "t": "Asa di Vaar: honour outside, and one court for you and me",
+     "g": "ਪੈਜ ਬਾਹਰਿ • ਦੀਬਾਨੁ ਏਕੋ",
+     "prompt": "The salok says honour outside can sit over falsehood within. Does it say that all public honour is false? What does ਹਮਾ ਤੁਮੑਾ ਮੇਲੁ do to the one who is reading it?"
+    },
+    {
+     "s": "Limits",
+     "t": "What the distinction does not license",
+     "g": "ਹਮਾ ਤੁਮੑਾ ਮੇਲੁ",
+     "prompt": "The study separates standing among people, lived fellowship, and recognition at the court. Which of the five misreadings would be easiest for you to slip into?"
+    },
+    {
+     "s": "Present",
+     "t": "Present understanding: three things, and none of them is a class of people",
+     "g": "ਮਾਨੁ • ਜਮਾਤੀ • ਪੈਜ",
+     "prompt": ""
+    }
+   ],
+   "parent": "panch-jamati"
+  },
+  {
+   "id": "tithai",
+   "n": "8.4",
+   "title": "Does ਤਿਥੈ in pauri 34 refer to the ਸਚਾ ਦਰਬਾਰੁ just named, and what does that referential link do to the force of ਪੰਚ ਪਰਵਾਣੁ?",
+   "source": "Jap, pauri 34",
+   "lines": [
+    "ਸਚਾ ਆਪਿ ਸਚਾ ਦਰਬਾਰੁ ॥",
+    "ਤਿਥੈ ਸੋਹਨਿ ਪੰਚ ਪਰਵਾਣੁ ॥"
+   ],
+   "where": [
+    "Jap, pauri 34, SGGS Ang 7",
+    "Jap, pauri 34, SGGS Ang 7, the next line"
+   ],
+   "status": "Provisional reading, revision 1: still open to correction",
+   "pages": [
+    {
+     "s": "Tension",
+     "t": "ਤਿਥੈ: there. Where?",
+     "g": "ਤਿਥੈ ਸੋਹਨਿ ਪੰਚ ਪਰਵਾਣੁ",
+     "prompt": "Which of the three did you pick, and why? Does the pauri give you a rule for choosing?"
+    },
+    {
+     "s": "The chain",
+     "t": "Inside pauri 34: from ਦਰਬਾਰੁ to ਤਿਥੈ to ਓਥੈ",
+     "g": "ਦਰਬਾਰੁ • ਤਿਥੈ • ਓਥੈ",
+     "prompt": "ਤਿਥੈ in line 8 and ਓਥੈ in line 10 are both pointing words. Do they point to the same thing? What in the lines makes you think so?"
+    },
+    {
+     "s": "The force",
+     "t": "What the pointer does to ਪੰਚ ਪਰਵਾਣੁ",
+     "g": "ਸੋਹਨਿ ਪੰਚ ਪਰਵਾਣੁ",
+     "prompt": "Read line 8 once without ਤਿਥੈ and once with it. What does the one word change about how the ਪੰਚ are spoken of?"
+    },
+    {
+     "s": "Pauri 36",
+     "t": "A control: ਤਿਥੈ in pauri 36",
+     "g": "ਤਿਥੈ ਘੜੀਐ",
+     "prompt": "In pauri 36 ਤਿਥੈ comes four times and does not always point to the same thing. What rule does the word seem to follow there? Apply your rule to pauri 34."
+    },
+    {
+     "s": "Fellowship",
+     "t": "Fellowship, the weighing, and the closing salok",
+     "g": "ਸਗਲ ਜਮਾਤੀ • ਹਦੂਰਿ",
+     "prompt": "Pauri 28 calls all fellows. Pauri 34 has some shining in the court. Is either line about the other’s subject? What does the last line of the closing salok add?"
+    },
+    {
+     "s": "Limits",
+     "t": "What the link does not decide",
+     "g": "ਗਇਆ ਜਾਪੈ ਜਾਇ",
+     "prompt": "The study is confident about what ਤਿਥੈ points to and careful about three things it does not settle. Before opening the objections, say what you think those three are."
+    },
+    {
+     "s": "Present",
+     "t": "Present understanding: recognition has an address",
+     "g": "ਤਿਥੈ",
+     "prompt": ""
+    }
+   ],
+   "parent": "panch-jamati"
+  },
+  {
+   "id": "karmi-nadri",
+   "n": "8.5",
+   "title": "What is the distinct grammatical contribution of ਕਰਮੀ ਕਰਮੀ, ਨਦਰੀ ਕਰਮਿ, and ਕਚ ਪਕਾਈ around the repeat of ਪੰਚ ਪਰਵਾਣੁ? Do not flatten forms and clauses into a doctrine of rank.",
+   "source": "Jap, pauri 34",
+   "lines": [
+    "ਕਰਮੀ ਕਰਮੀ ਹੋਇ ਵੀਚਾਰੁ ॥",
+    "ਨਦਰੀ ਕਰਮਿ ਪਵੈ ਨੀਸਾਣੁ ॥"
+   ],
+   "where": [
+    "Jap, pauri 34, SGGS Ang 7",
+    "Jap, pauri 34, SGGS Ang 7, later in the same pauri"
+   ],
+   "status": "Provisional reading, revision 1: still open to correction",
+   "pages": [
+    {
+     "s": "Tension",
+     "t": "Three phrases in five lines: three names for one thing?",
+     "g": "ਕਰਮੀ ਕਰਮੀ • ਨਦਰੀ ਕਰਮਿ • ਕਚ ਪਕਾਈ",
+     "prompt": "Before reading on: say in your own words what each of the three lines does. Are they three ways of saying one thing, or three different things?"
+    },
+    {
+     "s": "ਕਰਮੀ ਕਰਮੀ",
+     "t": "ਕਰਮੀ ਕਰਮੀ ਹੋਇ ਵੀਚਾਰੁ: what comes into examination?",
+     "g": "ਕਰਮੀ ਕਰਮੀ ਹੋਇ ਵੀਚਾਰੁ",
+     "prompt": "The line says weighing takes place. It does not say who weighs. What would be lost if a translation supplied a judge?"
+    },
+    {
+     "s": "ਨਦਰੀ ਕਰਮਿ",
+     "t": "ਨਦਰੀ ਕਰਮਿ ਪਵੈ ਨੀਸਾਣੁ: how does recognition come?",
+     "g": "ਨਦਰੀ ਕਰਮਿ ਪਵੈ ਨੀਸਾਣੁ",
+     "prompt": "Line 6 has ਕਰਮੀ. Line 9 has ਕਰਮਿ. Is the changed ending enough to change the sense? What else in line 9 would you look at before deciding?"
+    },
+    {
+     "s": "Pauris 4 and 38",
+     "t": "Two controls from inside Jap: pauris 4 and 38",
+     "g": "ਜਿਨ ਕਉ ਨਦਰਿ ਕਰਮੁ ਤਿਨ ਕਾਰ",
+     "prompt": "Pauri 38 gives a whole workshop of effort, and then says whose work it is. Does the last pair of lines cancel the workshop, or reward it, or neither?"
+    },
+    {
+     "s": "ਕਚ ਪਕਾਈ",
+     "t": "ਕਚ ਪਕਾਈ ਓਥੈ ਪਾਇ: what becomes apparent?",
+     "g": "ਕਚ ਪਕਾਈ ਓਥੈ ਪਾਇ",
+     "prompt": "A raw thing and a ripe thing really are different. Does saying so make two kinds of people? What would the line have to add before it did?"
+    },
+    {
+     "s": "Limits",
+     "t": "Keeping the clauses apart",
+     "g": "ਹੋਇ • ਪਵੈ • ਪਾਇ",
+     "prompt": "Conduct and grace may well be connected. Does the pauri say which comes first, or whether one is enough for the other? What do we add if we say so for it?"
+    },
+    {
+     "s": "Present",
+     "t": "Present understanding: three relationships, and no ladder",
+     "g": "ਵੀਚਾਰੁ • ਨੀਸਾਣੁ • ਕਚ ਪਕਾਈ",
+     "prompt": ""
+    }
+   ],
+   "parent": "panch-jamati"
+  },
+  {
+   "id": "mag-panth",
+   "n": "8.6",
+   "title": "Does the construction ਮੰਨੈ ਮਗੁ ਨ ਚਲੈ ਪੰਥੁ make a distinction about path or customary orders that is relevant to ਆਈ ਪੰਥੀ? Requires form-level comparison, not shared-stem inference.",
+   "source": "Jap, pauri 14",
+   "lines": [
+    "ਮੰਨੈ ਮਗੁ ਨ ਚਲੈ ਪੰਥੁ ॥",
+    "ਭਰਮੁ ਜਰਾਇ ਚਰਾਈ ਬਿਭੂਤਾ ਪੰਥੁ ਏਕੁ ਕਰਿ ਪੇਖਿਆ ॥"
+   ],
+   "where": [
+    "Jap, pauri 14, SGGS Ang 3",
+    "ਗਉੜੀ ਮਹਲਾ ੫, SGGS Ang 208"
+   ],
+   "status": "Provisional reading, revision 1: still open to correction",
+   "pages": [
+    {
+     "s": "Tension",
+     "t": "A path kept and a path not walked, in one pauri",
+     "g": "ਮੰਨੈ ਮਗੁ ਨ ਚਲੈ ਪੰਥੁ",
+     "prompt": "Line 1 keeps a path. Line 3 has ਨ ਚਲੈ. Before reading on: what do you think is not walked, and by whom?"
+    },
+    {
+     "s": "ਮੰਨੈ",
+     "t": "The setting: four pauris of ਮੰਨੈ",
+     "g": "ਮੰਨੇ • ਮੰਨੈ • ਮੰਨਿ",
+     "prompt": "Each of the four pauris ends by saying how this is known: ਜੇ ਕੋ ਮੰਨਿ ਜਾਣੈ ਮਨਿ ਕੋਇ. What does that ending do to any quick definition of ਮੰਨੈ?"
+    },
+    {
+     "s": "The line",
+     "t": "The line itself: ਮਗੁ ਨ ਚਲੈ ਪੰਥੁ",
+     "g": "ਮਗੁ • ਪੰਥੁ",
+     "prompt": "The line has two nouns and one verb, and no word that says how the nouns relate. Which of the three readings needs the least added to the line?"
+    },
+    {
+     "s": "Pauri 28",
+     "t": "Pauri 28: ਪੰਥੀ, another form in another build",
+     "g": "ਆਈ ਪੰਥੀ ਸਗਲ ਜਮਾਤੀ",
+     "prompt": "ਪੰਥੁ and ਪੰਥੀ share a root. Is that enough to read pauri 14 through pauri 28? What else do the two lines share, if anything?"
+    },
+    {
+     "s": "Gauree",
+     "t": "Gauree, Ang 208: ਪੰਥੁ said with approval",
+     "g": "ਪੰਥੁ ਏਕੁ ਕਰਿ ਪੇਖਿਆ",
+     "prompt": "Here the very form ਪੰਥੁ is spoken with approval. What stands beside it in this sabad that is missing from line 3 of pauri 14?"
+    },
+    {
+     "s": "Limits",
+     "t": "What the comparison does not prove",
+     "g": "ਨ ਚਲੈ",
+     "prompt": "The study will not say that ਮਗੁ is a worldly road and ਪੰਥੁ a sectarian one. What in the line would it need to see before saying so?"
+    },
+    {
+     "s": "Present",
+     "t": "Present understanding: the path stays; the manner of walking is tested",
+     "g": "ਮਾਰਗਿ • ਮਗੁ • ਪੰਥੁ",
+     "prompt": ""
+    }
+   ],
+   "parent": "panch-jamati"
+  },
+  {
+   "id": "jor-panch",
+   "n": "8.7",
+   "title": "How does ਪੰਚ ਪਰਵਾਣੁ after ਉਤਮੁ ਨੀਚੁ ਨ ਕੋਇ relate to the no-independent-ਜੋਰੁ argument of pauri 33 and the ਕਰਮੀ/ਨਦਰੀ sequence of pauri 34?",
+   "source": "Jap, pauris 33 and 34",
+   "lines": [
+    "ਨਾਨਕ ਉਤਮੁ ਨੀਚੁ ਨ ਕੋਇ ॥੩੩॥",
+    "ਤਿਥੈ ਸੋਹਨਿ ਪੰਚ ਪਰਵਾਣੁ ॥"
+   ],
+   "where": [
+    "Jap, pauri 33, SGGS Ang 7",
+    "Jap, pauri 34, SGGS Ang 7"
+   ],
+   "status": "Provisional reading, revision 1: still open to correction",
+   "pages": [
+    {
+     "s": "Tension",
+     "t": "No one high or low. In the next pauri, the accepted.",
+     "g": "ਉਤਮੁ ਨੀਚੁ ਨ ਕੋਇ • ਪੰਚ ਪਰਵਾਣੁ",
+     "prompt": "Before reading on: does pauri 34 take back the last line of pauri 33? If you think not, say what kind of difference pauri 34 speaks of that pauri 33 did not deny."
+    },
+    {
+     "s": "Pauri 33",
+     "t": "Pauri 33: what is denied, and where the power is placed",
+     "g": "ਜਿਸੁ ਹਥਿ ਜੋਰੁ",
+     "prompt": "The list has speaking and silence, asking and giving, living and dying. It denies power over both sides of each pair. What does that tell you about what is being denied?"
+    },
+    {
+     "s": "Pauri 34",
+     "t": "Pauri 34: differences kept, in a true setting",
+     "g": "ਹੋਇ • ਸੋਹਨਿ • ਪਵੈ • ਪਾਇ",
+     "prompt": "Follow the verbs: ਹੋਇ, ਸੋਹਨਿ, ਪਵੈ, ਪਾਇ. Who or what is the subject of each? Is any of them a person claiming something?"
+    },
+    {
+     "s": "Pauris 2 and 37",
+     "t": "The strongest counterevidence, from inside Jap",
+     "g": "ਹੁਕਮੀ ਉਤਮੁ ਨੀਚੁ • ਬਾਣੀ ਜੋਰੁ",
+     "prompt": "Pauri 2 says ਹੁਕਮੀ ਉਤਮੁ ਨੀਚੁ. Pauri 33 says ਉਤਮੁ ਨੀਚੁ ਨ ਕੋਇ. Pauri 37 says ਬਾਣੀ ਜੋਰੁ. Can all three be true at once? What would each have to mean?"
+    },
+    {
+     "s": "Effort",
+     "t": "Effort: neither a purchase nor an illusion",
+     "g": "ਜਿਨ ਕਉ ਨਦਰਿ ਕਰਮੁ ਤਿਨ ਕਾਰ",
+     "prompt": "If power is not ours and recognition is given, why does Jap end with a workshop? What would be lost if pauri 38 were left out?"
+    },
+    {
+     "s": "Limits",
+     "t": "What the study does not claim",
+     "g": "ਗਇਆ ਜਾਪੈ ਜਾਇ",
+     "prompt": "The study says power is not independently owned. The word “independent” is not in pauri 33. Is the study entitled to it? What in the pauri would you point to?"
+    },
+    {
+     "s": "Present",
+     "t": "Present understanding: capacity that is not owned, recognition that is not rank",
+     "g": "ਜੋਰੁ • ਨੀਸਾਣੁ",
+     "prompt": ""
+    }
+   ],
+   "parent": "panch-jamati"
   }
  ],
  "terms": [
@@ -1887,6 +2366,516 @@
      5
     ]
    ]
+  },
+  {
+   "g": "ਪੰਚ",
+   "e": "those named in pauri 16 as accepted and foremost; who they are, and whether the word counts five, the study leaves open",
+   "refs": [
+    [
+     "panch-jamati",
+     2
+    ]
+   ]
+  },
+  {
+   "g": "ਪਰਵਾਣ",
+   "e": "accepted, found acceptable",
+   "refs": [
+    [
+     "panch-jamati",
+     2
+    ]
+   ]
+  },
+  {
+   "g": "ਦਰਗਹਿ",
+   "e": "at the court",
+   "refs": [
+    [
+     "panch-jamati",
+     2
+    ]
+   ]
+  },
+  {
+   "g": "ਸਗਲ",
+   "e": "all",
+   "refs": [
+    [
+     "panch-jamati",
+     3
+    ]
+   ]
+  },
+  {
+   "g": "ਜਮਾਤੀ",
+   "e": "fellows, those of one company",
+   "refs": [
+    [
+     "panch-jamati",
+     3
+    ]
+   ]
+  },
+  {
+   "g": "ਨਦਰੀ ਕਰਮਿ",
+   "e": "how the mark is received in pauri 34: by gracious regard, not by one’s own award",
+   "refs": [
+    [
+     "panch-jamati",
+     4
+    ]
+   ]
+  },
+  {
+   "g": "ਸੋਝੀ",
+   "e": "understanding, insight",
+   "refs": [
+    [
+     "panch-jamati",
+     5
+    ]
+   ]
+  },
+  {
+   "g": "ਪੰਚ",
+   "e": "the everyday word for five; in pauri 16 it stands with nothing to count, and the study asks what it names",
+   "refs": [
+    [
+     "panch",
+     1
+    ]
+   ]
+  },
+  {
+   "g": "ਪੰਚੇ",
+   "e": "a form of ਪੰਚ used with plural verbs in pauri 16",
+   "refs": [
+    [
+     "panch",
+     2
+    ]
+   ]
+  },
+  {
+   "g": "ਪਰਧਾਨੁ",
+   "e": "foremost, leading",
+   "refs": [
+    [
+     "panch",
+     2
+    ]
+   ]
+  },
+  {
+   "g": "ਪੰਚਮਿ",
+   "e": "the fifth day of the lunar fortnight; Thiti goes through the days in order",
+   "refs": [
+    [
+     "panch",
+     3
+    ]
+   ]
+  },
+  {
+   "g": "ਪਰਪੰਚੁ",
+   "e": "the spread-out show of the world",
+   "refs": [
+    [
+     "panch",
+     3
+    ]
+   ]
+  },
+  {
+   "g": "ਪੰਚ ਚੋਰ",
+   "e": "five thieves, named one by one on Ang 600",
+   "refs": [
+    [
+     "panch",
+     4
+    ]
+   ]
+  },
+  {
+   "g": "ਆਈ ਪੰਥੀ",
+   "e": "one who belongs to the ਆਈ ਪੰਥ, an order of yogis; the study leaves the history of ਆਈ open",
+   "refs": [
+    [
+     "aai-panthi",
+     1
+    ]
+   ]
+  },
+  {
+   "g": "ਸਗਲ",
+   "e": "all",
+   "refs": [
+    [
+     "aai-panthi",
+     1
+    ]
+   ]
+  },
+  {
+   "g": "ਜਮਾਤੀ",
+   "e": "fellows, those of one company",
+   "refs": [
+    [
+     "aai-panthi",
+     1
+    ]
+   ]
+  },
+  {
+   "g": "ਮਨਿ ਜੀਤੈ",
+   "e": "with the mind won, or if the mind is won",
+   "refs": [
+    [
+     "aai-panthi",
+     3
+    ]
+   ]
+  },
+  {
+   "g": "ਏਕ ਦ੍ਰਿਸਟਿ",
+   "e": "one gaze: Suhi’s test for who is to be called a yogi",
+   "refs": [
+    [
+     "aai-panthi",
+     4
+    ]
+   ]
+  },
+  {
+   "g": "ਬਨਿ ਆਈ",
+   "e": "it has come about; here ਆਈ is a verb",
+   "refs": [
+    [
+     "aai-panthi",
+     5
+    ]
+   ]
+  },
+  {
+   "g": "ਬਾਹਰਲੀ ਜਮਾਤ",
+   "e": "“the outer class”: the question’s own label; the phrase is not in Jap",
+   "refs": [
+    [
+     "dargah-maan",
+     1
+    ]
+   ]
+  },
+  {
+   "g": "ਦਰਗਹਿ",
+   "e": "at the court",
+   "refs": [
+    [
+     "dargah-maan",
+     1
+    ]
+   ]
+  },
+  {
+   "g": "ਮਾਨੁ",
+   "e": "honour; in Jap it is always something received",
+   "refs": [
+    [
+     "dargah-maan",
+     2
+    ]
+   ]
+  },
+  {
+   "g": "ਜਮਾਤੀ",
+   "e": "fellows, those of one company",
+   "refs": [
+    [
+     "dargah-maan",
+     3
+    ]
+   ]
+  },
+  {
+   "g": "ਪੈਜ",
+   "e": "honour or standing that shows on the outside",
+   "refs": [
+    [
+     "dargah-maan",
+     5
+    ]
+   ]
+  },
+  {
+   "g": "ਦੀਬਾਨੁ",
+   "e": "the court",
+   "refs": [
+    [
+     "dargah-maan",
+     5
+    ]
+   ]
+  },
+  {
+   "g": "ਤਿਥੈ",
+   "e": "there: a pointing word",
+   "refs": [
+    [
+     "tithai",
+     1
+    ]
+   ]
+  },
+  {
+   "g": "ਦਰਬਾਰੁ",
+   "e": "the court",
+   "refs": [
+    [
+     "tithai",
+     1
+    ]
+   ]
+  },
+  {
+   "g": "ਓਥੈ",
+   "e": "there: a second pointing word, in line 10",
+   "refs": [
+    [
+     "tithai",
+     2
+    ]
+   ]
+  },
+  {
+   "g": "ਸੋਹਨਿ",
+   "e": "they look fitting, they shine",
+   "refs": [
+    [
+     "tithai",
+     2
+    ]
+   ]
+  },
+  {
+   "g": "ਪਰਵਾਣੁ",
+   "e": "accepted; or, as some read it in this line, openly",
+   "refs": [
+    [
+     "tithai",
+     3
+    ]
+   ]
+  },
+  {
+   "g": "ਖੰਡ",
+   "e": "a realm; whether a place or a state the study leaves open",
+   "refs": [
+    [
+     "tithai",
+     4
+    ]
+   ]
+  },
+  {
+   "g": "ਕਰਮੀ ਕਰਮੀ",
+   "e": "deed by deed; the study reads it as conduct, each in relation to its own acts",
+   "refs": [
+    [
+     "karmi-nadri",
+     2
+    ]
+   ]
+  },
+  {
+   "g": "ਵੀਚਾਰੁ",
+   "e": "consideration, weighing",
+   "refs": [
+    [
+     "karmi-nadri",
+     2
+    ]
+   ]
+  },
+  {
+   "g": "ਨਦਰੀ",
+   "e": "a word of gracious regard: of the glance, or the One whose glance it is",
+   "refs": [
+    [
+     "karmi-nadri",
+     3
+    ]
+   ]
+  },
+  {
+   "g": "ਕਰਮਿ",
+   "e": "by favour; the form with a final sihari comes once in Jap",
+   "refs": [
+    [
+     "karmi-nadri",
+     3
+    ]
+   ]
+  },
+  {
+   "g": "ਨੀਸਾਣੁ",
+   "e": "the mark",
+   "refs": [
+    [
+     "karmi-nadri",
+     3
+    ]
+   ]
+  },
+  {
+   "g": "ਟਕਸਾਲ",
+   "e": "the mint",
+   "refs": [
+    [
+     "karmi-nadri",
+     4
+    ]
+   ]
+  },
+  {
+   "g": "ਕਚ ਪਕਾਈ",
+   "e": "rawness and ripeness",
+   "refs": [
+    [
+     "karmi-nadri",
+     5
+    ]
+   ]
+  },
+  {
+   "g": "ਮੰਨੈ",
+   "e": "on accepting; the study reads it as a condition that frames each line",
+   "refs": [
+    [
+     "mag-panth",
+     1
+    ]
+   ]
+  },
+  {
+   "g": "ਮਾਰਗਿ",
+   "e": "on the path",
+   "refs": [
+    [
+     "mag-panth",
+     1
+    ]
+   ]
+  },
+  {
+   "g": "ਮਗੁ",
+   "e": "path, road",
+   "refs": [
+    [
+     "mag-panth",
+     1
+    ]
+   ]
+  },
+  {
+   "g": "ਪੰਥੁ",
+   "e": "a path, or an order that follows one; in this line possibly the one who walks",
+   "refs": [
+    [
+     "mag-panth",
+     1
+    ]
+   ]
+  },
+  {
+   "g": "ਸਨਬੰਧੁ",
+   "e": "bond, relationship",
+   "refs": [
+    [
+     "mag-panth",
+     2
+    ]
+   ]
+  },
+  {
+   "g": "ਪੰਥੀ",
+   "e": "one who belongs to a ਪੰਥ",
+   "refs": [
+    [
+     "mag-panth",
+     4
+    ]
+   ]
+  },
+  {
+   "g": "ਜੋਗ ਜੁਗਤਿ",
+   "e": "the way of yoga",
+   "refs": [
+    [
+     "mag-panth",
+     5
+    ]
+   ]
+  },
+  {
+   "g": "ਜੋਰੁ",
+   "e": "power, strength",
+   "refs": [
+    [
+     "jor-panch",
+     1
+    ]
+   ]
+  },
+  {
+   "g": "ਉਤਮੁ ਨੀਚੁ",
+   "e": "high and low",
+   "refs": [
+    [
+     "jor-panch",
+     1
+    ]
+   ]
+  },
+  {
+   "g": "ਜਿਸੁ ਹਥਿ",
+   "e": "in whose hand",
+   "refs": [
+    [
+     "jor-panch",
+     2
+    ]
+   ]
+  },
+  {
+   "g": "ਨੀਸਾਣੁ",
+   "e": "the mark",
+   "refs": [
+    [
+     "jor-panch",
+     3
+    ]
+   ]
+  },
+  {
+   "g": "ਕਰਮ ਖੰਡ",
+   "e": "the realm named in pauri 37, whose character is ਜੋਰੁ",
+   "refs": [
+    [
+     "jor-panch",
+     4
+    ]
+   ]
+  },
+  {
+   "g": "ਕਾਰ",
+   "e": "work, task",
+   "refs": [
+    [
+     "jor-panch",
+     5
+    ]
+   ]
   }
  ],
  "threads": [
@@ -2393,11 +3382,179 @@
     "upjai-samavai",
     7
    ]
+  },
+  {
+   "t": "What is the range of ਪੰਚ as numeral, collective and recognised persons in complete Gurbani units?",
+   "from": [
+    "panch-jamati",
+    7
+   ]
+  },
+  {
+   "t": "How does the precise morphology of ਆਈ ਪੰਥੀ constrain the scope of ਸਗਲ ਜਮਾਤੀ?",
+   "from": [
+    "panch-jamati",
+    7
+   ]
+  },
+  {
+   "t": "How do ਪਰਵਾਣ and ਪਰਵਾਣੁ differ syntactically in pauris 16 and 34?",
+   "from": [
+    "panch-jamati",
+    7
+   ]
+  },
+  {
+   "t": "What grammatical contribution distinguishes ਪੰਚੇ from ਪੰਚ in Jap beyond plurality, and can the emphatic reading be tested across the corpus?",
+   "from": [
+    "panch",
+    7
+   ]
+  },
+  {
+   "t": "How does ਪਰਵਾਣ versus ਪਰਵਾਣੁ behave in comparable nominal predicates?",
+   "from": [
+    "panch",
+    7
+   ]
+  },
+  {
+   "t": "Does the ordinal framing of Thiti 5 preserve intentional numerical resonance in the personal sense of ਪੰਚ without making a five-person quota?",
+   "from": [
+    "panch",
+    7
+   ]
+  },
+  {
+   "t": "What additional primary-text occurrences or securely verified lexical witnesses establish the historical designation ਆਈ without importing a sectarian hierarchy into Jap?",
+   "from": [
+    "aai-panthi",
+    7
+   ]
+  },
+  {
+   "t": "Can parallel nominal clauses establish whether the ellipsis in ਆਈ ਪੰਥੀ ਸਗਲ ਜਮਾਤੀ is chiefly predicative or exhortative?",
+   "from": [
+    "aai-panthi",
+    7
+   ]
+  },
+  {
+   "t": "What is the exact grammatical range of ਸਗਲ when it occurs with plural relational nouns elsewhere in Gurbani?",
+   "from": [
+    "aai-panthi",
+    7
+   ]
+  },
+  {
+   "t": "How does ਪਤਿ in Jap 14 relate to ਦਰਗਹਿ ਮਾਨੁ without erasing their distinct predicates?",
+   "from": [
+    "dargah-maan",
+    7
+   ]
+  },
+  {
+   "t": "Does the association of ਪੈਜ with ਬਾਹਰਿ in Asa Vaar 20 have comparable forms elsewhere, and when is outward honour positively described?",
+   "from": [
+    "dargah-maan",
+    7
+   ]
+  },
+  {
+   "t": "What evidence within Gurbani constrains the temporal and experiential scope of ਦਰਗਹਿ without making it exclusively post-mortem or exclusively psychological?",
+   "from": [
+    "dargah-maan",
+    7
+   ]
+  },
+  {
+   "t": "How does the final ੁ in ਪਰਵਾਣੁ behave across Jap 16, 26, 30 and 34, and which uses support an adverbial parse?",
+   "from": [
+    "tithai",
+    7
+   ]
+  },
+  {
+   "t": "What is the relationship between ਗਇਆ and ਜਾਪੈ ਜਾਇ, and what does it establish about arrival without assuming a fixed post-mortem geography?",
+   "from": [
+    "tithai",
+    7
+   ]
+  },
+  {
+   "t": "How do ਤਿਥੈ, ਓਥੈ and ਜਿਥੈ function across Gurbani when the antecedent is a condition, an activity or a named setting?",
+   "from": [
+    "tithai",
+    7
+   ]
+  },
+  {
+   "t": "What comparable occurrences of ਕਰਮਿ following a divine epithet support the precise instrumental or locative analysis of ਨਦਰੀ ਕਰਮਿ?",
+   "from": [
+    "karmi-nadri",
+    7
+   ]
+  },
+  {
+   "t": "How does ਪਾਇ function in other contrastive clauses of examination, and can that distinguish finding from receiving in ਕਚ ਪਕਾਈ ਓਥੈ ਪਾਇ?",
+   "from": [
+    "karmi-nadri",
+    7
+   ]
+  },
+  {
+   "t": "How does the final ਗਇਆ ਜਾਪੈ ਜਾਇ constrain present recognition and arrival without assuming exclusively post-mortem or psychological readings?",
+   "from": [
+    "karmi-nadri",
+    7
+   ]
+  },
+  {
+   "t": "Can other direct-form occurrences of ਪੰਥੁ establish an animate path-goer use through unambiguous agreement or predication, and does that strengthen the subject reading in Jap 14?",
+   "from": [
+    "mag-panth",
+    7
+   ]
+  },
+  {
+   "t": "Where do ਮਗੁ and ਮਾਰਗਿ occur with explicit verbs and complements elsewhere in Gurbani, and which constructions constrain the direct-object analysis?",
+   "from": [
+    "mag-panth",
+    7
+   ]
+  },
+  {
+   "t": "Can the relationship of ਧਰਮ ਸੇਤੀ ਸਨਬੰਧੁ with ਧਰਮ in Jap 34 be established without treating ਧਰਮ as an institutional label?",
+   "from": [
+    "mag-panth",
+    7
+   ]
+  },
+  {
+   "t": "What distinguishes the grammatical uses of ਜੋਰੁ in 33 and 37, and can other full compositions delimit the scope of the negation?",
+   "from": [
+    "jor-panch",
+    7
+   ]
+  },
+  {
+   "t": "Can a broader comparison of ਕਰਮੀ, ਕਰਮਿ and ਕਰਮੁ establish where conduct and favour overlap without assuming a causal exchange?",
+   "from": [
+    "jor-panch",
+    7
+   ]
+  },
+  {
+   "t": "How does ਗਇਆ ਜਾਪੈ ਜਾਇ qualify present experiential readings of recognition without excluding the language of arrival?",
+   "from": [
+    "jor-panch",
+    7
+   ]
   }
  ],
  "meta": {
   "central": 286,
   "followups": 1332,
-  "studied": 19
+  "studied": 27
  }
 };S.questions.forEach(function(q){L.questions.push(q)});S.terms.forEach(function(t){L.terms.push(t)});S.threads.forEach(function(t){L.threads.push(t)});L.meta=S.meta;})();

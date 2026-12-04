@@ -1,0 +1,637 @@
+{
+ "question_id": "AQ-003d84524bbb2fd1581ea595",
+ "slug": "tithai",
+ "short": "ਤਿਥੈ: there, in the true court",
+ "source": "Jap, pauri 34",
+ "lines": [
+  "ਸਚਾ ਆਪਿ ਸਚਾ ਦਰਬਾਰੁ ॥",
+  "ਤਿਥੈ ਸੋਹਨਿ ਪੰਚ ਪਰਵਾਣੁ ॥"
+ ],
+ "unused": [
+  "Voice and agency",
+  "Grammatical alternatives",
+  "Living glossary",
+  "Objections and responses",
+  "Misreads and source-based guards",
+  "Comparison with archived hypotheses",
+  "Further research",
+  "Verification and limits"
+ ],
+ "checked_lines": [
+  {
+   "text": "ਅਮੁਲੁ ਤੁਲੁ ਅਮੁਲੁ ਪਰਵਾਣੁ ॥",
+   "ang": 5,
+   "checked": "SGGS Ang 5, 2026-12-04"
+  }
+ ],
+ "terms": [
+  {
+   "g": "ਤਿਥੈ",
+   "e": "there: a pointing word",
+   "p": 1
+  },
+  {
+   "g": "ਦਰਬਾਰੁ",
+   "e": "the court",
+   "p": 1
+  },
+  {
+   "g": "ਓਥੈ",
+   "e": "there: a second pointing word, in line 10",
+   "p": 2
+  },
+  {
+   "g": "ਸੋਹਨਿ",
+   "e": "they look fitting, they shine",
+   "p": 2
+  },
+  {
+   "g": "ਪਰਵਾਣੁ",
+   "e": "accepted; or, as some read it in this line, openly",
+   "p": 3
+  },
+  {
+   "g": "ਖੰਡ",
+   "e": "a realm; whether a place or a state the study leaves open",
+   "p": 4
+  }
+ ],
+ "pages": [
+  {
+   "s": "Tension",
+   "t": "ਤਿਥੈ: there. Where?",
+   "g": "ਤਿਥੈ ਸੋਹਨਿ ਪੰਚ ਪਰਵਾਣੁ",
+   "lede": "ਤਿਥੈ means there. It is a pointing word, and a pointing word says nothing until we know what it points at. Much hangs on it: it decides where the ਪੰਚ are said to shine.",
+   "prompt": "Which of the three did you pick, and why? Does the pauri give you a rule for choosing?",
+   "parts": [
+    {
+     "lead": true,
+     "skip": true
+    },
+    {
+     "md": "Primary text and ending",
+     "paras": [
+      0,
+      1
+     ],
+     "skip": true
+    },
+    {
+     "walk": {
+      "verse": "Pauri 34, complete",
+      "lines": [
+       1,
+       11
+      ],
+      "title": "Three things ਤਿਥੈ could point to",
+      "steps": [
+       {
+        "k": "A. The earth",
+        "t": "The earth, set as ਧਰਮ ਸਾਲ in line 3. Then “there” would mean here, in the world where conduct is practised.",
+        "hl": [
+         "ਧਰਤੀ",
+         "ਧਰਮ",
+         "ਸਾਲ"
+        ],
+        "ln": 3
+       },
+       {
+        "k": "B. The court",
+        "t": "The ਸਚਾ ਦਰਬਾਰੁ, named in the line just before ਤਿਥੈ.",
+        "hl": [
+         "ਸਚਾ",
+         "ਦਰਬਾਰੁ"
+        ],
+        "ln": 7
+       },
+       {
+        "k": "C. Somewhere not named",
+        "t": "A place the pauri does not name, which the hearer is expected to know already.",
+        "hl": [
+         "ਤਿਥੈ"
+        ],
+        "ln": 8
+       }
+      ],
+      "mode": "readings",
+      "intro": "ਤਿਥੈ opens line 8. Choose a reading to see what it would point back to. The next page tests them."
+     }
+    }
+   ]
+  },
+  {
+   "s": "The chain",
+   "t": "Inside pauri 34: from ਦਰਬਾਰੁ to ਤਿਥੈ to ਓਥੈ",
+   "g": "ਦਰਬਾਰੁ • ਤਿਥੈ • ਓਥੈ",
+   "prompt": "ਤਿਥੈ in line 8 and ਓਥੈ in line 10 are both pointing words. Do they point to the same thing? What in the lines makes you think so?",
+   "parts": [
+    {
+     "walk": {
+      "verse": "Pauri 34, complete",
+      "lines": [
+       1,
+       11
+      ],
+      "title": "Pauri 34, a step at a time",
+      "steps": [
+       {
+        "k": "The scene",
+        "t": "Times, elements, the earth as ਧਰਮ ਸਾਲ, beings of many kinds. Nobody has been singled out yet.",
+        "hl": [
+         "ਧਰਤੀ",
+         "ਧਰਮ",
+         "ਸਾਲ",
+         "ਜੀਅ"
+        ],
+        "ln": [
+         1,
+         5
+        ]
+       },
+       {
+        "k": "ਵੀਚਾਰੁ",
+        "t": "Weighing comes in: deed by deed.",
+        "hl": [
+         "ਕਰਮੀ",
+         "ਵੀਚਾਰੁ"
+        ],
+        "ln": 6
+       },
+       {
+        "k": "ਸਚਾ ਦਰਬਾਰੁ",
+        "t": "A setting is named: true himself, and true the court.",
+        "hl": [
+         "ਸਚਾ",
+         "ਆਪਿ",
+         "ਦਰਬਾਰੁ"
+        ],
+        "ln": 7
+       },
+       {
+        "k": "ਤਿਥੈ",
+        "t": "The pointer, at the head of the very next line. The nearest setting behind it is the court.",
+        "hl": [
+         "ਤਿਥੈ"
+        ],
+        "ln": 8
+       },
+       {
+        "k": "ਸੋਹਨਿ",
+        "t": "A plural verb: they look fitting, they shine. The ਪੰਚ are its subject. Where they shine is said before who shines.",
+        "hl": [
+         "ਸੋਹਨਿ",
+         "ਪੰਚ",
+         "ਪਰਵਾਣੁ"
+        ],
+        "ln": 8
+       },
+       {
+        "k": "ਨੀਸਾਣੁ",
+        "t": "The mark falls ਨਦਰੀ ਕਰਮਿ. No one in the line awards it to themselves.",
+        "hl": [
+         "ਨਦਰੀ",
+         "ਕਰਮਿ",
+         "ਪਵੈ",
+         "ਨੀਸਾਣੁ"
+        ],
+        "ln": 9
+       },
+       {
+        "k": "ਓਥੈ",
+        "t": "A second pointer, two lines after the first. Raw and ripe are found out there.",
+        "hl": [
+         "ਕਚ",
+         "ਪਕਾਈ",
+         "ਓਥੈ"
+        ],
+        "ln": 10
+       },
+       {
+        "k": "ਜਾਪੈ ਜਾਇ",
+        "t": "It is known on going. The pauri ends by saying how this is known, and it leaves the when and the where unsaid.",
+        "hl": [
+         "ਗਇਆ",
+         "ਜਾਪੈ",
+         "ਜਾਇ"
+        ],
+        "ln": 11
+       }
+      ]
+     }
+    },
+    {
+     "md": "Primary text and ending",
+     "paras": [
+      2,
+      2
+     ],
+     "h2": "What the pauri sets up before ਤਿਥੈ"
+    },
+    {
+     "md": "The referential chain",
+     "paras": [
+      0,
+      0
+     ],
+     "h2": "The nearest antecedent, and the wider scene"
+    },
+    {
+     "grammar": [
+      0,
+      4,
+      5
+     ],
+     "h2": "The study’s notes on ਤਿਥੈ, ਓਥੈ and the last line"
+    }
+   ]
+  },
+  {
+   "s": "The force",
+   "t": "What the pointer does to ਪੰਚ ਪਰਵਾਣੁ",
+   "g": "ਸੋਹਨਿ ਪੰਚ ਪਰਵਾਣੁ",
+   "prompt": "Read line 8 once without ਤਿਥੈ and once with it. What does the one word change about how the ਪੰਚ are spoken of?",
+   "parts": [
+    {
+     "md": "The referential chain",
+     "paras": [
+      1,
+      1
+     ],
+     "h2": "Shining in a setting, not a rank standing alone"
+    },
+    {
+     "walk": {
+      "verse": "Pauri 34, complete",
+      "lines": [
+       8,
+       8
+      ],
+      "title": "Three ways of taking ਪਰਵਾਣੁ",
+      "steps": [
+       {
+        "k": "A. How they shine",
+        "t": "ਪਰਵਾਣੁ describes the shining: there the ਪੰਚ shine openly, with recognition. The study finds this plausible.",
+        "hl": [
+         "ਸੋਹਨਿ",
+         "ਪਰਵਾਣੁ"
+        ]
+       },
+       {
+        "k": "B. What they are",
+        "t": "ਪਰਵਾਣੁ says something of the ਪੰਚ, with an “are” left out: there the ਪੰਚ shine; they are accepted. The study keeps this beside the first.",
+        "hl": [
+         "ਪੰਚ",
+         "ਪਰਵਾਣੁ"
+        ]
+       },
+       {
+        "k": "C. Which ਪੰਚ",
+        "t": "ਪਰਵਾਣੁ is an adjective on ਪੰਚ: there the accepted ਪੰਚ shine. The study finds the form fits this less clearly.",
+        "hl": [
+         "ਪੰਚ",
+         "ਪਰਵਾਣੁ"
+        ]
+       }
+      ],
+      "mode": "readings",
+      "intro": "Choose a reading. Under all three ਤਿਥੈ does the same work: it says where."
+     }
+    },
+    {
+     "facing": [
+      {
+       "verse": "Pauri 16, complete",
+       "lines": [
+        1,
+        4
+       ],
+       "hl": [
+        "ਪਾਵਹਿ ਦਰਗਹਿ ਮਾਨੁ",
+        "ਸੋਹਹਿ ਦਰਿ ਰਾਜਾਨੁ",
+        "ਪਰਵਾਣ"
+       ],
+       "h": "Pauri 16 names the setting"
+      },
+      {
+       "verse": "Pauri 34, complete",
+       "lines": [
+        7,
+        9
+       ],
+       "hl": [
+        "ਦਰਬਾਰੁ",
+        "ਤਿਥੈ",
+        "ਸੋਹਨਿ",
+        "ਪਰਵਾਣੁ"
+       ],
+       "h": "Pauri 34 points back to it"
+      }
+     ]
+    },
+    {
+     "md": "Internal comparison",
+     "paras": [
+      0,
+      0
+     ],
+     "skip": true
+    },
+    {
+     "md": "Internal comparison",
+     "paras": [
+      1,
+      1
+     ],
+     "h2": "Pauri 16 says outright what pauri 34 points to"
+    },
+    {
+     "grammar": [
+      1,
+      2,
+      3
+     ],
+     "h2": "The study’s notes on the forms"
+    },
+    {
+     "deep": "parvan"
+    }
+   ]
+  },
+  {
+   "s": "Pauri 36",
+   "t": "A control: ਤਿਥੈ in pauri 36",
+   "g": "ਤਿਥੈ ਘੜੀਐ",
+   "prompt": "In pauri 36 ਤਿਥੈ comes four times and does not always point to the same thing. What rule does the word seem to follow there? Apply your rule to pauri 34.",
+   "parts": [
+    {
+     "md": "A grammatical control",
+     "paras": [
+      0,
+      0
+     ],
+     "skip": true
+    },
+    {
+     "walk": {
+      "verse": "Pauri 36 opening, Ang 7",
+      "lines": [
+       1,
+       8
+      ],
+      "title": "Pauri 36, a step at a time",
+      "steps": [
+       {
+        "k": "ਗਿਆਨ ਖੰਡ",
+        "t": "A setting is named.",
+        "hl": [
+         "ਗਿਆਨ",
+         "ਖੰਡ",
+         "ਮਹਿ"
+        ],
+        "ln": 1
+       },
+       {
+        "k": "ਤਿਥੈ",
+        "t": "There: in the ਗਿਆਨ ਖੰਡ just named.",
+        "hl": [
+         "ਤਿਥੈ"
+        ],
+        "ln": 2
+       },
+       {
+        "k": "ਸਰਮ ਖੰਡ",
+        "t": "A new setting is named.",
+        "hl": [
+         "ਸਰਮ",
+         "ਖੰਡ"
+        ],
+        "ln": 3
+       },
+       {
+        "k": "ਤਿਥੈ, again",
+        "t": "The same word, and it now points to the ਸਰਮ ਖੰਡ. The pointer has moved with the setting.",
+        "hl": [
+         "ਤਿਥੈ"
+        ],
+        "ln": 4
+       },
+       {
+        "k": "ਤਿਥੈ ਘੜੀਐ",
+        "t": "Twice more, still in the same setting: there ਸੁਰਤਿ, ਮਤਿ, ਮਨਿ and ਬੁਧਿ are shaped.",
+        "hl": [
+         "ਤਿਥੈ",
+         "ਘੜੀਐ"
+        ],
+        "ln": [
+         7,
+         8
+        ]
+       }
+      ],
+      "join": "Pauri 36 continuation and ending, Ang 8"
+     }
+    },
+    {
+     "md": "A grammatical control",
+     "paras": [
+      1,
+      1
+     ],
+     "h2": "The pointer follows the setting last named"
+    },
+    {
+     "tally": {
+      "h2": "Every ਤਿਥੈ in Jap",
+      "title": "Lines with ਤਿਥੈ, pauri by pauri",
+      "unit": "line",
+      "rows": [
+       {
+        "label": "Pauri 34",
+        "n": 1,
+        "t": "after ਸਚਾ ਦਰਬਾਰੁ is named"
+       },
+       {
+        "label": "Pauri 36",
+        "n": 4,
+        "t": "one after ਗਿਆਨ ਖੰਡ is named, three after ਸਰਮ ਖੰਡ"
+       },
+       {
+        "label": "Pauri 37",
+        "n": 6,
+        "t": "four after ਕਰਮ ਖੰਡ is named, two after ਸਚ ਖੰਡਿ"
+       }
+      ],
+      "sum": "Eleven lines, in three pauris near the end of Jap. Each time a setting has been named earlier in the same pauri, and no other setting comes in between.",
+      "note": "One mark for each line that has ਤਿਥੈ, counted over the whole of Jap. Pauri 37 is not among this study’s passages; it was checked against SGGS Ang 8."
+     }
+    },
+    {
+     "deep": "there"
+    }
+   ]
+  },
+  {
+   "s": "Fellowship",
+   "t": "Fellowship, the weighing, and the closing salok",
+   "g": "ਸਗਲ ਜਮਾਤੀ • ਹਦੂਰਿ",
+   "prompt": "Pauri 28 calls all fellows. Pauri 34 has some shining in the court. Is either line about the other’s subject? What does the last line of the closing salok add?",
+   "parts": [
+    {
+     "md": "Fellowship, accountability",
+     "h2": "Recognition and shared belonging are not rivals"
+    }
+   ]
+  },
+  {
+   "s": "Limits",
+   "t": "What the link does not decide",
+   "g": "ਗਇਆ ਜਾਪੈ ਜਾਇ",
+   "prompt": "The study is confident about what ਤਿਥੈ points to and careful about three things it does not settle. Before opening the objections, say what you think those three are.",
+   "parts": [
+    {
+     "objections": "all",
+     "h2": "Four objections"
+    },
+    {
+     "misreads": "all"
+    },
+    {
+     "voice": "all",
+     "h2": "Who speaks, and who acts"
+    },
+    {
+     "deps": true,
+     "h2": "What each line does in the pauri"
+    }
+   ]
+  },
+  {
+   "s": "Present",
+   "t": "Present understanding: recognition has an address",
+   "g": "ਤਿਥੈ",
+   "prompt": "",
+   "parts": [
+    {
+     "resolve": [
+      {
+       "md": "Present understanding",
+       "h2": "The present reading"
+      }
+     ]
+    },
+    {
+     "figure": true
+    },
+    {
+     "examples": {
+      "title": "Three everyday pictures of a pointing word",
+      "items": [
+       {
+        "pic": "pin",
+        "h": "“There” needs a map",
+        "t": "A message that says only “meet me there” is no use without the earlier message that named the place. ਤਿਥੈ is that kind of word. It means whatever was pinned last. In pauri 34 the last thing pinned is the ਸਚਾ ਦਰਬਾਰੁ.",
+        "stops": "A pin marks a spot on the ground. The study is careful here: the link tells us what ਤਿਥੈ refers to and no more. It does not make the court a physical place, or only an inward state, or a time after death."
+       },
+       {
+        "pic": "ledger",
+        "h": "Entries under a heading",
+        "t": "In an account book the heading is written once and the entries beneath belong to it. Lines 8, 9 and 10 of pauri 34 are entries under ਸਚਾ ਦਰਬਾਰੁ: the ਪੰਚ shine there, the mark falls, raw and ripe are found out there. Read without the heading, ਪੰਚ ਪਰਵਾਣੁ looks like a rank. Read under it, it is something that happens in that court.",
+        "stops": "A heading in a book is ruled off from the one before. The earth as ਧਰਮ ਸਾਲ is not ruled off from the court. The study neither makes the two one nor keeps them apart."
+       },
+       {
+        "pic": "clock",
+        "h": "There is not then",
+        "t": "ਤਿਥੈ says where. It does not say when. The last line says it is known on arriving, and leaves the hour blank. The study keeps it blank: the link does not decide a timetable after death.",
+        "stops": "A clock without hands could suggest that nothing ever comes due. The pauri says something does come to be known, ਜਾਪੈ ਜਾਇ. Only the when is not given."
+       }
+      ]
+     }
+    },
+    {
+     "glossary": "all"
+    },
+    {
+     "map": {
+      "of": "jap",
+      "title": "The passages this study read, in their places",
+      "sets": [
+       {
+        "k": "ਤਿਥੈ"
+       },
+       {
+        "k": "ਪੰਚ"
+       },
+       {
+        "k": "read beside them"
+       }
+      ],
+      "marks": [
+       {
+        "at": 34,
+        "set": 0,
+        "g": "ਤਿਥੈ ਸੋਹਨਿ",
+        "t": "once, after ਸਚਾ ਦਰਬਾਰੁ"
+       },
+       {
+        "at": 36,
+        "set": 0,
+        "g": "ਤਿਥੈ ਘੜੀਐ",
+        "t": "four lines, in two settings"
+       },
+       {
+        "at": 37,
+        "set": 0,
+        "g": "ਤਿਥੈ",
+        "t": "six lines, in two settings"
+       },
+       {
+        "at": 16,
+        "set": 1,
+        "g": "ਪੰਚ ਪਰਵਾਣ",
+        "t": "with the setting named outright: ਦਰਗਹਿ"
+       },
+       {
+        "at": 34,
+        "set": 1,
+        "g": "ਪੰਚ ਪਰਵਾਣੁ",
+        "t": "with the setting pointed to"
+       },
+       {
+        "at": 28,
+        "set": 2,
+        "g": "ਸਗਲ ਜਮਾਤੀ",
+        "t": "all as fellows"
+       },
+       {
+        "at": 33,
+        "set": 2,
+        "g": "ਉਤਮੁ ਨੀਚੁ ਨ ਕੋਇ",
+        "t": "no one high or low"
+       },
+       {
+        "at": "s2",
+        "set": 2,
+        "g": "ਵਾਚੈ ਧਰਮੁ ਹਦੂਰਿ",
+        "t": "good and bad read out in the presence"
+       }
+      ],
+      "h2": "Looking back over Jap"
+     }
+    },
+    {
+     "md": "First-person scribing",
+     "h2": "As a scribe"
+    },
+    {
+     "remaining": true
+    },
+    {
+     "notes": true
+    },
+    {
+     "status": true
+    }
+   ]
+  }
+ ]
+}

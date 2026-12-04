@@ -1,0 +1,651 @@
+{
+ "question_id": "AQ-ac4fc42f8224a48de2b552d4",
+ "slug": "aai-panthi",
+ "short": "ਆਈ ਪੰਥੀ • ਸਗਲ ਜਮਾਤੀ",
+ "source": "Jap, pauri 28",
+ "lines": [
+  "ਆਈ ਪੰਥੀ ਸਗਲ ਜਮਾਤੀ ਮਨਿ ਜੀਤੈ ਜਗੁ ਜੀਤੁ ॥",
+  "ਏਕ ਦ੍ਰਿਸਟਿ ਕਰਿ ਸਮਸਰਿ ਜਾਣੈ ਜੋਗੀ ਕਹੀਐ ਸੋਈ ॥੧॥ ਰਹਾਉ ॥"
+ ],
+ "unused": [
+  "Comparison with archived hypotheses",
+  "Remaining questions"
+ ],
+ "replace": [
+  [
+   "(Gurmukhi page, lines 83–92 in retrieved representation). ",
+   ""
+  ],
+  [
+   "(page order, lines 55–85; heading as displayed). ",
+   ""
+  ],
+  [
+   "(lines 67–77). ",
+   ""
+  ]
+ ],
+ "extra_vocab": [
+  "ਮੰਨਿਐ"
+ ],
+ "checked_lines": [
+  {
+   "text": "ਸੁਣਿ ਗਲਾ ਆਕਾਸ ਕੀ ਕੀਟਾ ਆਈ ਰੀਸ ॥",
+   "ang": 7,
+   "checked": "SGGS Ang 7, 2026-12-04"
+  }
+ ],
+ "terms": [
+  {
+   "g": "ਆਈ ਪੰਥੀ",
+   "e": "one who belongs to the ਆਈ ਪੰਥ, an order of yogis; the study leaves the history of ਆਈ open",
+   "p": 1
+  },
+  {
+   "g": "ਸਗਲ",
+   "e": "all",
+   "p": 1
+  },
+  {
+   "g": "ਜਮਾਤੀ",
+   "e": "fellows, those of one company",
+   "p": 1
+  },
+  {
+   "g": "ਮਨਿ ਜੀਤੈ",
+   "e": "with the mind won, or if the mind is won",
+   "p": 3
+  },
+  {
+   "g": "ਏਕ ਦ੍ਰਿਸਟਿ",
+   "e": "one gaze: Suhi’s test for who is to be called a yogi",
+   "p": 4
+  },
+  {
+   "g": "ਬਨਿ ਆਈ",
+   "e": "it has come about; here ਆਈ is a verb",
+   "p": 5
+  }
+ ],
+ "pages": [
+  {
+   "s": "Tension",
+   "t": "One line, four words, and no verb to join them",
+   "g": "ਆਈ ਪੰਥੀ ਸਗਲ ਜਮਾਤੀ",
+   "lede": "ਆਈ ਪੰਥੀ names an order of yogis and one who belongs to it. ਸਗਲ ਜਮਾਤੀ says all, fellows. The line sets the two side by side and leaves the reader to join them.",
+   "prompt": "Supply the missing verb yourself. Write the first half of the line in your own words in as many ways as you can. Which way did you reach for first?",
+   "parts": [
+    {
+     "lead": true,
+     "skip": true
+    },
+    {
+     "md": "Primary unit",
+     "paras": [
+      0,
+      0
+     ],
+     "skip": true
+    },
+    {
+     "verse": "Pauri 28",
+     "hl": [
+      "ਆਈ ਪੰਥੀ ਸਗਲ ਜਮਾਤੀ"
+     ]
+    },
+    {
+     "walk": {
+      "verse": "Pauri 28",
+      "lines": [
+       3,
+       3
+      ],
+      "title": "The third line, a step at a time",
+      "steps": [
+       {
+        "k": "ਆਈ ਪੰਥੀ",
+        "t": "Two words that go together. ਪੰਥੀ is one who belongs to a ਪੰਥ, and ਆਈ says which.",
+        "hl": [
+         "ਆਈ",
+         "ਪੰਥੀ"
+        ]
+       },
+       {
+        "k": "ਸਗਲ ਜਮਾਤੀ",
+        "t": "Two more that go together. ਸਗਲ is all. ਜਮਾਤੀ are fellows, those of one company.",
+        "hl": [
+         "ਸਗਲ",
+         "ਜਮਾਤੀ"
+        ]
+       },
+       {
+        "k": "No verb",
+        "t": "Nothing in the line says how the first pair is joined to the second. Is? Are? Let them be? The reader has to supply it.",
+        "hl": [
+         "ਪੰਥੀ",
+         "ਸਗਲ"
+        ]
+       },
+       {
+        "k": "ਮਨਿ ਜੀਤੈ ਜਗੁ ਜੀਤੁ",
+        "t": "The second half of the line: the mind won, the world won. No one is named as the winner.",
+        "hl": [
+         "ਮਨਿ",
+         "ਜੀਤੈ",
+         "ਜਗੁ",
+         "ਜੀਤੁ"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "map": {
+      "of": "jap",
+      "title": "Where the line stands in Jap",
+      "sets": [
+       {
+        "k": "ਆਈ ਪੰਥੀ ਸਗਲ ਜਮਾਤੀ"
+       },
+       {
+        "k": "the ending ਆਦੇਸੁ ਤਿਸੈ ਆਦੇਸੁ"
+       }
+      ],
+      "marks": [
+       {
+        "at": 28,
+        "set": 0,
+        "g": "ਆਈ ਪੰਥੀ ਸਗਲ ਜਮਾਤੀ",
+        "t": "the third line of the pauri"
+       },
+       {
+        "at": "28-31",
+        "set": 1,
+        "g": "ਆਦੇਸੁ ਤਿਸੈ ਆਦੇਸੁ",
+        "t": "four pauris close on the same two lines, and this is the first"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "s": "Lines 1–2",
+   "t": "Before the line: a yogi’s kit, set beside other things",
+   "g": "ਮੁੰਦਾ ਸੰਤੋਖੁ",
+   "prompt": "Six times a thing a yogi wears or carries is set beside something that cannot be worn. The third line opens with the name of an order. What would you expect to be set beside that?",
+   "parts": [
+    {
+     "walk": {
+      "verse": "Pauri 28",
+      "lines": [
+       1,
+       3
+      ],
+      "title": "Lines 1 and 2, pair by pair",
+      "steps": [
+       {
+        "k": "ਮੁੰਦਾ",
+        "t": "Earrings, set beside ਸੰਤੋਖੁ.",
+        "hl": [
+         "ਮੁੰਦਾ",
+         "ਸੰਤੋਖੁ"
+        ],
+        "ln": 1
+       },
+       {
+        "k": "ਪਤੁ ਝੋਲੀ",
+        "t": "Bowl and bag, set beside ਸਰਮੁ.",
+        "hl": [
+         "ਸਰਮੁ",
+         "ਪਤੁ",
+         "ਝੋਲੀ"
+        ],
+        "ln": 1
+       },
+       {
+        "k": "ਬਿਭੂਤਿ",
+        "t": "Ash, set beside ਧਿਆਨ. Here there is a verb, ਕਰਹਿ: make. Someone is being spoken to.",
+        "hl": [
+         "ਧਿਆਨ",
+         "ਕੀ",
+         "ਕਰਹਿ",
+         "ਬਿਭੂਤਿ"
+        ],
+        "ln": 1
+       },
+       {
+        "k": "ਖਿੰਥਾ",
+        "t": "The patched cloak, set beside ਕਾਲੁ.",
+        "hl": [
+         "ਖਿੰਥਾ",
+         "ਕਾਲੁ"
+        ],
+        "ln": 2
+       },
+       {
+        "k": "ਜੁਗਤਿ",
+        "t": "ਕੁਆਰੀ ਕਾਇਆ, set beside ਜੁਗਤਿ, the method.",
+        "hl": [
+         "ਕੁਆਰੀ",
+         "ਕਾਇਆ",
+         "ਜੁਗਤਿ"
+        ],
+        "ln": 2
+       },
+       {
+        "k": "ਡੰਡਾ",
+        "t": "The staff, set beside ਪਰਤੀਤਿ.",
+        "hl": [
+         "ਡੰਡਾ",
+         "ਪਰਤੀਤਿ"
+        ],
+        "ln": 2
+       },
+       {
+        "k": "And then",
+        "t": "Six pairs. The third line opens with a seventh outward thing: the name of an order.",
+        "hl": [
+         "ਆਈ",
+         "ਪੰਥੀ"
+        ],
+        "ln": 3
+       }
+      ]
+     }
+    },
+    {
+     "md": "Primary unit",
+     "paras": [
+      1,
+      3
+     ],
+     "h2": "No Rahao, and what the first two lines do"
+    },
+    {
+     "grammar": [
+      3
+     ],
+     "h2": "The study’s note on ਕਰਹਿ"
+    }
+   ]
+  },
+  {
+   "s": "The line",
+   "t": "The line itself: three ways of joining it",
+   "g": "ਆਈ ਪੰਥੀ • ਸਗਲ ਜਮਾਤੀ",
+   "prompt": "Two of the three readings sit close together and the third reverses them. What in the first two lines of the pauri helps you choose?",
+   "parts": [
+    {
+     "walk": {
+      "verse": "Pauri 28",
+      "lines": [
+       3,
+       3
+      ],
+      "title": "Three ways of joining the line",
+      "steps": [
+       {
+        "k": "A. A statement",
+        "t": "The ਆਈ ਪੰਥੀ is one for whom all are fellows. The study keeps this reading. The “is” is supplied by the reader.",
+        "hl": [
+         "ਆਈ",
+         "ਪੰਥੀ"
+        ]
+       },
+       {
+        "k": "B. Counsel",
+        "t": "Let all be your fellows, and let that be how you belong to your ਪੰਥ. The study keeps this too, close beside the first. It fits ਕਰਹਿ in line 1, which speaks to someone.",
+        "hl": [
+         "ਸਗਲ",
+         "ਜਮਾਤੀ"
+        ]
+       },
+       {
+        "k": "C. All belong",
+        "t": "All the fellows are ਆਈ ਪੰਥੀ: everyone is a member of the named order. The study allows this as bare grammar. It finds that it fits the first two lines less well, because it turns the widening phrase into a narrowing one.",
+        "hl": [
+         "ਆਈ",
+         "ਪੰਥੀ",
+         "ਸਗਲ",
+         "ਜਮਾਤੀ"
+        ]
+       }
+      ],
+      "mode": "readings",
+      "intro": "Choose a reading to see which words it starts from. The study’s own account follows below."
+     }
+    },
+    {
+     "md": "Primary unit",
+     "paras": [
+      4,
+      7
+     ],
+     "notitle": true
+    },
+    {
+     "grammar": [
+      0,
+      1,
+      2
+     ],
+     "h2": "The study’s notes on the three phrases"
+    }
+   ]
+  },
+  {
+   "s": "Suhi",
+   "t": "Suhi, Ang 730: the same kit, and who is to be called a yogi",
+   "g": "ਏਕ ਦ੍ਰਿਸਟਿ ਕਰਿ ਸਮਸਰਿ ਜਾਣੈ",
+   "prompt": "Suhi’s Rahao says who is to be called a yogi. Where does it put the name: in what a person carries, or in something else? Read Jap’s line again with that in mind.",
+   "parts": [
+    {
+     "md": "A particularly close",
+     "paras": [
+      0,
+      1
+     ],
+     "skip": true
+    },
+    {
+     "walk": {
+      "verse": "Complete Sabad 4|1|8 including Rahao",
+      "lines": [
+       3,
+       7
+      ],
+      "title": "Stanza 1 and the Rahao, a step at a time",
+      "steps": [
+       {
+        "k": "ਜੋਗੁ ਨ",
+        "t": "ਜੋਗੁ ਨ, five times in two lines. Each time something is refused as the way to ਜੋਗੁ.",
+        "hl": [
+         "ਜੋਗੁ",
+         "ਨ"
+        ],
+        "ln": [
+         3,
+         4
+        ]
+       },
+       {
+        "k": "The same kit",
+        "t": "Cloak, staff, ash, earrings. These are the things of Jap 28, and here they are refused one by one.",
+        "hl": [
+         "ਖਿੰਥਾ",
+         "ਡੰਡੈ",
+         "ਭਸਮ",
+         "ਮੁੰਦੀ"
+        ],
+        "ln": [
+         3,
+         4
+        ]
+       },
+       {
+        "k": "ਅੰਜਨ ਮਾਹਿ ਨਿਰੰਜਨਿ",
+        "t": "The positive side, and the line that closes every stanza: the way of ਜੋਗ is found by living like this. The study calls it a way of living, not another uniform.",
+        "hl": [
+         "ਅੰਜਨ",
+         "ਮਾਹਿ",
+         "ਨਿਰੰਜਨਿ",
+         "ਜੁਗਤਿ"
+        ],
+        "ln": 5
+       },
+       {
+        "k": "ਗਲੀ",
+        "t": "The Rahao begins: ਜੋਗੁ does not come by talk.",
+        "hl": [
+         "ਗਲੀ",
+         "ਜੋਗੁ",
+         "ਹੋਈ"
+        ],
+        "ln": 6
+       },
+       {
+        "k": "ਏਕ ਦ੍ਰਿਸਟਿ",
+        "t": "One gaze, and knowing all as alike.",
+        "hl": [
+         "ਏਕ",
+         "ਦ੍ਰਿਸਟਿ",
+         "ਸਮਸਰਿ",
+         "ਜਾਣੈ"
+        ],
+        "ln": 7
+       },
+       {
+        "k": "ਸੋਈ",
+        "t": "That one is to be called a yogi. The name follows the seeing.",
+        "hl": [
+         "ਜੋਗੀ",
+         "ਕਹੀਐ",
+         "ਸੋਈ"
+        ],
+        "ln": 7
+       }
+      ]
+     }
+    },
+    {
+     "md": "A particularly close",
+     "paras": [
+      2,
+      2
+     ],
+     "h2": "The name goes where the seeing is"
+    },
+    {
+     "verse": "Complete Sabad 4|1|8 including Rahao",
+     "lines": [
+      8,
+      16
+     ],
+     "hl": [
+      "ਸਤਿਗੁਰੁ ਭੇਟੈ",
+      "ਜੀਵਤਿਆ ਮਰਿ ਰਹੀਐ",
+      "ਨਿਰਭਉ ਪਦੁ"
+     ],
+     "h": "The rest of the sabad"
+    }
+   ]
+  },
+  {
+   "s": "Kanra",
+   "t": "Kanra, Ang 1299: whose regard has changed?",
+   "g": "ਸਗਲ ਸੰਗਿ ਹਮ ਕਉ ਬਨਿ ਆਈ",
+   "prompt": "The speaker says: no one is an enemy to me, no one a stranger. Has everyone else changed, or has the speaker? What does your answer do to ਸਗਲ ਜਮਾਤੀ?",
+   "parts": [
+    {
+     "md": "What changes in fellowship",
+     "paras": [
+      0,
+      0
+     ],
+     "skip": true
+    },
+    {
+     "walk": {
+      "verse": "Complete Sabad 3|8 including Rahao",
+      "lines": [
+       2,
+       6
+      ],
+      "title": "The sabad, a step at a time",
+      "steps": [
+       {
+        "k": "The Rahao",
+        "t": "All ਤਾਤਿ ਪਰਾਈ is forgotten, since the ਸਾਧਸੰਗਤਿ was found. A particular company comes first.",
+        "hl": [
+         "ਬਿਸਰਿ",
+         "ਤਾਤਿ",
+         "ਪਰਾਈ",
+         "ਸਾਧਸੰਗਤਿ"
+        ],
+        "ln": [
+         2,
+         3
+        ]
+       },
+       {
+        "k": "ਨਾ ਕੋ ਬੈਰੀ",
+        "t": "No one is an enemy, no one a stranger.",
+        "hl": [
+         "ਬੈਰੀ",
+         "ਬਿਗਾਨਾ"
+        ],
+        "ln": 4
+       },
+       {
+        "k": "ਹਮ ਕਉ",
+        "t": "With all, for me. The change is told in the first person. Nothing is said about what the others have done.",
+        "hl": [
+         "ਸਗਲ",
+         "ਸੰਗਿ",
+         "ਹਮ",
+         "ਕਉ"
+        ],
+        "ln": 4
+       },
+       {
+        "k": "ਬਨਿ ਆਈ",
+        "t": "Here ਆਈ is a verb: it has come about. The spelling is the same as the first word of Jap’s line. The job is different.",
+        "hl": [
+         "ਬਨਿ",
+         "ਆਈ"
+        ],
+        "ln": 4
+       },
+       {
+        "k": "ਸਭ ਮਹਿ",
+        "t": "The sabad ends on what the speaker now sees: the One pervading in all.",
+        "hl": [
+         "ਸਭ",
+         "ਮਹਿ",
+         "ਪ੍ਰਭੁ",
+         "ਏਕੈ"
+        ],
+        "ln": 6
+       }
+      ]
+     }
+    },
+    {
+     "md": "What changes in fellowship",
+     "paras": [
+      1,
+      1
+     ],
+     "h2": "The speaker changes; the others are not said to"
+    },
+    {
+     "grammar": [
+      4
+     ],
+     "h2": "The study’s note on ਬਨਿ ਆਈ"
+    },
+    {
+     "deep": "aai"
+    }
+   ]
+  },
+  {
+   "s": "Limits",
+   "t": "What the line does not say",
+   "g": "ਸਗਲ",
+   "prompt": "Does calling someone a fellow mean accepting whatever they do? Find the words in the two sabads that keep discernment in place.",
+   "parts": [
+    {
+     "md": "Strongest objections",
+     "h2": "Three objections, taken seriously"
+    },
+    {
+     "objections": "all",
+     "h2": "The objections in brief"
+    },
+    {
+     "misreads": "all"
+    },
+    {
+     "md": "Primary unit",
+     "paras": [
+      8,
+      9
+     ],
+     "notitle": true
+    },
+    {
+     "voice": "all",
+     "h2": "Who speaks in each passage"
+    },
+    {
+     "deps": true,
+     "h2": "How the lines lean on each other"
+    }
+   ]
+  },
+  {
+   "s": "Present",
+   "t": "Present understanding: belonging, tested by how one regards others",
+   "g": "ਆਈ ਪੰਥੀ • ਸਗਲ ਜਮਾਤੀ",
+   "prompt": "",
+   "parts": [
+    {
+     "resolve": [
+      {
+       "md": "Present understanding",
+       "h2": "The present reading"
+      }
+     ]
+    },
+    {
+     "figure": true
+    },
+    {
+     "examples": {
+      "title": "Three everyday pictures of belonging that is tested by regard",
+      "items": [
+       {
+        "pic": "glasses",
+        "h": "Glasses, not a badge",
+        "t": "A badge is something others see on me. Glasses are something I see through. Suhi’s Rahao puts the name “yogi” on the side of the glasses: ਏਕ ਦ੍ਰਿਸਟਿ, one gaze. On the study’s reading, Jap’s line does the same with ਆਈ ਪੰਥੀ.",
+        "stops": "Glasses go on in a moment. Kanra says the change came through the ਸਾਧਸੰਗਤਿ, and Suhi speaks of meeting the ਸਤਿਗੁਰੁ. Nobody simply decides to see this way."
+       },
+       {
+        "pic": "ring",
+        "h": "One circle, different distances",
+        "t": "Draw one circle round everyone. Inside it people stand at different distances from the middle. ਸਗਲ says how wide the circle is. It says nothing about where each one stands, and the study’s guard is the same: the reach of regard is not sameness of attainment.",
+        "stops": "A drawn circle has an outside, and ਸਗਲ leaves none. A circle also needs someone at the middle to measure from. The next words of the line, ਮਨਿ ਜੀਤੈ, send the reader to their own mind before anyone else’s place."
+       },
+       {
+        "pic": "door",
+        "h": "A door open on my side",
+        "t": "Kanra’s speaker says: no one is an enemy or a stranger to me. It is the speaker’s door that has opened. Whether the neighbours have opened theirs is not said. ਸਗਲ ਜਮਾਤੀ can be true of how I hold others before it is true of how they hold me.",
+        "stops": "An open door lets anyone do anything inside. The study’s guard is firm: regarding someone as a fellow does not make all conduct acceptable, and the line is not to be used to demand unsafe trust or silence about harm."
+       }
+      ]
+     }
+    },
+    {
+     "md": "Living glossary",
+     "h2": "Words as they are used here",
+     "style": "words"
+    },
+    {
+     "md": "First-person scribing application",
+     "h2": "As a scribe"
+    },
+    {
+     "remaining": true
+    },
+    {
+     "notes": true
+    },
+    {
+     "status": true
+    }
+   ]
+  }
+ ]
+}

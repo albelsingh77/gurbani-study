@@ -1,0 +1,828 @@
+{
+ "question_id": "AQ-263387e103d14ea14682717f",
+ "slug": "panch-jamati",
+ "short": "ਪੰਚ ਪਰਵਾਣ • ਸਗਲ ਜਮਾਤੀ",
+ "source": "Jap, pauris 16 and 28",
+ "lines": [
+  "ਪੰਚ ਪਰਵਾਣ ਪੰਚ ਪਰਧਾਨੁ ॥",
+  "ਆਈ ਪੰਥੀ ਸਗਲ ਜਮਾਤੀ ਮਨਿ ਜੀਤੈ ਜਗੁ ਜੀਤੁ ॥"
+ ],
+ "unused": [
+  "Original Gurbani",
+  "Grammar and confidence",
+  "Voice, addressee, agent and mood",
+  "Verse relations",
+  "Living glossary",
+  "Objections",
+  "Misreads and guards",
+  "Comparison with prior archived understanding",
+  "Remaining questions"
+ ],
+ "terms": [
+  {
+   "g": "ਪੰਚ",
+   "e": "those named in pauri 16 as accepted and foremost; who they are, and whether the word counts five, the study leaves open",
+   "p": 2
+  },
+  {
+   "g": "ਪਰਵਾਣ",
+   "e": "accepted, found acceptable",
+   "p": 2
+  },
+  {
+   "g": "ਦਰਗਹਿ",
+   "e": "at the court",
+   "p": 2
+  },
+  {
+   "g": "ਸਗਲ",
+   "e": "all",
+   "p": 3
+  },
+  {
+   "g": "ਜਮਾਤੀ",
+   "e": "fellows, those of one company",
+   "p": 3
+  },
+  {
+   "g": "ਨਦਰੀ ਕਰਮਿ",
+   "e": "how the mark is received in pauri 34: by gracious regard, not by one’s own award",
+   "p": 4
+  },
+  {
+   "g": "ਸੋਝੀ",
+   "e": "understanding, insight",
+   "p": 5
+  }
+ ],
+ "pages": [
+  {
+   "s": "Tension",
+   "t": "Some are named as accepted. All are named as fellows.",
+   "g": "ਪੰਚ ਪਰਵਾਣ • ਸਗਲ ਜਮਾਤੀ",
+   "lede": "Pauri 16 opens by singling out the ਪੰਚ: accepted, foremost, honoured at the court. Pauri 28 calls everyone a fellow. Jap says both, and does not stop to explain how they fit.",
+   "prompt": "Before reading on: if some are singled out and everyone is a fellow, what would have to be true for both lines to stand? Try to answer without ranking anyone.",
+   "parts": [
+    {
+     "lead": true,
+     "skip": true
+    },
+    {
+     "facing": [
+      {
+       "verse": "Pauri 16, complete",
+       "lines": [
+        1,
+        4
+       ],
+       "hl": [
+        "ਪੰਚ",
+        "ਪੰਚੇ",
+        "ਪੰਚਾ",
+        "ਪਰਵਾਣ",
+        "ਪਰਧਾਨੁ",
+        "ਮਾਨੁ"
+       ],
+       "h": "Pauri 16 singles out"
+      },
+      {
+       "verse": "Pauri 28, complete",
+       "lines": [
+        3,
+        3
+       ],
+       "hl": [
+        "ਸਗਲ ਜਮਾਤੀ"
+       ],
+       "h": "Pauri 28 widens"
+      }
+     ]
+    },
+    {
+     "md": "The question is about",
+     "notitle": true,
+     "until": "wide fellowship."
+    },
+    {
+     "map": {
+      "of": "jap",
+      "title": "Where the two lines stand in Jap",
+      "sets": [
+       {
+        "k": "ਪੰਚ ਪਰਵਾਣ"
+       },
+       {
+        "k": "ਸਗਲ ਜਮਾਤੀ"
+       }
+      ],
+      "marks": [
+       {
+        "at": 16,
+        "set": 0,
+        "g": "ਪੰਚ ਪਰਵਾਣ",
+        "t": "some are named as accepted and foremost"
+       },
+       {
+        "at": 28,
+        "set": 1,
+        "g": "ਸਗਲ ਜਮਾਤੀ",
+        "t": "all are named as fellows"
+       }
+      ],
+      "intro": "The two lines stand twelve pauris apart. Neither pauri mentions the other’s word."
+     }
+    }
+   ]
+  },
+  {
+   "s": "Pauri 16",
+   "t": "Pauri 16: where the praise of the ਪੰਚ leads",
+   "g": "ਪੰਚਾ ਕਾ ਗੁਰੁ ਏਕੁ ਧਿਆਨੁ",
+   "prompt": "The ਪੰਚ fill four lines of a pauri of twenty-four. Read the other twenty. Who is at the centre by the end, and what does that do to the praise at the start?",
+   "parts": [
+    {
+     "walk": {
+      "verse": "Pauri 16, complete",
+      "lines": [
+       1,
+       24
+      ],
+      "title": "Pauri 16, in seven movements",
+      "steps": [
+       {
+        "k": "The ਪੰਚ",
+        "t": "Four lines, and the word leads every one: ਪੰਚ, ਪੰਚ, ਪੰਚੇ, ਪੰਚੇ, ਪੰਚਾ. They are accepted and foremost. They receive honour at the court. The fourth line turns from them to what they attend to: ਗੁਰੁ ਏਕੁ ਧਿਆਨੁ.",
+        "hl": [
+         "ਪੰਚ",
+         "ਪੰਚੇ",
+         "ਪੰਚਾ"
+        ],
+        "ln": [
+         1,
+         4
+        ]
+       },
+       {
+        "k": "ਜੇ ਕੋ ਕਹੈ",
+        "t": "The pauri leaves the ਪੰਚ here and does not name them again. If anyone would tell or reckon it: the doing of the Doer has no count.",
+        "hl": [
+         "ਕਰਤੇ",
+         "ਸੁਮਾਰੁ"
+        ],
+        "ln": [
+         5,
+         6
+        ]
+       },
+       {
+        "k": "ਧਰਮੁ, ਦਇਆ",
+        "t": "What bears the weight is ਧਰਮੁ, the son of ਦਇਆ, with ਸੰਤੋਖੁ keeping it in place. Then ਜੇ ਕੋ ਬੁਝੈ: anyone who understands this becomes ਸਚਿਆਰੁ. The door is ਜੇ ਕੋ, anyone.",
+        "hl": [
+         "ਧਰਮੁ",
+         "ਦਇਆ",
+         "ਸੰਤੋਖੁ",
+         "ਬੁਝੈ",
+         "ਸਚਿਆਰੁ"
+        ],
+        "ln": [
+         7,
+         9
+        ]
+       },
+       {
+        "k": "The weight",
+        "t": "How great a load, how many more earths beyond this one, and what power beneath them all? The questions are left as questions.",
+        "hl": [
+         "ਭਾਰੁ",
+         "ਜੋਰੁ"
+        ],
+        "ln": [
+         10,
+         12
+        ]
+       },
+       {
+        "k": "The account",
+        "t": "Beings of every kind, colour and name, all written with one flowing pen. Who would know how to write that account, and how long would it be?",
+        "hl": [
+         "ਜੀਅ",
+         "ਲੇਖਾ"
+        ],
+        "ln": [
+         13,
+         16
+        ]
+       },
+       {
+        "k": "One utterance",
+        "t": "How much power, how much beauty, how great the giving. One utterance, and from it hundreds of thousands of rivers.",
+        "hl": [
+         "ਦਾਤਿ",
+         "ਏਕੋ",
+         "ਕਵਾਉ"
+        ],
+        "ln": [
+         17,
+         20
+        ]
+       },
+       {
+        "k": "ਤੂ",
+        "t": "The speaker now speaks to the One directly. What power have I to describe it? Whatever pleases you is the good work. You are for ever, ਨਿਰੰਕਾਰ. The pauri that began with the honoured ends here.",
+        "hl": [
+         "ਤੁਧੁ",
+         "ਤੂ",
+         "ਨਿਰੰਕਾਰ"
+        ],
+        "ln": [
+         21,
+         24
+        ]
+       }
+      ],
+      "by": "line"
+     }
+    },
+    {
+     "md": "Pauri 16: the recognised",
+     "h2": "The recognised are not the final centre"
+    },
+    {
+     "verse": "Pauri 15, complete",
+     "hl": [
+      "ਮੰਨੈ",
+      "ਪਰਵਾਰੈ ਸਾਧਾਰੁ",
+      "ਤਰੈ ਤਾਰੇ",
+      "ਜੇ ਕੋ"
+     ],
+     "h": "Pauri 15, which comes just before"
+    },
+    {
+     "grammar": [
+      0,
+      1,
+      2
+     ],
+     "h2": "The study’s notes on these forms"
+    }
+   ]
+  },
+  {
+   "s": "Pauri 28",
+   "t": "Pauri 28: all as fellows, and the mind to be won",
+   "g": "ਮਨਿ ਜੀਤੈ ਜਗੁ ਜੀਤੁ",
+   "prompt": "ਸਗਲ ਜਮਾਤੀ is followed at once by ਮਨਿ ਜੀਤੈ. Why might those two stand in one line? Whose mind is in view?",
+   "parts": [
+    {
+     "walk": {
+      "verse": "Pauri 28, complete",
+      "lines": [
+       1,
+       5
+      ],
+      "title": "Pauri 28, a step at a time",
+      "steps": [
+       {
+        "k": "A yogi’s things",
+        "t": "Earrings, a bowl, a bag, ash, a patched cloak, a staff. These are what a yogi is known by from outside.",
+        "hl": [
+         "ਮੁੰਦਾ",
+         "ਪਤੁ",
+         "ਝੋਲੀ",
+         "ਬਿਭੂਤਿ",
+         "ਖਿੰਥਾ",
+         "ਡੰਡਾ"
+        ],
+        "ln": [
+         1,
+         2
+        ]
+       },
+       {
+        "k": "Recast",
+        "t": "Each is matched with something that cannot be worn: ਸੰਤੋਖੁ, ਸਰਮੁ, ਧਿਆਨ, ਪਰਤੀਤਿ.",
+        "hl": [
+         "ਸੰਤੋਖੁ",
+         "ਸਰਮੁ",
+         "ਧਿਆਨ",
+         "ਪਰਤੀਤਿ"
+        ],
+        "ln": [
+         1,
+         2
+        ]
+       },
+       {
+        "k": "ਆਈ ਪੰਥੀ",
+        "t": "The third line names an order. Until now the pauri has dealt in the marks of belonging to one.",
+        "hl": [
+         "ਆਈ",
+         "ਪੰਥੀ"
+        ],
+        "ln": 3
+       },
+       {
+        "k": "ਸਗਲ ਜਮਾਤੀ",
+        "t": "ਸਗਲ: all. ਜਮਾਤੀ: those of one company. The line does not say that all have reached the same understanding. It says who counts as one’s own.",
+        "hl": [
+         "ਸਗਲ",
+         "ਜਮਾਤੀ"
+        ],
+        "ln": 3
+       },
+       {
+        "k": "ਮਨਿ ਜੀਤੈ",
+        "t": "With the mind won, the world is won. What is to be won over is the mind. It is not the fellows.",
+        "hl": [
+         "ਮਨਿ",
+         "ਜੀਤੈ",
+         "ਜਗੁ",
+         "ਜੀਤੁ"
+        ],
+        "ln": 3
+       },
+       {
+        "k": "ਆਦੇਸੁ ਤਿਸੈ",
+        "t": "The bow goes to that One, and to no order. The same two lines close pauris 28 to 31. They are a repeated ending. They are not a Rahao.",
+        "hl": [
+         "ਆਦੇਸੁ",
+         "ਤਿਸੈ"
+        ],
+        "ln": [
+         4,
+         5
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "md": "Pauri 28: fellowship",
+     "h2": "Fellowship, and where the winning happens"
+    },
+    {
+     "grammar": [
+      3,
+      4
+     ],
+     "h2": "The study’s notes on the line"
+    },
+    {
+     "deep": "words"
+    }
+   ]
+  },
+  {
+   "s": "Pauris 33–34",
+   "t": "Pauris 33 and 34: no one high or low, and conduct still weighed",
+   "g": "ਉਤਮੁ ਨੀਚੁ ਨ ਕੋਇ",
+   "prompt": "Pauri 33 ends: no one is high or low. The next pauri speaks of the accepted, and of raw and ripe. Does 34 take back what 33 said? If not, what kind of difference does 34 keep?",
+   "parts": [
+    {
+     "facing": [
+      {
+       "verse": "Pauri 33, complete",
+       "lines": [
+        7,
+        8
+       ],
+       "hl": [
+        "ਜਿਸੁ ਹਥਿ ਜੋਰੁ",
+        "ਉਤਮੁ ਨੀਚੁ ਨ ਕੋਇ"
+       ],
+       "h": "Pauri 33 ends"
+      },
+      {
+       "verse": "Pauri 34, complete",
+       "lines": [
+        6,
+        9
+       ],
+       "hl": [
+        "ਕਰਮੀ ਕਰਮੀ",
+        "ਪੰਚ ਪਰਵਾਣੁ",
+        "ਨਦਰੀ ਕਰਮਿ"
+       ],
+       "h": "Pauri 34 goes on"
+      }
+     ]
+    },
+    {
+     "walk": {
+      "verse": "Pauri 34, complete",
+      "lines": [
+       1,
+       11
+      ],
+      "title": "Pauri 34, a step at a time",
+      "steps": [
+       {
+        "k": "The setting",
+        "t": "Nights, seasons, dates and days; air, water, fire and the lower regions. In the middle of these the earth is set as a ਧਰਮ ਸਾਲ, a place for practising ਧਰਮ.",
+        "hl": [
+         "ਧਰਤੀ",
+         "ਧਰਮ",
+         "ਸਾਲ"
+        ],
+        "ln": [
+         1,
+         3
+        ]
+       },
+       {
+        "k": "Many beings",
+        "t": "In it are beings of many ways and colours. Their names are many and without end. The pauri starts from difference. It does not start from sameness.",
+        "hl": [
+         "ਜੀਅ",
+         "ਅਨੇਕ",
+         "ਅਨੰਤ"
+        ],
+        "ln": [
+         4,
+         5
+        ]
+       },
+       {
+        "k": "ਕਰਮੀ ਕਰਮੀ",
+        "t": "Deed by deed, there is weighing. The verb is ਹੋਇ: it takes place. The line names no human judge.",
+        "hl": [
+         "ਕਰਮੀ",
+         "ਵੀਚਾਰੁ"
+        ],
+        "ln": 6
+       },
+       {
+        "k": "ਸਚਾ ਦਰਬਾਰੁ",
+        "t": "True himself, and true his court. This is where the weighing belongs.",
+        "hl": [
+         "ਸਚਾ",
+         "ਆਪਿ",
+         "ਦਰਬਾਰੁ"
+        ],
+        "ln": 7
+       },
+       {
+        "k": "ਪੰਚ ਪਰਵਾਣੁ",
+        "t": "There the ਪੰਚ look fitting. This is the only other place in Jap where the word comes. ਤਿਥੈ points back to the court just named.",
+        "hl": [
+         "ਤਿਥੈ",
+         "ਸੋਹਨਿ",
+         "ਪੰਚ",
+         "ਪਰਵਾਣੁ"
+        ],
+        "ln": 8
+       },
+       {
+        "k": "ਨਦਰੀ ਕਰਮਿ",
+        "t": "The mark falls ਨਦਰੀ ਕਰਮਿ. It is received. Nobody in the pauri issues it to themselves.",
+        "hl": [
+         "ਨਦਰੀ",
+         "ਕਰਮਿ",
+         "ਨੀਸਾਣੁ"
+        ],
+        "ln": 9
+       },
+       {
+        "k": "ਕਚ ਪਕਾਈ",
+        "t": "Raw and ripe are found out there, ਓਥੈ. Only on arriving is it known.",
+        "hl": [
+         "ਕਚ",
+         "ਪਕਾਈ",
+         "ਓਥੈ",
+         "ਜਾਪੈ"
+        ],
+        "ln": [
+         10,
+         11
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "md": "The strongest internal test",
+     "h2": "Power denied, difference kept"
+    },
+    {
+     "verse": "Pauri 2, complete",
+     "lines": [
+      3,
+      6
+     ],
+     "hl": [
+      "ਉਤਮੁ ਨੀਚੁ",
+      "ਸਭੁ ਕੋ",
+      "ਹਉਮੈ"
+     ],
+     "h": "Pauri 2: high and low, inside Hukam"
+    },
+    {
+     "verse": "Closing salok, complete",
+     "lines": [
+      3,
+      7
+     ],
+     "hl": [
+      "ਸਗਲ ਜਗਤੁ",
+      "ਚੰਗਿਆਈਆ ਬੁਰਿਆਈਆ",
+      "ਕਰਮੀ ਆਪੋ ਆਪਣੀ",
+      "ਨੇੜੈ",
+      "ਦੂਰਿ",
+      "ਕੇਤੀ ਛੁਟੀ ਨਾਲਿ"
+     ],
+     "h": "The closing salok"
+    },
+    {
+     "grammar": [
+      5
+     ],
+     "h2": "The study’s note on ਤਿਥੈ and ਨਦਰੀ ਕਰਮਿ"
+    }
+   ]
+  },
+  {
+   "s": "Siri Raag",
+   "t": "A sabad that says both: Siri Raag, Ang 62",
+   "g": "ਨੀਚੁ ਨ ਦੀਸੈ ਕੋਇ • ਵਿਰਲੇ ਕਉ ਸੋਝੀ",
+   "prompt": "Stanza 6 says no one is to be seen as low. Stanza 8 says understanding has come to a rare one. Both are in one sabad, under one Rahao. Can you say each in your own words so that neither cancels the other?",
+   "parts": [
+    {
+     "verse": "Ashtpadi 14, complete with Rahao",
+     "lines": [
+      5,
+      6
+     ],
+     "hl": [
+      "ਮਨ ਰੇ",
+      "ਰਜਾਇ",
+      "ਲਿਵ ਲਾਇ"
+     ],
+     "h": "The Rahao"
+    },
+    {
+     "walk": {
+      "verse": "Ashtpadi 14, complete with Rahao",
+      "lines": [
+       19,
+       27
+      ],
+      "title": "Stanzas 6, 7 and 8, a step at a time",
+      "steps": [
+       {
+        "k": "ਸਭੁ ਕੋ",
+        "t": "Everyone is to be called high. No one is seen as low.",
+        "hl": [
+         "ਸਭੁ",
+         "ਕੋ",
+         "ਊਚਾ",
+         "ਨੀਚੁ",
+         "ਦੀਸੈ"
+        ],
+        "ln": 19
+       },
+       {
+        "k": "One maker",
+        "t": "The reason follows in the next line. The vessels were all fashioned by One, and one light is in the three worlds.",
+        "hl": [
+         "ਇਕਨੈ",
+         "ਭਾਂਡੇ",
+         "ਇਕੁ",
+         "ਚਾਨਣੁ"
+        ],
+        "ln": 20
+       },
+       {
+        "k": "ਕਰਮਿ ਮਿਲੈ",
+        "t": "Truth is found when it is given, ਕਰਮਿ. What is granted from the first no one wipes out.",
+        "hl": [
+         "ਕਰਮਿ",
+         "ਮਿਲੈ",
+         "ਬਖਸ"
+        ],
+        "ln": 21
+       },
+       {
+        "k": "ਦਰਗਹਿ",
+        "t": "Stanza 7: contentment in the Guru’s love, and going robed in honour to the court. The honour of pauri 16 is in this sabad too.",
+        "hl": [
+         "ਸੰਤੋਖੁ",
+         "ਦਰਗਹਿ",
+         "ਪੈਧਾ"
+        ],
+        "ln": [
+         22,
+         24
+        ]
+       },
+       {
+        "k": "ਘਟਿ ਘਟਿ",
+        "t": "In every heart the music sounds, day and night.",
+        "hl": [
+         "ਘਟਿ",
+         "ਵਾਜੈ"
+        ],
+        "ln": 25
+       },
+       {
+        "k": "ਵਿਰਲੇ ਕਉ",
+        "t": "Understanding has come to a rare one. The music is in every heart. The understanding of it is not.",
+        "hl": [
+         "ਵਿਰਲੇ",
+         "ਕਉ",
+         "ਸੋਝੀ",
+         "ਪਈ"
+        ],
+        "ln": 26
+       },
+       {
+        "k": "The close",
+        "t": "May the Name not be forgotten. Release comes by living the Sabad.",
+        "hl": [
+         "ਨਾਮੁ",
+         "ਸਬਦੁ",
+         "ਕਮਾਇ"
+        ],
+        "ln": 27
+       }
+      ]
+     }
+    },
+    {
+     "md": "Strong independent parallel",
+     "h2": "Regard for all, and insight for few, in one composition"
+    },
+    {
+     "verse": "Ashtpadi 14, complete with Rahao",
+     "lines": [
+      7,
+      18
+     ],
+     "hl": [
+      "ਹਰਿ ਨਾਮੈ ਤੁਲਿ ਨ ਪੁਜਈ",
+      "ਗਰਬੁ ਗੁਮਾਨੁ",
+      "ਸਚੁ ਆਚਾਰੁ"
+     ],
+     "h": "Stanzas 2 to 5, which the study sums up"
+    },
+    {
+     "grammar": [
+      6
+     ],
+     "h2": "The study’s note on the two statements"
+    },
+    {
+     "deep": "sirirag"
+    }
+   ]
+  },
+  {
+   "s": "Limits",
+   "t": "What the two lines do not say",
+   "g": "ਹੁਕਮੀ ਉਤਮੁ ਨੀਚੁ",
+   "prompt": "Which of the four objections is hardest to answer? Pauri 2 itself says ਹੁਕਮੀ ਉਤਮੁ ਨੀਚੁ. What keeps that line from undoing ਉਤਮੁ ਨੀਚੁ ਨ ਕੋਇ?",
+   "parts": [
+    {
+     "objections": "all",
+     "h2": "Four objections",
+     "intro": "Try each objection yourself before opening the study’s reply."
+    },
+    {
+     "misreads": "all"
+    },
+    {
+     "voice": "all",
+     "h2": "Who speaks, and who acts, in each passage"
+    },
+    {
+     "deps": true,
+     "h2": "How the passages lean on each other"
+    }
+   ]
+  },
+  {
+   "s": "Present",
+   "t": "Present understanding: two different things are being said",
+   "g": "ਪੰਚ • ਜਮਾਤੀ",
+   "prompt": "",
+   "parts": [
+    {
+     "resolve": [
+      {
+       "md": "The question is about",
+       "h2": "Two relationships, not one scale",
+       "since": "These are not mutually exclusive"
+      },
+      {
+       "md": "Present understanding",
+       "h2": "The present reading"
+      }
+     ]
+    },
+    {
+     "figure": true
+    },
+    {
+     "examples": {
+      "title": "Three everyday pictures of being singled out among fellows",
+      "items": [
+       {
+        "pic": "train",
+        "h": "One carriage",
+        "t": "Everyone in the carriage is a fellow traveller. One passenger is awake to where the train is going and another is asleep. Being awake is a real difference. It does not put the sleeper in another carriage, and the one who is awake has no call to look down the aisle. ਸਗਲ ਜਮਾਤੀ is about who is in the carriage. ਪੰਚ ਪਰਵਾਣ is about something else.",
+        "stops": "A train brings the sleeper to the same station as everyone else. Pauri 34 says conduct is weighed, and the closing salok says some come near and some stay far. Jap does not say the journey makes no difference."
+       },
+       {
+        "pic": "stroke",
+        "h": "Two scribes at one table",
+        "t": "One scribe’s stroke is steadier, and the others bring their pages to that scribe to be checked. That is a kind of recognition. Both are still scribes at the same table, and the steadier hand is not worth more as a person. The study’s own picture is close to this: a legible line may guide other scribes without becoming more valuable as paper.",
+        "stops": "A steady hand is earned by practice and judged by the other scribes. In pauri 34 the weighing is at the ਸਚਾ ਦਰਬਾਰੁ and the mark comes ਨਦਰੀ ਕਰਮਿ. The table does not award it."
+       },
+       {
+        "pic": "lamp",
+        "h": "One lamp in a room",
+        "t": "A lamp lights everyone in the room alike. Not everyone is looking at what it shows. Siri Raag puts the two together: one light in all the vessels, and understanding come to a rare one. Regard for all rests on the light. It does not wait for everyone to see by it.",
+        "stops": "A lamp stands apart from the people in the room. The sabad says the light is in the vessels themselves, ਇਕੁ ਚਾਨਣੁ, and that the music sounds in every heart."
+       }
+      ]
+     }
+    },
+    {
+     "glossary": "all"
+    },
+    {
+     "map": {
+      "of": "jap",
+      "title": "The passages this study read, in their places",
+      "sets": [
+       {
+        "k": "ਪੰਚ"
+       },
+       {
+        "k": "ਸਗਲ"
+       },
+       {
+        "k": "ਉਤਮੁ ਨੀਚੁ"
+       }
+      ],
+      "marks": [
+       {
+        "at": 16,
+        "set": 0,
+        "g": "ਪੰਚ ਪਰਵਾਣ",
+        "t": "five forms of the word in four lines"
+       },
+       {
+        "at": 34,
+        "set": 0,
+        "g": "ਪੰਚ ਪਰਵਾਣੁ",
+        "t": "once more, at the true court"
+       },
+       {
+        "at": 28,
+        "set": 1,
+        "g": "ਸਗਲ ਜਮਾਤੀ",
+        "t": "all as fellows"
+       },
+       {
+        "at": "s2",
+        "set": 1,
+        "g": "ਖੇਲੈ ਸਗਲ ਜਗਤੁ",
+        "t": "the whole world at play, and many released together"
+       },
+       {
+        "at": 2,
+        "set": 2,
+        "g": "ਹੁਕਮੀ ਉਤਮੁ ਨੀਚੁ",
+        "t": "high and low, inside Hukam"
+       },
+       {
+        "at": 33,
+        "set": 2,
+        "g": "ਉਤਮੁ ਨੀਚੁ ਨ ਕੋਇ",
+        "t": "no one high or low"
+       }
+      ],
+      "h2": "Looking back over Jap",
+      "intro": "ਪੰਚ and ਜਮਾਤੀ never share a pauri. The lines on high and low stand on either side of them, near the start of Jap and near its end."
+     }
+    },
+    {
+     "md": "First-person scribing reflection",
+     "h2": "As a scribe"
+    },
+    {
+     "remaining": true
+    },
+    {
+     "kids": true
+    },
+    {
+     "notes": true
+    },
+    {
+     "status": true
+    }
+   ]
+  }
+ ]
+}

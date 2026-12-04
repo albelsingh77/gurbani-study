@@ -1,0 +1,671 @@
+{
+ "question_id": "AQ-c8d0befd695201c386751479",
+ "slug": "dargah-maan",
+ "short": "ਜਮਾਤੀ • ਦਰਗਹਿ ਮਾਨੁ",
+ "source": "Jap, pauris 16 and 28",
+ "lines": [
+  "ਪੰਚੇ ਪਾਵਹਿ ਦਰਗਹਿ ਮਾਨੁ ॥",
+  "ਅੰਦਰਹੁ ਝੂਠੇ ਪੈਜ ਬਾਹਰਿ ਦੁਨੀਆ ਅੰਦਰਿ ਫੈਲੁ ॥"
+ ],
+ "unused": [
+  "Primary text and compositional boundaries",
+  "Living glossary",
+  "Strong objections and guards",
+  "Comparison with archived hypotheses",
+  "Remaining questions"
+ ],
+ "payload_replace": [
+  [
+   "remain queued questions",
+   "remain open questions"
+  ]
+ ],
+ "checked_lines": [
+  {
+   "text": "ਜਿਨਿ ਸੇਵਿਆ ਤਿਨਿ ਪਾਇਆ ਮਾਨੁ ॥",
+   "ang": 2,
+   "checked": "SGGS Ang 2, 2026-12-04"
+  },
+  {
+   "text": "ਸੁਣਿਐ ਪੜਿ ਪੜਿ ਪਾਵਹਿ ਮਾਨੁ ॥",
+   "ang": 3,
+   "checked": "SGGS Ang 3, 2026-12-04"
+  },
+  {
+   "text": "ਜੇ ਕੋ ਪਾਵੈ ਤਿਲ ਕਾ ਮਾਨੁ ॥",
+   "ang": 4,
+   "checked": "SGGS Ang 4, 2026-12-04"
+  }
+ ],
+ "terms": [
+  {
+   "g": "ਬਾਹਰਲੀ ਜਮਾਤ",
+   "e": "“the outer class”: the question’s own label; the phrase is not in Jap",
+   "p": 1
+  },
+  {
+   "g": "ਦਰਗਹਿ",
+   "e": "at the court",
+   "p": 1
+  },
+  {
+   "g": "ਮਾਨੁ",
+   "e": "honour; in Jap it is always something received",
+   "p": 2
+  },
+  {
+   "g": "ਜਮਾਤੀ",
+   "e": "fellows, those of one company",
+   "p": 3
+  },
+  {
+   "g": "ਪੈਜ",
+   "e": "honour or standing that shows on the outside",
+   "p": 5
+  },
+  {
+   "g": "ਦੀਬਾਨੁ",
+   "e": "the court",
+   "p": 5
+  }
+ ],
+ "pages": [
+  {
+   "s": "Tension",
+   "t": "An outer fellowship, and honour at the court: is that contrast in the text?",
+   "g": "ਜਮਾਤੀ • ਦਰਗਹਿ ਮਾਨੁ",
+   "lede": "The question sets two things against each other. One is a ਬਾਹਰਲੀ ਜਮਾਤ, an outward fellowship that anyone can be counted in. The other is ਦਰਗਹਿ ਮਾਨੁ, honour at the court. The second phrase is in Jap. The first is the question’s own label, and Jap does not use it. So the first thing to ask is whether the contrast belongs to the text or was brought to it.",
+   "prompt": "Before reading on: think of someone who is honoured in public. Who gave the honour? Now read ਪੰਚੇ ਪਾਵਹਿ ਦਰਗਹਿ ਮਾਨੁ. Who gives it there? Does the line say?",
+   "parts": [
+    {
+     "lead": true,
+     "skip": true
+    },
+    {
+     "facing": [
+      {
+       "verse": "Pauri 28, complete",
+       "lines": [
+        3,
+        3
+       ],
+       "hl": [
+        "ਸਗਲ ਜਮਾਤੀ"
+       ],
+       "h": "Pauri 28: fellows"
+      },
+      {
+       "verse": "Pauri 16, complete",
+       "lines": [
+        2,
+        2
+       ],
+       "hl": [
+        "ਦਰਗਹਿ ਮਾਨੁ"
+       ],
+       "h": "Pauri 16: honour at the court"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "s": "Pauri 16",
+   "t": "Pauri 16: honour that is received",
+   "g": "ਪੰਚੇ ਪਾਵਹਿ ਦਰਗਹਿ ਮਾਨੁ",
+   "prompt": "The verb is ਪਾਵਹਿ, they receive. What would change if the line had said they claim it, or they hold it?",
+   "parts": [
+    {
+     "walk": {
+      "verse": "Pauri 16, complete",
+      "lines": [
+       1,
+       4
+      ],
+      "title": "The second line, word by word",
+      "steps": [
+       {
+        "k": "ਪੰਚੇ",
+        "t": "Who: the ਪੰਚ. A plural subject.",
+        "hl": [
+         "ਪੰਚੇ"
+        ],
+        "ln": 2
+       },
+       {
+        "k": "ਪਾਵਹਿ",
+        "t": "What they do: they receive. It is a verb of getting. It is not a verb of taking, claiming or awarding.",
+        "hl": [
+         "ਪਾਵਹਿ"
+        ],
+        "ln": 2
+       },
+       {
+        "k": "ਦਰਗਹਿ",
+        "t": "Where: at the court. The word fixes where the honour counts.",
+        "hl": [
+         "ਦਰਗਹਿ"
+        ],
+        "ln": 2
+       },
+       {
+        "k": "ਮਾਨੁ",
+        "t": "What is received: honour.",
+        "hl": [
+         "ਮਾਨੁ"
+        ],
+        "ln": 2
+       },
+       {
+        "k": "No giver named",
+        "t": "The line does not say who gives. It says only where the honour is received, and that it is received.",
+        "hl": [
+         "ਪਾਵਹਿ",
+         "ਦਰਗਹਿ"
+        ],
+        "ln": 2
+       },
+       {
+        "k": "ਗੁਰੁ ਏਕੁ ਧਿਆਨੁ",
+        "t": "Two lines on, what marks these people is given: what they attend to.",
+        "hl": [
+         "ਗੁਰੁ",
+         "ਏਕੁ",
+         "ਧਿਆਨੁ"
+        ],
+        "ln": 4
+       }
+      ]
+     }
+    },
+    {
+     "md": "Independent reading",
+     "paras": [
+      0,
+      0
+     ],
+     "h2": "Received at the court; no procedure for conferring it"
+    },
+    {
+     "grammar": [
+      0
+     ],
+     "h2": "The study’s note on the line"
+    },
+    {
+     "map": {
+      "of": "jap",
+      "title": "ਮਾਨੁ in Jap",
+      "sets": [
+       {
+        "k": "ਮਾਨੁ"
+       }
+      ],
+      "marks": [
+       {
+        "at": 5,
+        "set": 0,
+        "g": "ਪਾਇਆ ਮਾਨੁ",
+        "t": "found by the one who served"
+       },
+       {
+        "at": 10,
+        "set": 0,
+        "g": "ਪਾਵਹਿ ਮਾਨੁ",
+        "t": "received through hearing"
+       },
+       {
+        "at": 16,
+        "set": 0,
+        "g": "ਪਾਵਹਿ ਦਰਗਹਿ ਮਾਨੁ",
+        "t": "received at the court"
+       },
+       {
+        "at": 21,
+        "set": 0,
+        "g": "ਤਿਲ ਕਾ ਮਾਨੁ",
+        "t": "a sesame seed’s worth"
+       }
+      ],
+      "h2": "The word across Jap",
+      "intro": "ਮਾਨੁ comes four times in Jap. The panel below reads the four lines."
+     }
+    },
+    {
+     "deep": "maan"
+    }
+   ]
+  },
+  {
+   "s": "Pauri 28",
+   "t": "Pauri 28: is fellowship only outward?",
+   "g": "ਸਗਲ ਜਮਾਤੀ • ਮਨਿ ਜੀਤੈ",
+   "prompt": "If ਸਗਲ ਜਮਾਤੀ were only a matter of outward membership, why would the same line go on to the mind?",
+   "parts": [
+    {
+     "walk": {
+      "verse": "Pauri 28, complete",
+      "lines": [
+       1,
+       5
+      ],
+      "title": "Pauri 28, in four steps",
+      "steps": [
+       {
+        "k": "The kit",
+        "t": "Lines 1 and 2 take the things a yogi is known by and set each beside ਸੰਤੋਖੁ, ਸਰਮੁ, ਧਿਆਨ, ਪਰਤੀਤਿ.",
+        "hl": [
+         "ਸੰਤੋਖੁ",
+         "ਸਰਮੁ",
+         "ਧਿਆਨ",
+         "ਪਰਤੀਤਿ"
+        ],
+        "ln": [
+         1,
+         2
+        ]
+       },
+       {
+        "k": "ਸਗਲ ਜਮਾਤੀ",
+        "t": "The order’s name is treated the same way. Beside it stands: all, as fellows.",
+        "hl": [
+         "ਆਈ",
+         "ਪੰਥੀ",
+         "ਸਗਲ",
+         "ਜਮਾਤੀ"
+        ],
+        "ln": 3
+       },
+       {
+        "k": "ਮਨਿ ਜੀਤੈ",
+        "t": "The line does not stop at fellowship. It goes on to the mind.",
+        "hl": [
+         "ਮਨਿ",
+         "ਜੀਤੈ",
+         "ਜਗੁ",
+         "ਜੀਤੁ"
+        ],
+        "ln": 3
+       },
+       {
+        "k": "ਆਦੇਸੁ ਤਿਸੈ",
+        "t": "The bow goes to that One. It does not go to the group.",
+        "hl": [
+         "ਆਦੇਸੁ",
+         "ਤਿਸੈ"
+        ],
+        "ln": [
+         4,
+         5
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "md": "Independent reading",
+     "paras": [
+      1,
+      1
+     ],
+     "h2": "Fellowship that asks something of the one who belongs"
+    },
+    {
+     "grammar": [
+      1,
+      2
+     ],
+     "h2": "The study’s notes on the line"
+    }
+   ]
+  },
+  {
+   "s": "Pauri 34",
+   "t": "Pauri 34: the bridge between the two",
+   "g": "ਤਿਥੈ ਸੋਹਨਿ ਪੰਚ ਪਰਵਾਣੁ",
+   "prompt": "Pauri 34 has many kinds of beings, a weighing of conduct, and the accepted, all in eleven lines. Who does the weighing? Is any person in the pauri given that work?",
+   "parts": [
+    {
+     "walk": {
+      "verse": "Pauri 34, complete",
+      "lines": [
+       1,
+       11
+      ],
+      "title": "Pauri 34, in five movements",
+      "steps": [
+       {
+        "k": "ਧਰਮ ਸਾਲ",
+        "t": "Time and the elements, and in the middle of them the earth, set as a place for practising ਧਰਮ.",
+        "hl": [
+         "ਧਰਤੀ",
+         "ਧਰਮ",
+         "ਸਾਲ"
+        ],
+        "ln": [
+         1,
+         3
+        ]
+       },
+       {
+        "k": "Many beings",
+        "t": "Beings of many ways and colours, with names without end. Everyone is in the scene before anyone is singled out.",
+        "hl": [
+         "ਜੀਅ",
+         "ਅਨੇਕ",
+         "ਅਨੰਤ"
+        ],
+        "ln": [
+         4,
+         5
+        ]
+       },
+       {
+        "k": "ਵੀਚਾਰੁ",
+        "t": "Deed by deed there is weighing, and the court where it belongs is true.",
+        "hl": [
+         "ਕਰਮੀ",
+         "ਵੀਚਾਰੁ",
+         "ਸਚਾ",
+         "ਦਰਬਾਰੁ"
+        ],
+        "ln": [
+         6,
+         7
+        ]
+       },
+       {
+        "k": "ਨੀਸਾਣੁ",
+        "t": "There the ਪੰਚ look fitting, and the mark falls ਨਦਰੀ ਕਰਮਿ. It is received.",
+        "hl": [
+         "ਪੰਚ",
+         "ਪਰਵਾਣੁ",
+         "ਨਦਰੀ",
+         "ਕਰਮਿ",
+         "ਨੀਸਾਣੁ"
+        ],
+        "ln": [
+         8,
+         9
+        ]
+       },
+       {
+        "k": "ਕਚ ਪਕਾਈ",
+        "t": "Raw and ripe are found out there. It is known on arriving.",
+        "hl": [
+         "ਕਚ",
+         "ਪਕਾਈ",
+         "ਓਥੈ",
+         "ਜਾਪੈ"
+        ],
+        "ln": [
+         10,
+         11
+        ]
+       }
+      ],
+      "by": "line"
+     }
+    },
+    {
+     "md": "Independent reading",
+     "paras": [
+      2,
+      2
+     ],
+     "h2": "Difference kept, and no social label made its measure"
+    },
+    {
+     "grammar": [
+      5
+     ],
+     "h2": "The study’s note on ਕਰਮੀ ਕਰਮੀ and ਨਦਰੀ ਕਰਮਿ"
+    }
+   ]
+  },
+  {
+   "s": "Asa di Vaar",
+   "t": "Asa di Vaar: honour outside, and one court for you and me",
+   "g": "ਪੈਜ ਬਾਹਰਿ • ਦੀਬਾਨੁ ਏਕੋ",
+   "prompt": "The salok says honour outside can sit over falsehood within. Does it say that all public honour is false? What does ਹਮਾ ਤੁਮੑਾ ਮੇਲੁ do to the one who is reading it?",
+   "parts": [
+    {
+     "verse": "Asa di Vaar, pauri 20, both preceding saloks, complete",
+     "lines": [
+      1,
+      5
+     ],
+     "hl": [
+      "ਫਿਕੀ ਸੋਇ",
+      "ਫਿਕਾ ਦਰਗਹ ਸਟੀਐ"
+     ],
+     "h": "The first salok"
+    },
+    {
+     "walk": {
+      "verse": "Asa di Vaar, pauri 20, both preceding saloks, complete",
+      "lines": [
+       6,
+       15
+      ],
+      "title": "The second salok, a step at a time",
+      "steps": [
+       {
+        "k": "ਪੈਜ ਬਾਹਰਿ",
+        "t": "False within, and honour outside. The line sets the two side by side as something that happens.",
+        "hl": [
+         "ਅੰਦਰਹੁ",
+         "ਝੂਠੇ",
+         "ਪੈਜ",
+         "ਬਾਹਰਿ"
+        ],
+        "ln": 7
+       },
+       {
+        "k": "ਮੈਲੁ",
+        "t": "Bathing at the sixty-eight ਤੀਰਥ does not take the ਮੈਲੁ off.",
+        "hl": [
+         "ਅਠਸਠਿ",
+         "ਤੀਰਥ",
+         "ਮੈਲੁ"
+        ],
+        "ln": 8
+       },
+       {
+        "k": "The other way round",
+        "t": "Silk within and rags outside: those are the good ones in the world.",
+        "hl": [
+         "ਪਟੁ",
+         "ਅੰਦਰਿ",
+         "ਬਾਹਰਿ",
+         "ਗੁਦੜੁ",
+         "ਭਲੇ"
+        ],
+        "ln": 9
+       },
+       {
+        "k": "ਨੇਹੁ",
+        "t": "Four lines describe them: their love is fixed on ਰਬ, they laugh and weep in that colour, and they care for no one’s opinion but the true Master’s.",
+        "hl": [
+         "ਨੇਹੁ",
+         "ਰਬ",
+         "ਰੰਗਿ",
+         "ਸਚੇ"
+        ],
+        "ln": [
+         10,
+         13
+        ]
+       },
+       {
+        "k": "ਦੀਬਾਨੁ ਏਕੋ",
+        "t": "One court, one pen.",
+        "hl": [
+         "ਦੀਬਾਨੁ",
+         "ਏਕੋ",
+         "ਕਲਮ",
+         "ਏਕਾ"
+        ],
+        "ln": 14
+       },
+       {
+        "k": "ਹਮਾ ਤੁਮੑਾ",
+        "t": "We and you meet there. The speaker stands inside the examination with everyone else.",
+        "hl": [
+         "ਹਮਾ",
+         "ਤੁਮੑਾ",
+         "ਮੇਲੁ"
+        ],
+        "ln": 14
+       },
+       {
+        "k": "ਲੇਖਾ",
+        "t": "At the door the account is taken.",
+        "hl": [
+         "ਦਰਿ",
+         "ਲੇਖਾ"
+        ],
+        "ln": 15
+       }
+      ]
+     }
+    },
+    {
+     "md": "A more direct",
+     "paras": [
+      0,
+      0
+     ],
+     "h2": "Honour outside can come apart from what is within"
+    },
+    {
+     "verse": "Asa di Vaar, pauri 20, continuation after Ang 473 saloks",
+     "hl": [
+      "ਦੇਖਹਿ ਕੀਤਾ ਆਪਣਾ",
+      "ਕਚੀ ਪਕੀ",
+      "ਆਪਣ ਹਥੀ ਆਪਣਾ ਆਪੇ ਹੀ ਕਾਜੁ ਸਵਾਰੀਐ"
+     ],
+     "h": "Pauri 20"
+    },
+    {
+     "md": "A more direct",
+     "paras": [
+      1,
+      1
+     ],
+     "notitle": true
+    },
+    {
+     "grammar": [
+      3,
+      4
+     ],
+     "h2": "The study’s notes on the two lines"
+    }
+   ]
+  },
+  {
+   "s": "Limits",
+   "t": "What the distinction does not license",
+   "g": "ਹਮਾ ਤੁਮੑਾ ਮੇਲੁ",
+   "prompt": "The study separates standing among people, lived fellowship, and recognition at the court. Which of the five misreadings would be easiest for you to slip into?",
+   "parts": [
+    {
+     "md": "Grammar, voice and scope",
+     "paras": [
+      0,
+      9
+     ],
+     "skip": true
+    },
+    {
+     "md": "Grammar, voice and scope",
+     "paras": [
+      10,
+      10
+     ],
+     "h2": "What the distinction rests on"
+    },
+    {
+     "objections": "all",
+     "h2": "Four objections"
+    },
+    {
+     "misreads": "all"
+    },
+    {
+     "voice": "all",
+     "h2": "Who speaks, and who acts, in each passage"
+    },
+    {
+     "deps": true,
+     "h2": "How the passages lean on each other"
+    }
+   ]
+  },
+  {
+   "s": "Present",
+   "t": "Present understanding: three things, and none of them is a class of people",
+   "g": "ਮਾਨੁ • ਜਮਾਤੀ • ਪੈਜ",
+   "prompt": "",
+   "parts": [
+    {
+     "resolve": [
+      {
+       "lead": true,
+       "h2": "The terms, corrected"
+      },
+      {
+       "md": "Present understanding",
+       "h2": "The present reading"
+      }
+     ]
+    },
+    {
+     "figure": true
+    },
+    {
+     "examples": {
+      "title": "Three everyday pictures of standing, fellowship and recognition",
+      "items": [
+       {
+        "pic": "scale",
+        "h": "Applause and the scales",
+        "t": "A page can be praised by the whole room and still weigh light. It can be ignored and weigh true. Applause and the scales are two different things, and Asa di Vaar says they can come apart: ਪੈਜ ਬਾਹਰਿ, with falsehood within. The study’s own picture is that a correct letter stays correct whether it is applauded or ignored.",
+        "stops": "The salok does not say applause is always wrong, and the study guards the point: not all public honour is false. Nor can the owner of the page read these scales. Pauri 34 says it is known on arriving."
+       },
+       {
+        "pic": "pen",
+        "h": "One pen",
+        "t": "ਦੀਬਾਨੁ ਏਕੋ ਕਲਮ ਏਕਾ: one court and one pen, for me and for you. A scribe who checks other people’s pages is written by the same pen as they are. The line leaves no seat from which one fellow could hand down another’s verdict.",
+        "stops": "A pen in a hand suggests a writer one could watch at work. The salok gives no such view. It says only that the court is one, and that we meet there."
+       },
+       {
+        "pic": "bricks",
+        "h": "My own wall",
+        "t": "A title over the gate lays no bricks. Pauri 20 ends by handing the work back: with your own hands set your own task right. Belonging to a respected group does not build my wall. I am not asked to inspect my neighbour’s wall either.",
+        "stops": "A builder works alone and owns the wall. The same pauri begins by saying that the One made the creation and holds its power, and Jap 34 says the mark comes ਨਦਰੀ ਕਰਮਿ. The work is mine to do. The recognition is not mine to issue."
+       }
+      ]
+     }
+    },
+    {
+     "glossary": "all"
+    },
+    {
+     "md": "First-person scribing application",
+     "h2": "As a scribe"
+    },
+    {
+     "remaining": true
+    },
+    {
+     "notes": true
+    },
+    {
+     "status": true
+    }
+   ]
+  }
+ ]
+}

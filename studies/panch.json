@@ -1,0 +1,664 @@
+{
+ "question_id": "AQ-9f95d56c53c65e032adce7d0",
+ "slug": "panch",
+ "short": "ਪੰਚ: a number, or a people?",
+ "source": "Jap, pauris 16 and 34",
+ "lines": [
+  "ਪੰਚ ਪਰਵਾਣ ਪੰਚ ਪਰਧਾਨੁ ॥",
+  "ਪੰਚਮਿ ਪੰਚ ਪ੍ਰਧਾਨ ਤੇ ਜਿਹ ਜਾਨਿਓ ਪਰਪੰਚੁ ॥"
+ ],
+ "unused": [
+  "Primary text units",
+  "Grammar and alternatives",
+  "Voice and agency",
+  "Verse dependencies",
+  "Living glossary",
+  "Strong objections",
+  "Misreads and guards",
+  "Comparison with archive",
+  "Remaining questions"
+ ],
+ "replace": [
+  [
+   " or claim user acceptance",
+   ""
+  ]
+ ],
+ "terms": [
+  {
+   "g": "ਪੰਚ",
+   "e": "the everyday word for five; in pauri 16 it stands with nothing to count, and the study asks what it names",
+   "p": 1
+  },
+  {
+   "g": "ਪੰਚੇ",
+   "e": "a form of ਪੰਚ used with plural verbs in pauri 16",
+   "p": 2
+  },
+  {
+   "g": "ਪਰਧਾਨੁ",
+   "e": "foremost, leading",
+   "p": 2
+  },
+  {
+   "g": "ਪੰਚਮਿ",
+   "e": "the fifth day of the lunar fortnight; Thiti goes through the days in order",
+   "p": 3
+  },
+  {
+   "g": "ਪਰਪੰਚੁ",
+   "e": "the spread-out show of the world",
+   "p": 3
+  },
+  {
+   "g": "ਪੰਚ ਚੋਰ",
+   "e": "five thieves, named one by one on Ang 600",
+   "p": 4
+  }
+ ],
+ "pages": [
+  {
+   "s": "Tension",
+   "t": "One word, three ways to take it",
+   "g": "ਪੰਚ",
+   "lede": "ਪੰਚ is the everyday word for five. In pauri 16 it opens four lines running, and nothing stands after it to be counted.",
+   "prompt": "Before reading on: what would you expect to find in the lines if ਪੰਚ were a count? What if it named a kind of person? Write down one test for each.",
+   "parts": [
+    {
+     "lead": true
+    },
+    {
+     "walk": {
+      "verse": "Pauri 16",
+      "lines": [
+       1,
+       4
+      ],
+      "title": "Three ways of taking the word",
+      "steps": [
+       {
+        "k": "A. A count",
+        "t": "Five of something: five people, or five of a kind. If so, it is fair to ask which five, and to look for the noun that the number counts.",
+        "hl": [
+         "ਪੰਚ",
+         "ਪੰਚੇ",
+         "ਪੰਚਾ"
+        ]
+       },
+       {
+        "k": "B. A kind of person",
+        "t": "People known by what they are like, whatever their number. If so, the words around ਪੰਚ should describe them: what they do, what they receive, what they attend to.",
+        "hl": [
+         "ਪਰਵਾਣ",
+         "ਪਰਧਾਨੁ",
+         "ਪਾਵਹਿ",
+         "ਸੋਹਹਿ",
+         "ਧਿਆਨੁ"
+        ]
+       },
+       {
+        "k": "C. A title",
+        "t": "A set name for a recognised body, the way a village has its panch. If so, the word can stand alone as a name, and one would look for some sign of who belongs.",
+        "hl": [
+         "ਪੰਚ",
+         "ਦਰਗਹਿ",
+         "ਦਰਿ",
+         "ਰਾਜਾਨੁ"
+        ]
+       }
+      ],
+      "mode": "readings",
+      "intro": "Choose a reading to see which words it would lean on. The pages that follow test all three."
+     }
+    },
+    {
+     "map": {
+      "of": "jap",
+      "title": "Where ਪੰਚ comes in Jap",
+      "sets": [
+       {
+        "k": "ਪੰਚ and its forms"
+       }
+      ],
+      "marks": [
+       {
+        "at": 16,
+        "set": 0,
+        "g": "ਪੰਚ ਪਰਵਾਣ",
+        "t": "five times in the first four lines"
+       },
+       {
+        "at": 34,
+        "set": 0,
+        "g": "ਪੰਚ ਪਰਵਾਣੁ",
+        "t": "once"
+       }
+      ],
+      "intro": "Two pauris, eighteen apart. The word comes nowhere else in Jap."
+     }
+    }
+   ]
+  },
+  {
+   "s": "Pauri 16",
+   "t": "Pauri 16: what the forms can show, and what they cannot",
+   "g": "ਪੰਚ • ਪੰਚੇ • ਪੰਚਾ",
+   "prompt": "The verbs are plural. Does a plural verb tell you how many? Which word in these four lines is plainly a number?",
+   "parts": [
+    {
+     "walk": {
+      "verse": "Pauri 16",
+      "lines": [
+       1,
+       4
+      ],
+      "title": "The first four lines, a step at a time",
+      "steps": [
+       {
+        "k": "ਪੰਚ, twice",
+        "t": "The word comes twice in the first line. Each time a describing word follows it: ਪਰਵਾਣ, then ਪਰਧਾਨੁ. No noun follows for it to count.",
+        "hl": [
+         "ਪੰਚ",
+         "ਪਰਵਾਣ",
+         "ਪਰਧਾਨੁ"
+        ],
+        "ln": 1
+       },
+       {
+        "k": "ਪੰਚੇ",
+        "t": "In lines 2 and 3 the form is ਪੰਚੇ. What the ending adds is one of the study’s open questions.",
+        "hl": [
+         "ਪੰਚੇ"
+        ],
+        "ln": [
+         2,
+         3
+        ]
+       },
+       {
+        "k": "ਪਾਵਹਿ, ਸੋਹਹਿ",
+        "t": "Both verbs are plural: they receive, they look fitting. That shows more than one. It does not show how many.",
+        "hl": [
+         "ਪਾਵਹਿ",
+         "ਸੋਹਹਿ"
+        ],
+        "ln": [
+         2,
+         3
+        ]
+       },
+       {
+        "k": "ਪੰਚਾ ਕਾ",
+        "t": "Of the ਪੰਚ. The form changes once more before ਕਾ.",
+        "hl": [
+         "ਪੰਚਾ",
+         "ਕਾ"
+        ],
+        "ln": 4
+       },
+       {
+        "k": "ਏਕੁ",
+        "t": "The one word in these four lines that is plainly a number is ਏਕੁ, one. It goes with ਗੁਰੁ and ਧਿਆਨੁ.",
+        "hl": [
+         "ਗੁਰੁ",
+         "ਏਕੁ",
+         "ਧਿਆਨੁ"
+        ],
+        "ln": 4
+       }
+      ]
+     }
+    },
+    {
+     "md": "Reading Jap 16",
+     "h2": "Five written forms are not five people"
+    },
+    {
+     "verse": "Pauri 15",
+     "hl": [
+      "ਮੰਨੈ",
+      "ਪਰਵਾਰੈ ਸਾਧਾਰੁ",
+      "ਤਰੈ ਤਾਰੇ",
+      "ਜੇ ਕੋ ਮੰਨਿ ਜਾਣੈ"
+     ],
+     "h": "Pauri 15, which comes just before"
+    },
+    {
+     "verse": "Pauri 16",
+     "lines": [
+      5,
+      24
+     ],
+     "hl": [
+      "ਕਰਤੇ ਕੈ ਕਰਣੈ",
+      "ਦਇਆ",
+      "ਸੰਤੋਖੁ",
+      "ਨਿਰੰਕਾਰ"
+     ],
+     "h": "The rest of pauri 16"
+    },
+    {
+     "grammar": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "h2": "The study’s notes on these forms"
+    }
+   ]
+  },
+  {
+   "s": "Thiti",
+   "t": "Thiti, Ang 297: the same pairing, and a clause that says who",
+   "g": "ਪੰਚ ਬਿਕਾਰ • ਪੰਚ ਪ੍ਰਧਾਨ",
+   "prompt": "ਪੰਚ comes twice within a few lines, once before ਬਿਕਾਰ and once before ਪ੍ਰਧਾਨ. What is different about the words that follow it each time?",
+   "parts": [
+    {
+     "walk": {
+      "verse": "Salok and pauri 5",
+      "lines": [
+       1,
+       12
+      ],
+      "title": "Salok and pauri 5 of Thiti, a step at a time",
+      "steps": [
+       {
+        "k": "ਪੰਚ ਬਿਕਾਰ",
+        "t": "The salok: five, and at once the noun it counts, ਬਿਕਾਰ. They dwell in the mind.",
+        "hl": [
+         "ਪੰਚ",
+         "ਬਿਕਾਰ"
+        ],
+        "ln": 2
+       },
+       {
+        "k": "ਪੰਚਮਿ",
+        "t": "The pauri opens with the fifth day. Thiti goes through the lunar days one by one, and this is the fifth pauri.",
+        "hl": [
+         "ਪੰਚਮਿ"
+        ],
+        "ln": 5
+       },
+       {
+        "k": "ਪੰਚ ਪ੍ਰਧਾਨ",
+        "t": "Then the pairing of Jap 16 again: ਪੰਚ with ਪ੍ਰਧਾਨ. This time no noun follows to be counted.",
+        "hl": [
+         "ਪੰਚ",
+         "ਪ੍ਰਧਾਨ"
+        ],
+        "ln": 5
+       },
+       {
+        "k": "ਤੇ ਜਿਹ",
+        "t": "A clause follows that says who they are: those who have known the ਪਰਪੰਚੁ for what it is.",
+        "hl": [
+         "ਤੇ",
+         "ਜਿਹ",
+         "ਜਾਨਿਓ",
+         "ਪਰਪੰਚੁ"
+        ],
+        "ln": 5
+       },
+       {
+        "k": "The contrast",
+        "t": "Six lines set two ways of living side by side: caught by taste and attachment and not remembering ਰਚਨਹਾਰੁ, or in ਭਾਉ ਭਗਤਿ and not smeared by maya.",
+        "hl": [
+         "ਮਿਥਿਆ",
+         "ਅਗਿਆਨਿ",
+         "ਰਚਨਹਾਰੁ",
+         "ਭਾਉ",
+         "ਭਗਤਿ"
+        ],
+        "ln": [
+         6,
+         11
+        ]
+       },
+       {
+        "k": "ਬਿਰਲੇ",
+        "t": "Rare are those who are found not absorbed in the ਪਰਪੰਚ. A second clause of the same kind. Rare is not a number.",
+        "hl": [
+         "ਬਿਰਲੇ",
+         "ਜੋ",
+         "ਰਚਹਿ",
+         "ਪਰਪੰਚ"
+        ],
+        "ln": 12
+       }
+      ]
+     }
+    },
+    {
+     "md": "The decisive local contrast",
+     "h2": "Two uses, a few lines apart"
+    },
+    {
+     "grammar": [
+      4
+     ],
+     "h2": "The study’s note on the line"
+    }
+   ]
+  },
+  {
+   "s": "Soratth",
+   "t": "Soratth, Ang 600: here the five are named",
+   "g": "ਪੰਚ ਚੋਰ",
+   "prompt": "In Soratth the five are listed one by one. Jap 16 has no list. Is the missing list an accident, or is it evidence? What would it take to carry a list of five from one sabad into another?",
+   "parts": [
+    {
+     "verse": "Soratth, composition 2, complete with Rahao",
+     "lines": [
+      5,
+      6
+     ],
+     "hl": [
+      "ਮਨ ਮੇਰੇ",
+      "ਗੁਰ ਸਬਦੀ",
+      "ਬਿਨੁ ਸਬਦੈ"
+     ],
+     "h": "The Rahao"
+    },
+    {
+     "walk": {
+      "verse": "Soratth, composition 2, complete with Rahao",
+      "lines": [
+       7,
+       9
+      ],
+      "title": "Stanza 2, a step at a time",
+      "steps": [
+       {
+        "k": "ਪੰਚ ਚੋਰ",
+        "t": "Five, and at once the noun it counts: thieves. They live inside this body.",
+        "hl": [
+         "ਪੰਚ",
+         "ਚੋਰ",
+         "ਦੇਹੀ"
+        ],
+        "ln": 7
+       },
+       {
+        "k": "Five names",
+        "t": "The same line names them. Count the names: five.",
+        "hl": [
+         "ਕਾਮੁ",
+         "ਕ੍ਰੋਧੁ",
+         "ਲੋਭੁ",
+         "ਮੋਹੁ",
+         "ਅਹੰਕਾਰਾ"
+        ],
+        "ln": 7
+       },
+       {
+        "k": "ਵਸਹਿ, ਲੂਟਹਿ",
+        "t": "They dwell, they loot. Plural verbs of doing, and the doers are not people. Verbs like these cannot show that a ਪੰਚ is a group of persons.",
+        "hl": [
+         "ਵਸਹਿ",
+         "ਲੂਟਹਿ"
+        ],
+        "ln": [
+         7,
+         8
+        ]
+       },
+       {
+        "k": "ਬਾਝੁ ਗੁਰੂ",
+        "t": "The stanza ends on the remedy that is missing: without the Guru, darkness.",
+        "hl": [
+         "ਬਾਝੁ",
+         "ਗੁਰੂ",
+         "ਗੁਬਾਰਾ"
+        ],
+        "ln": 9
+       }
+      ]
+     }
+    },
+    {
+     "md": "Negative control",
+     "h2": "An explicit list, and what it does not license"
+    },
+    {
+     "verse": "Soratth, composition 2, complete with Rahao",
+     "lines": [
+      10,
+      15
+     ],
+     "hl": [
+      "ਹਉਮੈ ਮੇਰਾ",
+      "ਗੁਰਮੁਖਿ",
+      "ਨਾਮੁ",
+      "ਸਬਦਿ"
+     ],
+     "h": "Stanzas 3 and 4"
+    },
+    {
+     "deep": "count"
+    }
+   ]
+  },
+  {
+   "s": "Back to Jap",
+   "t": "Back to Jap: pauris 33, 34 and 28",
+   "g": "ਤਿਥੈ ਸੋਹਨਿ ਪੰਚ ਪਰਵਾਣੁ",
+   "prompt": "Pauri 16 has ਪੰਚ ਪਰਵਾਣ. Pauri 34 has ਪੰਚ ਪਰਵਾਣੁ. What is the same around the word in the two lines, and what differs?",
+   "parts": [
+    {
+     "align": {
+      "title": "The two ਪੰਚ lines of Jap, word under word",
+      "slots": [
+       {
+        "k": "Before",
+        "t": "In pauri 16 the word opens the line. In pauri 34 it comes after ਤਿਥੈ ਸੋਹਨਿ: there, they look fitting."
+       },
+       {
+        "k": "ਪੰਚ",
+        "t": "The same form in both lines."
+       },
+       {
+        "k": "ਪਰਵਾਣ, ਪਰਵਾਣੁ",
+        "t": "The same word with two endings. Whether the ending changes its job in the line is one of the study’s open questions."
+       },
+       {
+        "k": "After",
+        "t": "Pauri 16 goes on to a second pairing, ਪੰਚ ਪਰਧਾਨੁ. In pauri 34 the line ends here."
+       }
+      ],
+      "rows": [
+       {
+        "verse": "Pauri 16",
+        "line": 1,
+        "cut": [
+         0,
+         1,
+         2
+        ]
+       },
+       {
+        "verse": "Pauri 34",
+        "line": 8,
+        "cut": [
+         2,
+         3,
+         4
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "facing": [
+      {
+       "verse": "Pauri 33",
+       "lines": [
+        7,
+        8
+       ],
+       "hl": [
+        "ਉਤਮੁ ਨੀਚੁ ਨ ਕੋਇ"
+       ],
+       "h": "Pauri 33 ends"
+      },
+      {
+       "verse": "Pauri 34",
+       "lines": [
+        6,
+        11
+       ],
+       "hl": [
+        "ਕਰਮੀ ਕਰਮੀ",
+        "ਸਚਾ ਦਰਬਾਰੁ",
+        "ਪੰਚ ਪਰਵਾਣੁ",
+        "ਨਦਰੀ ਕਰਮਿ",
+        "ਕਚ ਪਕਾਈ"
+       ],
+       "h": "Pauri 34 goes on"
+      }
+     ]
+    },
+    {
+     "md": "Returning to Jap",
+     "h2": "Recognised, and not self-certified"
+    },
+    {
+     "verse": "Pauri 28",
+     "lines": [
+      3,
+      3
+     ],
+     "hl": [
+      "ਸਗਲ ਜਮਾਤੀ",
+      "ਮਨਿ ਜੀਤੈ"
+     ],
+     "h": "Pauri 28, line 3"
+    },
+    {
+     "grammar": [
+      5
+     ],
+     "h2": "The study’s note on ਪਰਵਾਣ and ਪਰਵਾਣੁ"
+    }
+   ]
+  },
+  {
+   "s": "Limits",
+   "t": "What the parallels do not settle",
+   "g": "ਪੰਚਮਿ ਪੰਚ",
+   "prompt": "The Thiti pauri is the fifth, and it opens ਪੰਚਮਿ ਪੰਚ. Is that a play on five? If it is, does it turn the ਪੰਚ into five people?",
+   "parts": [
+    {
+     "objections": "all",
+     "h2": "Four objections"
+    },
+    {
+     "misreads": "all"
+    },
+    {
+     "voice": "all",
+     "h2": "Who speaks, and who acts, in each passage"
+    },
+    {
+     "deps": true,
+     "h2": "How the passages lean on each other"
+    }
+   ]
+  },
+  {
+   "s": "Present",
+   "t": "Present understanding: read the neighbours before the number",
+   "g": "ਪੰਚ",
+   "prompt": "",
+   "parts": [
+    {
+     "resolve": [
+      {
+       "md": "Present understanding",
+       "h2": "The present reading"
+      }
+     ]
+    },
+    {
+     "figure": true
+    },
+    {
+     "tally": {
+      "h2": "The word in this study’s passages",
+      "title": "ਪੰਚ, and what stands beside it",
+      "unit": "use of the word",
+      "rows": [
+       {
+        "label": "Jap, pauri 16",
+        "n": 5,
+        "t": "ਪਰਵਾਣ, ਪਰਧਾਨੁ, plural verbs, ਕਾ. No noun counted, no list."
+       },
+       {
+        "label": "Jap, pauri 34",
+        "n": 1,
+        "t": "ਪਰਵਾਣੁ. No noun counted, no list."
+       },
+       {
+        "label": "Thiti, salok 5",
+        "n": 1,
+        "t": "ਪੰਚ ਬਿਕਾਰ: a noun is counted."
+       },
+       {
+        "label": "Thiti, pauri 5",
+        "n": 1,
+        "t": "ਪੰਚ ਪ੍ਰਧਾਨ, then a clause saying who they are. ਪੰਚਮਿ, the fifth, is a separate word and is left out of the count."
+       },
+       {
+        "label": "Soratth, stanza 2",
+        "n": 1,
+        "t": "ਪੰਚ ਚੋਰ: a noun is counted, and five names follow."
+       }
+      ],
+      "sum": "Nine uses. In two the word counts a noun. In seven it stands as a name, with describing words beside it."
+     }
+    },
+    {
+     "examples": {
+      "title": "Three everyday pictures of a number-word that names people",
+      "items": [
+       {
+        "pic": "doors",
+        "h": "The panch of a village",
+        "t": "In a village, those who sit to settle a matter are called the panch. The word comes from five, yet people use it for the elders as elders and do not count heads first. A number-word can become the name of a kind of person. The study leaves room for this: it does not rule out an old social picture behind ਪੰਚ.",
+        "stops": "Village elders are chosen by the village and sit by its custom. Jap gives no names, no seats and no way of being appointed. In pauri 34 the acceptance is at the ਸਚਾ ਦਰਬਾਰੁ, and the mark comes ਨਦਰੀ ਕਰਮਿ."
+       },
+       {
+        "pic": "branch",
+        "h": "One stem, three branches",
+        "t": "ਪੰਚ ਬਿਕਾਰ, ਪੰਚ ਚੋਰ, ਪੰਚ ਪਰਵਾਣ. The written word is one stem. What it names divides according to the words that follow it: vices in the Thiti salok, thieves in Soratth, the accepted in Jap. The stem alone does not tell you which branch you are on.",
+        "stops": "Branches part once and stay apart. A word can hold two senses at the same moment. ਪੰਚਮਿ ਪੰਚ, at the head of the fifth pauri of Thiti, may be doing just that, and the study leaves the question open."
+       },
+       {
+        "pic": "key",
+        "h": "A key cut for one lock",
+        "t": "Soratth names its five thieves, and that list opens that sabad. Carrying a list of five into Jap 16, whether five vices or five virtues, is trying a key in a lock it was not cut for. The study asks for a bridge in the text before any list is brought across.",
+        "stops": "A key either turns or it does not. The sense of a word is settled more slowly, by its neighbours in the line, and sometimes it is not settled. The study’s reading of ਪੰਚ is its strongest reading. It is not a proof."
+       }
+      ]
+     }
+    },
+    {
+     "glossary": "all"
+    },
+    {
+     "md": "First-person scribing application",
+     "h2": "As a scribe"
+    },
+    {
+     "remaining": true
+    },
+    {
+     "notes": true
+    },
+    {
+     "status": true
+    }
+   ]
+  }
+ ]
+}

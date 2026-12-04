@@ -1,0 +1,806 @@
+{
+ "question_id": "AQ-54893341116fe5be82d0bcfc",
+ "slug": "karmi-nadri",
+ "short": "ਕਰਮੀ ਕਰਮੀ • ਨਦਰੀ ਕਰਮਿ • ਕਚ ਪਕਾਈ",
+ "source": "Jap, pauri 34",
+ "lines": [
+  "ਕਰਮੀ ਕਰਮੀ ਹੋਇ ਵੀਚਾਰੁ ॥",
+  "ਨਦਰੀ ਕਰਮਿ ਪਵੈ ਨੀਸਾਣੁ ॥"
+ ],
+ "unused": [
+  "Comparison with the archive",
+  "Remaining questions",
+  "Primary-text evidence"
+ ],
+ "checked_lines": [
+  {
+   "text": "ਨਾਨਕ ਨਦਰੀ ਕਰਮੀ ਦਾਤਿ ॥੨੪॥",
+   "ang": 5,
+   "checked": "SGGS Ang 5, 2026-12-04"
+  }
+ ],
+ "terms": [
+  {
+   "g": "ਕਰਮੀ ਕਰਮੀ",
+   "e": "deed by deed; the study reads it as conduct, each in relation to its own acts",
+   "p": 2
+  },
+  {
+   "g": "ਵੀਚਾਰੁ",
+   "e": "consideration, weighing",
+   "p": 2
+  },
+  {
+   "g": "ਨਦਰੀ",
+   "e": "a word of gracious regard: of the glance, or the One whose glance it is",
+   "p": 3
+  },
+  {
+   "g": "ਕਰਮਿ",
+   "e": "by favour; the form with a final sihari comes once in Jap",
+   "p": 3
+  },
+  {
+   "g": "ਨੀਸਾਣੁ",
+   "e": "the mark",
+   "p": 3
+  },
+  {
+   "g": "ਟਕਸਾਲ",
+   "e": "the mint",
+   "p": 4
+  },
+  {
+   "g": "ਕਚ ਪਕਾਈ",
+   "e": "rawness and ripeness",
+   "p": 5
+  }
+ ],
+ "pages": [
+  {
+   "s": "Tension",
+   "t": "Three phrases in five lines: three names for one thing?",
+   "g": "ਕਰਮੀ ਕਰਮੀ • ਨਦਰੀ ਕਰਮਿ • ਕਚ ਪਕਾਈ",
+   "lede": "Lines 6, 9 and 10 of pauri 34 are often read as one idea: deeds are counted, grace rewards them, and people are sorted into raw and ripe. The three phrases stand in three different clauses, around the line about the ਪੰਚ.",
+   "prompt": "Before reading on: say in your own words what each of the three lines does. Are they three ways of saying one thing, or three different things?",
+   "parts": [
+    {
+     "md": "The question and the reading anchor",
+     "paras": [
+      0,
+      0
+     ],
+     "skip": true
+    },
+    {
+     "align": {
+      "title": "The three lines, phrase under phrase",
+      "slots": [
+       {
+        "k": "The phrase",
+        "t": "Each line opens with a pair of words: ਕਰਮੀ ਕਰਮੀ, ਨਦਰੀ ਕਰਮਿ, ਕਚ ਪਕਾਈ."
+       },
+       {
+        "k": "What follows",
+        "t": "Each goes on with a verb of its own: ਹੋਇ, ਪਵੈ, ਪਾਇ. So there are three clauses here."
+       }
+      ],
+      "rows": [
+       {
+        "verse": "ਪਉੜੀ ੩੪",
+        "line": 6,
+        "cut": [
+         2
+        ]
+       },
+       {
+        "verse": "ਪਉੜੀ ੩੪",
+        "line": 9,
+        "cut": [
+         2
+        ]
+       },
+       {
+        "verse": "ਪਉੜੀ ੩੪",
+        "line": 10,
+        "cut": [
+         2
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "md": "The question and the reading anchor",
+     "paras": [
+      1,
+      1
+     ],
+     "notitle": true
+    },
+    {
+     "verse": "ਪਉੜੀ ੩੪",
+     "hl": [
+      "ਕਰਮੀ ਕਰਮੀ",
+      "ਨਦਰੀ ਕਰਮਿ",
+      "ਕਚ ਪਕਾਈ",
+      "ਪੰਚ ਪਰਵਾਣੁ"
+     ],
+     "h": "The whole pauri"
+    }
+   ]
+  },
+  {
+   "s": "ਕਰਮੀ ਕਰਮੀ",
+   "t": "ਕਰਮੀ ਕਰਮੀ ਹੋਇ ਵੀਚਾਰੁ: what comes into examination?",
+   "g": "ਕਰਮੀ ਕਰਮੀ ਹੋਇ ਵੀਚਾਰੁ",
+   "prompt": "The line says weighing takes place. It does not say who weighs. What would be lost if a translation supplied a judge?",
+   "parts": [
+    {
+     "walk": {
+      "verse": "ਪਉੜੀ ੩੪",
+      "lines": [
+       1,
+       7
+      ],
+      "title": "Lines 1 to 7, a step at a time",
+      "steps": [
+       {
+        "k": "The scene",
+        "t": "Time, the elements, the earth as ਧਰਮ ਸਾਲ, beings of many kinds with names beyond counting.",
+        "hl": [
+         "ਧਰਤੀ",
+         "ਧਰਮ",
+         "ਸਾਲ",
+         "ਜੀਅ",
+         "ਨਾਮ"
+        ],
+        "ln": [
+         1,
+         5
+        ]
+       },
+       {
+        "k": "ਕਰਮੀ ਕਰਮੀ",
+        "t": "The word is said twice. The line has moved from the names of beings to what is done.",
+        "hl": [
+         "ਕਰਮੀ"
+        ],
+        "ln": 6
+       },
+       {
+        "k": "ਹੋਇ",
+        "t": "The verb: it takes place. No one is named as doing the weighing.",
+        "hl": [
+         "ਹੋਇ"
+        ],
+        "ln": 6
+       },
+       {
+        "k": "ਵੀਚਾਰੁ",
+        "t": "A noun: consideration, weighing. This is what takes place.",
+        "hl": [
+         "ਵੀਚਾਰੁ"
+        ],
+        "ln": 6
+       },
+       {
+        "k": "ਸਚਾ ਦਰਬਾਰੁ",
+        "t": "The next line gives the setting in which the weighing makes sense.",
+        "hl": [
+         "ਸਚਾ",
+         "ਆਪਿ",
+         "ਦਰਬਾਰੁ"
+        ],
+        "ln": 7
+       }
+      ]
+     }
+    },
+    {
+     "md": "Primary unit",
+     "paras": [
+      0,
+      0
+     ],
+     "skip": true
+    },
+    {
+     "md": "Primary unit",
+     "paras": [
+      1,
+      1
+     ],
+     "h2": "The setting of the pauri"
+    },
+    {
+     "md": "ਕਰਮੀ ਕਰਮੀ ਹੋਇ",
+     "paras": [
+      0,
+      1
+     ],
+     "h2": "Conduct comes into examination; no judge is named"
+    },
+    {
+     "verse": "ਅੰਤਲਾ ਸਲੋਕੁ",
+     "lines": [
+      4,
+      7
+     ],
+     "hl": [
+      "ਚੰਗਿਆਈਆ ਬੁਰਿਆਈਆ",
+      "ਕਰਮੀ ਆਪੋ ਆਪਣੀ",
+      "ਕੇ ਨੇੜੈ ਕੇ ਦੂਰਿ",
+      "ਕੇਤੀ ਛੁਟੀ ਨਾਲਿ"
+     ],
+     "h": "The closing salok"
+    },
+    {
+     "md": "ਕਰਮੀ ਕਰਮੀ ਹੋਇ",
+     "paras": [
+      2,
+      2
+     ],
+     "notitle": true
+    },
+    {
+     "grammar": [
+      0,
+      1
+     ],
+     "h2": "The study’s notes on the forms"
+    }
+   ]
+  },
+  {
+   "s": "ਨਦਰੀ ਕਰਮਿ",
+   "t": "ਨਦਰੀ ਕਰਮਿ ਪਵੈ ਨੀਸਾਣੁ: how does recognition come?",
+   "g": "ਨਦਰੀ ਕਰਮਿ ਪਵੈ ਨੀਸਾਣੁ",
+   "prompt": "Line 6 has ਕਰਮੀ. Line 9 has ਕਰਮਿ. Is the changed ending enough to change the sense? What else in line 9 would you look at before deciding?",
+   "parts": [
+    {
+     "walk": {
+      "verse": "ਪਉੜੀ ੩੪",
+      "lines": [
+       6,
+       9
+      ],
+      "title": "Lines 6 to 9, a step at a time",
+      "steps": [
+       {
+        "k": "ਕਰਮੀ",
+        "t": "Line 6, for comparison: the form is ਕਰਮੀ, with a long vowel at the end.",
+        "hl": [
+         "ਕਰਮੀ"
+        ],
+        "ln": 6
+       },
+       {
+        "k": "ਪੰਚ",
+        "t": "Line 8 names the ਪੰਚ. They are understood as the ones on whom the mark falls in the line after.",
+        "hl": [
+         "ਪੰਚ"
+        ],
+        "ln": 8
+       },
+       {
+        "k": "ਨਦਰੀ",
+        "t": "Line 9 opens with a word of gracious regard.",
+        "hl": [
+         "ਨਦਰੀ"
+        ],
+        "ln": 9
+       },
+       {
+        "k": "ਕਰਮਿ",
+        "t": "Then ਕਰਮਿ, with a short vowel at the end. It stands next to ਨਦਰੀ, and nothing in this line speaks of deeds.",
+        "hl": [
+         "ਕਰਮਿ"
+        ],
+        "ln": 9
+       },
+       {
+        "k": "ਪਵੈ",
+        "t": "The verb: it falls, it comes. It is singular. Pauri 16 had ਪਾਵਹਿ, they receive.",
+        "hl": [
+         "ਪਵੈ"
+        ],
+        "ln": 9
+       },
+       {
+        "k": "ਨੀਸਾਣੁ",
+        "t": "What falls: the mark. It is one thing, and it comes to them.",
+        "hl": [
+         "ਨੀਸਾਣੁ"
+        ],
+        "ln": 9
+       }
+      ]
+     }
+    },
+    {
+     "md": "ਨਦਰੀ ਕਰਮਿ ਪਵੈ",
+     "paras": [
+      0,
+      1
+     ],
+     "h2": "A different ending, a different neighbour, a different verb"
+    },
+    {
+     "grammar": [
+      2,
+      3
+     ],
+     "h2": "The study’s notes on the forms"
+    },
+    {
+     "deep": "karam"
+    }
+   ]
+  },
+  {
+   "s": "Pauris 4 and 38",
+   "t": "Two controls from inside Jap: pauris 4 and 38",
+   "g": "ਜਿਨ ਕਉ ਨਦਰਿ ਕਰਮੁ ਤਿਨ ਕਾਰ",
+   "prompt": "Pauri 38 gives a whole workshop of effort, and then says whose work it is. Does the last pair of lines cancel the workshop, or reward it, or neither?",
+   "parts": [
+    {
+     "walk": {
+      "verse": "ਪਉੜੀ ੪",
+      "lines": [
+       1,
+       7
+      ],
+      "title": "Pauri 4, a step at a time",
+      "steps": [
+       {
+        "k": "The giver",
+        "t": "People say “give, give”, and the Giver gives.",
+        "hl": [
+         "ਮੰਗਹਿ",
+         "ਦੇਹਿ",
+         "ਦਾਤਿ",
+         "ਦਾਤਾਰੁ"
+        ],
+        "ln": [
+         1,
+         2
+        ]
+       },
+       {
+        "k": "Two questions",
+        "t": "What can be placed before, so that the court is seen? What can be said, so that love is given?",
+        "hl": [
+         "ਰਖੀਐ",
+         "ਦਰਬਾਰੁ",
+         "ਬੋਲੀਐ",
+         "ਪਿਆਰੁ"
+        ],
+        "ln": [
+         3,
+         4
+        ]
+       },
+       {
+        "k": "The answer",
+        "t": "ਅੰਮ੍ਰਿਤ ਵੇਲਾ, the true Name, and reflection on greatness.",
+        "hl": [
+         "ਅੰਮ੍ਰਿਤ",
+         "ਵੇਲਾ",
+         "ਸਚੁ",
+         "ਨਾਉ",
+         "ਵਡਿਆਈ",
+         "ਵੀਚਾਰੁ"
+        ],
+        "ln": 5
+       },
+       {
+        "k": "ਕਰਮੀ … ਕਪੜਾ",
+        "t": "The first clause of line 6: the robe comes ਕਰਮੀ.",
+        "hl": [
+         "ਕਰਮੀ",
+         "ਆਵੈ",
+         "ਕਪੜਾ"
+        ],
+        "ln": 6
+       },
+       {
+        "k": "ਨਦਰੀ … ਦੁਆਰੁ",
+        "t": "The second clause: the door of release, ਨਦਰੀ. Two clauses in one line, each with its own opening word.",
+        "hl": [
+         "ਨਦਰੀ",
+         "ਮੋਖੁ",
+         "ਦੁਆਰੁ"
+        ],
+        "ln": 6
+       },
+       {
+        "k": "ਆਪੇ",
+        "t": "The pauri ends: know it so. All of it is the true One himself.",
+        "hl": [
+         "ਸਭੁ",
+         "ਆਪੇ",
+         "ਸਚਿਆਰੁ"
+        ],
+        "ln": 7
+       }
+      ]
+     }
+    },
+    {
+     "md": "ਨਦਰੀ ਕਰਮਿ ਪਵੈ",
+     "paras": [
+      2,
+      2
+     ],
+     "h2": "Pauri 4: two clauses side by side"
+    },
+    {
+     "walk": {
+      "verse": "ਪਉੜੀ ੩੮",
+      "lines": [
+       1,
+       7
+      ],
+      "title": "Pauri 38, a step at a time",
+      "steps": [
+       {
+        "k": "The workshop",
+        "t": "A goldsmith’s workshop in which every tool is a way of living: ਜਤੁ, ਧੀਰਜੁ, ਮਤਿ, ਭਉ, ਭਾਉ.",
+        "hl": [
+         "ਜਤੁ",
+         "ਧੀਰਜੁ",
+         "ਮਤਿ",
+         "ਭਉ",
+         "ਭਾਉ"
+        ],
+        "ln": [
+         1,
+         4
+        ]
+       },
+       {
+        "k": "ਟਕਸਾਲ",
+        "t": "In this true mint the Sabad is struck.",
+        "hl": [
+         "ਘੜੀਐ",
+         "ਸਬਦੁ",
+         "ਸਚੀ",
+         "ਟਕਸਾਲ"
+        ],
+        "ln": 5
+       },
+       {
+        "k": "ਤਿਨ ਕਾਰ",
+        "t": "Whose work is it? Those on whom ਨਦਰਿ and ਕਰਮੁ rest. ਕਰਮੁ is a third ending, after ਕਰਮੀ and ਕਰਮਿ.",
+        "hl": [
+         "ਨਦਰਿ",
+         "ਕਰਮੁ",
+         "ਤਿਨ",
+         "ਕਾਰ"
+        ],
+        "ln": 6
+       },
+       {
+        "k": "ਨਦਰੀ ਨਦਰਿ",
+        "t": "The last line of the last pauri says the word of regard twice.",
+        "hl": [
+         "ਨਦਰੀ",
+         "ਨਦਰਿ",
+         "ਨਿਹਾਲ"
+        ],
+        "ln": 7
+       }
+      ]
+     }
+    },
+    {
+     "md": "ਨਦਰੀ ਕਰਮਿ ਪਵੈ",
+     "paras": [
+      3,
+      3
+     ],
+     "h2": "Pauri 38: the work itself belongs with gracious regard"
+    },
+    {
+     "map": {
+      "of": "jap",
+      "title": "ਨਦਰੀ and ਕਰਮੀ across Jap",
+      "sets": [
+       {
+        "k": "ਨਦਰੀ"
+       },
+       {
+        "k": "ਕਰਮੀ and ਕਰਮਿ"
+       }
+      ],
+      "marks": [
+       {
+        "at": 4,
+        "set": 0,
+        "g": "ਨਦਰੀ ਮੋਖੁ ਦੁਆਰੁ",
+        "t": "the door of release"
+       },
+       {
+        "at": 4,
+        "set": 1,
+        "g": "ਕਰਮੀ ਆਵੈ ਕਪੜਾ",
+        "t": "the robe comes"
+       },
+       {
+        "at": 24,
+        "set": 0,
+        "g": "ਨਦਰੀ ਕਰਮੀ ਦਾਤਿ",
+        "t": "both words in one line, with ਦਾਤਿ, the gift"
+       },
+       {
+        "at": 24,
+        "set": 1,
+        "g": "ਨਦਰੀ ਕਰਮੀ ਦਾਤਿ",
+        "t": "the same line"
+       },
+       {
+        "at": 32,
+        "set": 0,
+        "g": "ਨਦਰੀ ਪਾਈਐ",
+        "t": "found by the gracious glance"
+       },
+       {
+        "at": 34,
+        "set": 1,
+        "g": "ਕਰਮੀ ਕਰਮੀ",
+        "t": "line 6: deeds weighed"
+       },
+       {
+        "at": 34,
+        "set": 0,
+        "g": "ਨਦਰੀ ਕਰਮਿ",
+        "t": "line 9: the mark falls"
+       },
+       {
+        "at": 34,
+        "set": 1,
+        "g": "ਨਦਰੀ ਕਰਮਿ",
+        "t": "line 9: the one place in Jap with the form ਕਰਮਿ"
+       },
+       {
+        "at": 38,
+        "set": 0,
+        "g": "ਨਦਰੀ ਨਦਰਿ ਨਿਹਾਲ",
+        "t": "the close of the last pauri"
+       },
+       {
+        "at": "s2",
+        "set": 1,
+        "g": "ਕਰਮੀ ਆਪੋ ਆਪਣੀ",
+        "t": "each by their own deeds"
+       }
+      ],
+      "h2": "Where the two words meet",
+      "intro": "Jap sets ਨਦਰੀ and a form of ਕਰਮ in the same line three times: in pauris 4, 24 and 34."
+     }
+    }
+   ]
+  },
+  {
+   "s": "ਕਚ ਪਕਾਈ",
+   "t": "ਕਚ ਪਕਾਈ ਓਥੈ ਪਾਇ: what becomes apparent?",
+   "g": "ਕਚ ਪਕਾਈ ਓਥੈ ਪਾਇ",
+   "prompt": "A raw thing and a ripe thing really are different. Does saying so make two kinds of people? What would the line have to add before it did?",
+   "parts": [
+    {
+     "walk": {
+      "verse": "ਪਉੜੀ ੩੪",
+      "lines": [
+       8,
+       11
+      ],
+      "title": "Lines 8 to 11, a step at a time",
+      "steps": [
+       {
+        "k": "ਕਚ",
+        "t": "Raw, unripe, not yet formed.",
+        "hl": [
+         "ਕਚ"
+        ],
+        "ln": 10
+       },
+       {
+        "k": "ਪਕਾਈ",
+        "t": "Ripeness. The two words are not built as a matching pair of adjectives.",
+        "hl": [
+         "ਪਕਾਈ"
+        ],
+        "ln": 10
+       },
+       {
+        "k": "ਓਥੈ",
+        "t": "There. The pointer goes back to the court, as ਤਿਥੈ did two lines earlier.",
+        "hl": [
+         "ਤਿਥੈ",
+         "ਓਥੈ"
+        ],
+        "ln": [
+         8,
+         10
+        ]
+       },
+       {
+        "k": "ਪਾਇ",
+        "t": "Is found, or found out. The line does not say who does the finding.",
+        "hl": [
+         "ਪਾਇ"
+        ],
+        "ln": 10
+       },
+       {
+        "k": "ਜਾਪੈ ਜਾਇ",
+        "t": "It is known on going. The pauri ends on something becoming known. It does not end on people being sorted.",
+        "hl": [
+         "ਗਇਆ",
+         "ਜਾਪੈ",
+         "ਜਾਇ"
+        ],
+        "ln": 11
+       }
+      ]
+     }
+    },
+    {
+     "md": "ਕਚ ਪਕਾਈ ਓਥੈ",
+     "h2": "A real contrast of condition, and no fixed classes"
+    },
+    {
+     "grammar": [
+      4,
+      5
+     ],
+     "h2": "The study’s notes on the forms"
+    },
+    {
+     "facing": [
+      {
+       "verse": "ਪਉੜੀ ੧੬",
+       "lines": [
+        1,
+        4
+       ],
+       "hl": [
+        "ਪਰਵਾਣ",
+        "ਪਰਧਾਨੁ",
+        "ਦਰਗਹਿ ਮਾਨੁ",
+        "ਏਕੁ ਧਿਆਨੁ"
+       ],
+       "h": "Pauri 16"
+      },
+      {
+       "verse": "ਪਉੜੀ ੩੩",
+       "lines": [
+        7,
+        8
+       ],
+       "hl": [
+        "ਜਿਸੁ ਹਥਿ ਜੋਰੁ",
+        "ਉਤਮੁ ਨੀਚੁ ਨ ਕੋਇ"
+       ],
+       "h": "Pauri 33 ends"
+      }
+     ]
+    },
+    {
+     "md": "How the repeat",
+     "h2": "The ਪੰਚ line, held between pauri 16 and pauri 33"
+    },
+    {
+     "grammar": [
+      6
+     ],
+     "h2": "The study’s note on ਪੰਚ ਪਰਵਾਣੁ"
+    }
+   ]
+  },
+  {
+   "s": "Limits",
+   "t": "Keeping the clauses apart",
+   "g": "ਹੋਇ • ਪਵੈ • ਪਾਇ",
+   "prompt": "Conduct and grace may well be connected. Does the pauri say which comes first, or whether one is enough for the other? What do we add if we say so for it?",
+   "parts": [
+    {
+     "md": "Voice, agency",
+     "h2": "Three clauses, and no single judge across them"
+    },
+    {
+     "md": "Living glossary and guards",
+     "paras": [
+      0,
+      0
+     ],
+     "skip": true
+    },
+    {
+     "md": "Living glossary and guards",
+     "paras": [
+      1,
+      1
+     ],
+     "h2": "The strongest objections"
+    },
+    {
+     "objections": "all",
+     "h2": "Four objections in brief"
+    },
+    {
+     "misreads": "all"
+    },
+    {
+     "voice": "all",
+     "h2": "Who speaks, and who acts"
+    },
+    {
+     "deps": true,
+     "h2": "How the lines lean on each other"
+    }
+   ]
+  },
+  {
+   "s": "Present",
+   "t": "Present understanding: three relationships, and no ladder",
+   "g": "ਵੀਚਾਰੁ • ਨੀਸਾਣੁ • ਕਚ ਪਕਾਈ",
+   "prompt": "",
+   "parts": [
+    {
+     "resolve": [
+      {
+       "md": "Present understanding",
+       "h2": "The present reading"
+      }
+     ]
+    },
+    {
+     "figure": true
+    },
+    {
+     "examples": {
+      "title": "Three everyday pictures, one for each phrase",
+      "items": [
+       {
+        "pic": "bricks",
+        "h": "Brick by brick",
+        "t": "A wall is checked brick by brick. The doubled ਕਰਮੀ ਕਰਮੀ has that feel: each deed, taken in its turn. A cracked brick is a cracked brick wherever it sits and whoever laid it. Checking bricks is not the same as ranking bricklayers.",
+        "stops": "A mason does the checking, by eye and by line. The pauri names no human checker. The verb is ਹੋਇ, it takes place, and the place is the true court."
+       },
+       {
+        "pic": "gift",
+        "h": "A parcel, not a bill",
+        "t": "A bill lists what was done and what is owed for it. A parcel arrives. The mark comes with the verb ਪਵੈ, it falls, and with ਨਦਰੀ ਕਰਮਿ. That is the grammar of a parcel. The study keeps this line apart from line 6, where deeds are weighed.",
+        "stops": "A parcel has nothing to do with what the receiver has been doing. The study does not go that far. It says the text does not fix how conduct and gracious regard are joined: it gives neither a guaranteed wage nor two unrelated things. Pauri 38 gives the workshop and the gracious glance together."
+       },
+       {
+        "pic": "potter",
+        "h": "Unfired and fired",
+        "t": "A potter’s shelf holds pots that are still raw and pots that have been through the fire. The difference is real, and it shows when water is poured in. ਕਚ ਪਕਾਈ names a difference of condition like that. A raw pot is not a worse kind of pot.",
+        "stops": "The picture suggests every raw pot will be fired in time, by a potter we can watch. The pauri gives no such timetable, and it says the difference is found out ਓਥੈ, there. It is not found out on our shelf. The study says that neither a sequence of ripening nor a fixed division into two castes is stated."
+       }
+      ]
+     }
+    },
+    {
+     "glossary": "all"
+    },
+    {
+     "md": "First-person application",
+     "h2": "As a scribe"
+    },
+    {
+     "remaining": true
+    },
+    {
+     "notes": true
+    },
+    {
+     "status": true
+    }
+   ]
+  }
+ ]
+}

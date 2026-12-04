@@ -252,7 +252,7 @@ def tally(H, st, spec, env):
         total = f'<p class="tsum">{H.inline(spec["sum"])}</p>'
     return (intro(H, st, env, spec, "tally intro") +
             f'<figure class="vis tally">{head(H, spec)}{"".join(rows)}{total}'
-            f'<figcaption><small>One mark for each {unit}, counted from the SGGS text shown in this study.</small></figcaption></figure>')
+            f'<figcaption><small>{H.esc(spec.get("note") or f"One mark for each {unit}, counted from the SGGS text shown in this study.")}</small></figcaption></figure>')
 
 
 # ---------------------------------------------------------------- examples
