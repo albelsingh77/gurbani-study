@@ -69,7 +69,7 @@ All text in these figures passes the same Gurmukhi check as the Deeper study pan
 
 - Gurbani is copied exactly from the source material. Each verse gets its pauri and Ang, cited as "SGGS Ang x". The pages do not name or link to any website for the text.
 - The user's own discussion is the main text. Claude's additions go in `<div class="deep">` panels marked "Deeper study", to be checked against a teeka.
-- Study pages do not name Claude or AI. Panels, captions and examples are marked as additions to the study ("An addition to the study, not part of it"). The home page says once, under "How the pages work", who wrote the additions.
+- No page of the site, the home page included, names Claude or AI. Panels, captions and examples are marked as additions to the study ("An addition to the study, not part of it"). The home page follows the same rule: under "How the pages work" it says the dashed panels are additions to the study, and names no one.
 - A study is shown as a provisional reading with its revision number until it is agreed as resolved in the database.
 - Summary tables that give the answer away belong on the last page, not the first.
 - Pages run in order: the tension first, the resolution last. Each page except the last ends with a pause prompt.
