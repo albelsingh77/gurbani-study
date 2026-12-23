@@ -1,0 +1,14 @@
+{
+ "question_id": "AQ-569be1f187d7094a542d8611",
+ "auto": true,
+ "sentences": [
+  [
+   "writes ਮੋਖਦੁਆਰੁ, and",
+   "The printed text writes ਮੋਖਦੁਆਰੁ, and a second text writes ਮੋਖੁ ਦੁਆਰੁ."
+  ],
+  [
+   "has three occurrences of the exact token ਕਪੜਾ",
+   "The text searched has three occurrences of the exact token ਕਪੜਾ."
+  ]
+ ]
+}

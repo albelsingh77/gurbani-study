@@ -14,7 +14,7 @@ Live site: https://albelsingh77.github.io/gurbani-study/
 - `assets/lib-studies.js`: written by the builder. Adds the studies from the database to the same index.
 - `tools/build_studies.py`: the builder. Reads the question-studies database and writes the pages.
 - `studies/<slug>.json`: the page plan for one study. `studies/<slug>.<name>.html`: a Deeper study panel for it.
-- `tools/visuals.py`: the moving figures a plan can ask for (see "Pictures and movement" below). `tools/pictograms.py`: the small line drawings used by the example cards.
+- `tools/visuals.py`: the moving figures a plan can ask for (see "Pictures and movement" below). `tools/pictograms.py`: the small line drawings used by the example cards. `tools/housestyle.py`: the rules for shown text (no long dashes, no working file names).
 
 ## Adding studies from the database
 
@@ -26,7 +26,12 @@ python3 tools/build_studies.py "/path/to/akhar_question_studies_….sqlite"
 
 - The database is opened read-only and is never copied into this folder. `.gitignore` keeps `*.sqlite` out of the public repository.
 - Study text and Gurbani come from the database as they stand. Nothing is retyped. Evidence checksums are verified on every build.
-- A study with a plan in `studies/` gets the page flow written there. A study with no plan is cut into pages at its headings and is named `gat-00N`, so new studies appear on the site straight away. Write a plan for it later to give it a proper inquiry flow.
+- A study with a plan in `studies/` gets the page flow written there. A study with no plan is laid out by the builder and named `gat-00N` (follow-ups `gat-00N-fK`), so new studies appear on the site straight away: the question with the study's opening and first passage, the rest of the reading a step at a time, a page of words and readings kept open, a page of objections and guards, and the present understanding last. Each page before the last gets a pause prompt. Sections of the study that repeat its own lists (living definitions, remaining questions, objections) are shown once, from the lists. Write a plan later to give a study its own flow, pictures and prompts; keep the same slug so links do not change.
+- Unplanned studies are shown without the sentences that name working files, lists or earlier notes (file names, list numbers, note numbers). The whole sentence is left out and nothing else is reworded; a file's page number beside an Ang is dropped, and a scanned printing is called "the printed text". `--trim-report FILE` writes what was left out; keep that file outside this folder. The build warns if a finished page still shows such a name.
+- A file `studies/gat-00N.json` with `"auto": true` keeps the automatic layout and adds corrections: `"sentences": [[a few words of a sentence, the sentence to show instead]]` swaps one sentence (an empty second value removes it), used where a study compares two copies of the text by their working names. `replace`, `payload_replace`, `lines`, `source`, `terms` and `short` work as in a full plan. The build stops if a listed sentence is no longer in the study.
+- No page shows a long dash. `tools/housestyle.py` replaces each one as the page is written, by what it was doing: a colon after a label, a comma for an aside, a plain hyphen in a range, nothing at the start of a line. The words are not changed and the database is not touched.
+- In newer studies each verse record holds one line and names its composition in a phrase. Captions keep only the name ("Bilaval Mahala 1, Ghar 10, Jat Thiti") and give a pauri only when it is certain; passages quoted one after another from the same place share one caption.
+- The database may arrive gzipped. Unpack a copy outside this folder and build from the copy.
 - Numbering: a central question takes its number from the source list (GAT-002 is Question 2). Its follow-ups are 2.1, 2.2 and so on, and sit under it on the home page.
 - Sentences that only describe the study workflow are trimmed through the plan's `replace` list. The build stops if a listed sentence is no longer in the study, so a revised study gets a second look.
 - Pages cite Gurbani as "SGGS Ang x" and never name or link to a website for the text. The builder drops the studies' own source links at load, and warns if any finished page names a website or carries a link.
@@ -74,6 +79,8 @@ All text in these figures passes the same Gurmukhi check as the Deeper study pan
 - Summary tables that give the answer away belong on the last page, not the first.
 - Pages run in order: the tension first, the resolution last. Each page except the last ends with a pause prompt.
 - No personal salutations, so the pages can be shared.
+- No long dashes anywhere on the site, in the studies' text or in anything written for it.
+- New pages take no translation or commentary from any website. The Deeper study panels of Questions 1 to 8 paraphrase Prof. Sahib Singh's teeka and are marked as additions.
 
 ## Preview locally
 

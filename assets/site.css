@@ -77,6 +77,7 @@ mark{background:linear-gradient(transparent 58%,var(--hi) 0);color:inherit;-webk
 .voice p{margin:0 0 .35em}
 .verse{background:var(--wash);border-radius:6px;padding:24px clamp(18px,3vw,34px);margin:26px 0;display:grid;gap:14px 30px}
 .verse blockquote{margin:0}
+.verse p.brk{margin-top:.8em}
 .verse p{font:400 clamp(21px,2.5vw,29px)/1.75 var(--gur);margin:0;max-width:none;padding-left:1.1em;text-indent:-1.1em}
 .verse.mm p{font-size:clamp(22px,2.8vw,31px);line-height:1.9}
 .verse.sm p{font-size:clamp(19px,2vw,24px)}
@@ -241,6 +242,22 @@ textarea:focus{outline:2px solid var(--fline);outline-offset:1px}
 .qcard li span.g{font:400 16px var(--gur);color:var(--mute)}
 .go{display:inline-block;background:var(--field);color:var(--fink);text-decoration:none;font-weight:650;border-radius:999px;padding:11px 22px;margin-top:4px}
 @media(min-width:860px){.qcard{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}}
+.qfind{display:grid;gap:6px;margin:18px 0 12px;max-width:30em;font-size:14px;color:var(--mute)}
+.qfind input{font:inherit;font-size:17px;color:var(--ink);background:var(--bg);border:1px solid var(--rule);border-radius:8px;padding:10px 14px;min-height:44px;width:100%;box-sizing:border-box}
+.qfind input:focus-visible{outline:2px solid var(--fline);outline-offset:1px}
+.qrow{border-top:1px solid var(--rule)}
+.qrow:last-of-type{border-bottom:1px solid var(--rule)}
+.qrow>summary{cursor:pointer;list-style:none;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 18px;align-items:baseline;padding:14px 0;min-height:44px}
+.qrow>summary::-webkit-details-marker{display:none}
+.qrow>summary b{grid-column:1/-1;font-size:13px;font-weight:650;color:var(--fline)}
+.qrow>summary span{font-size:clamp(17px,1.9vw,20px);line-height:1.4;font-weight:600;max-width:46em}
+.qrow>summary i{font-style:normal;font-size:14px;color:var(--mute);white-space:nowrap}
+.qrow>summary i::after{content:"  +";color:var(--fline);font-weight:650}
+.qrow[open]>summary i::after{content:"  \2212"}
+.qrow>summary:focus-visible{outline:2px solid var(--fline);outline-offset:2px;border-radius:4px}
+.qrow .qcard{margin:2px 0 24px}
+.kids a.hit span{color:var(--fline);font-weight:600}
+@media(max-width:700px){.qrow>summary{grid-template-columns:minmax(0,1fr)}.qrow>summary i{white-space:normal}}
 .terms{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 0}
 .terms div{border:1px solid var(--rule);border-radius:8px;padding:10px 14px;background:var(--bg)}
 .terms b{display:block;font:400 22px/1.4 var(--gur)}
@@ -428,6 +445,8 @@ h4{font:650 16px/1.35 var(--txt);margin:22px 0 8px}
 .gram{display:grid;gap:14px;margin:18px 0 26px}
 .gram>div{border:1px solid var(--rule);border-radius:8px;padding:16px clamp(14px,2.4vw,22px) 8px;background:var(--bg)}
 .gram h4{font:400 clamp(21px,2.4vw,26px)/1.5 var(--gur);margin:0 0 6px}
+.gram h4.en{font:650 17px/1.35 var(--txt);margin:0 0 6px}
+.gram>div>p{margin:0 0 10px;font-size:16px;line-height:1.55;max-width:none}
 .gram dl{margin:0;display:grid;gap:0 24px}
 .gram dt{font-size:13px;font-weight:650;color:var(--fline);padding-top:10px}
 .gram dd{margin:0;padding-bottom:10px;font-size:16px;line-height:1.55;border-bottom:1px solid var(--rule)}

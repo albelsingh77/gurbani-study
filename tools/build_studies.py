@@ -14,6 +14,7 @@ taken from the database as they stand; nothing is retyped.
 import argparse, hashlib, html, json, pathlib, re, sqlite3, sys
 import xml.etree.ElementTree as ET
 
+import housestyle
 import visuals
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -397,10 +398,63 @@ def mark(line, hl):
     return out
 
 
+LINE_ID_RE = re.compile(r"\s+·\s+p\d{3,4}-v\d{3,4}$")
+
+
+def short_comp(label):
+    """A newer study names a composition in a phrase ("Bilaval Mahala 1, Ghar 10, Jat Thiti, Angs 838–840").
+    Under a quotation only its name is wanted: the leading parts that are names, not description."""
+    t = LINE_ID_RE.sub("", label or "").strip()
+    if re.match(r"(?:Japu|Japji|Jap)\b", t):
+        return "ਜਪੁ"
+    segs = [s.strip() for s in t.split(",") if s.strip()]
+    keep = segs[:1]
+    for s in segs[1:]:
+        words = s.split()
+        named = all(w[:1].isupper() or (w.isdigit() and i and words[i - 1][:1].isupper()) for i, w in enumerate(words))
+        if not named or len(words) > 3 or words[0] in ("Ang", "Angs", "Rahao"):
+            break
+        keep.append(s)
+    return ", ".join(keep)
+
+
+def caption_lines(where, lines, env):
+    """Caption for lines found in one-line verse records. The unit (pauri) is given only when it is certain:
+    for Jap from the canonical lines, elsewhere when the record's label names exactly one pauri."""
+    names = []
+    for lab, _, comp in where:
+        n = short_comp(comp or lab)
+        if n and n not in names:
+            names.append(n)
+    angs = sorted({a for _, a, _ in where})
+    tags = set()
+    for lab, _, _ in where:
+        t = LINE_ID_RE.sub("", lab)
+        ps = re.findall(r"\bpauri\s+(\d+)\b", t, re.I)
+        plain = len(ps) == 1 and not re.search(r"pauris|salok|through|\bto\b|–|-\d", t, re.I)
+        tags.add(int(ps[0]) if plain else None)
+    if names == ["ਜਪੁ"] and tags == {None}:
+        tags = set()
+        for ln in lines:
+            hit = env["canon"].get(ln)
+            tags.add(hit[1] if hit and (env["comps"].get(hit[2]) or "").startswith("ਜਪੁ") else None)
+    num = tags.pop() if len(tags) == 1 else None
+    if names == ["ਜਪੁ"]:
+        bits = ["ਜਪੁ"] + (["ਪਉੜੀ " + gnum(num)] if num else []) + ["ਅੰਗ " + "–".join(gnum(a) for a in angs)]
+    else:
+        bits = [" / ".join(names)] + ([f"pauri {num}"] if num else [])
+    return f"<figcaption><b>{esc(', '.join(b for b in bits if b))}</b><span>{esc(ang_cite(angs))}</span></figcaption>"
+
+
 def verse_html(lines, cap, hl=None, heading=None, small=None):
-    cls = "verse sm" if (small if small is not None else len(lines) > 8) else "verse"
+    """lines: verse lines, or a list of groups of lines (passages from one place, shown under one caption)."""
+    groups = lines if lines and isinstance(lines[0], list) else [lines]
+    count = sum(len(g) for g in groups)
+    cls = "verse sm" if (small if small is not None else count > 8) else "verse"
     h = f"<h3>{inline(heading)}</h3>" if heading else ""
-    body = "".join(f"<p>{mark(ln, hl)}</p>" for ln in lines)
+    brk = ' class="brk"'
+    body = "".join(f"<p{brk if gi and li == 0 else ''}>{mark(ln, hl)}</p>"
+                   for gi, g in enumerate(groups) for li, ln in enumerate(g))
     return f'<figure class="{cls}">{h}<blockquote lang="pa">{body}</blockquote>{cap}</figure>'
 
 
@@ -427,7 +481,7 @@ WORD_RE = re.compile(rf"([{GUR}][{GUR} /]*?)\s*(?:—|:)\s+(.+)", re.S)
 
 
 def render_blocks(blocks, st, env, style=None):
-    out = []
+    out, verses = [], []      # verses: [index of last block, caption, groups, place in out]
     for i, (kind, val) in enumerate(blocks):
         nxt = blocks[i + 1] if i + 1 < len(blocks) else None
         prev = blocks[i - 1] if i else None
@@ -451,7 +505,17 @@ def render_blocks(blocks, st, env, style=None):
             where = locate(st, val, env["studies"], env["canon"])
             if not where:
                 warn(f"{st.slug}: verse block not found in the evidence or canonical lines: {val[0]}")
-            out.append(verse_html(val, caption(where, env["comps"])))
+            if where and any(LINE_ID_RE.search(lab) for lab, _, _ in where):
+                cap = caption_lines(where, val, env)
+            else:
+                cap = caption(where, env["comps"])
+            if env.get("auto") and verses and verses[-1][0] == i - 1 and verses[-1][1] == cap:
+                verses[-1][0] = i
+                verses[-1][2].append(val)
+                out[verses[-1][3]] = verse_html(verses[-1][2], cap)
+            else:
+                verses.append([i, cap, [val], len(out)])
+                out.append(verse_html(val, cap))
         elif kind == "ul":
             out.append("<ul>" + "".join(f"<li>{inline(x)}</li>" for x in val) + "</ul>")
         elif kind == "h3":
@@ -552,6 +616,9 @@ def grammar_html(items):
         if not isinstance(it, dict):
             out.append(f"<div><p>{inline(str(it))}</p></div>")
             continue
+        if set(it) == {"basis", "reading"}:      # a named reading and what it rests on
+            out.append(f'<div><h4 class="en">{inline(str(it["reading"]))}</h4><p>{inline(str(it["basis"]))}</p></div>')
+            continue
         head = next((k for k in ("form", "construction", "expression", "term", "unit") if k in it), None)
         keys = [k for k in ORDER if k in it] + [k for k in it if k not in ORDER and k != head]
         rows = "".join(f"<dt>{esc(label(k))}</dt><dd>{val_html(it[k])}</dd>" for k in keys)
@@ -560,7 +627,7 @@ def grammar_html(items):
     return '<div class="gram">' + "".join(out) + "</div>"
 
 
-GLOSS_MAIN = ("working_understanding", "living_definition", "living_sense", "sense", "definition")
+GLOSS_MAIN = ("working_understanding", "living_definition", "living_sense", "sense", "definition", "here")
 
 
 def glossary_html(items):
@@ -593,7 +660,7 @@ def objections_html(items):
     out = []
     for it in items:
         if isinstance(it, dict):
-            out.append(f'<details class="ask"><summary>{inline(str(it.get("objection", "")))}</summary><div><p>{inline(str(it.get("response") or it.get("reply") or ""))}</p></div></details>')
+            out.append(f'<details class="ask"><summary>{inline(str(it.get("objection", "")))}</summary><div><p>{inline(str(it.get("response") or it.get("reply") or it.get("test") or ""))}</p></div></details>')
         else:
             out.append(f"<p>{inline(str(it))}</p>")
     return "".join(out)
@@ -800,7 +867,7 @@ def render_part(st, part, env, plan, inside=False):
         blocks = select(st.lead, part, st, "lead", env)
         body = h2(None) + render_blocks(blocks, st, env, part.get("style"))
     elif "md" in part:
-        sec = find_section(st, part["md"])
+        sec = st.sections[part["i"]] if "i" in part else find_section(st, part["md"])
         blocks = select(sec["blocks"], part, st, sec["h"], env)
         body = h2(None if part.get("notitle") else clean_heading(sec["h"])) + render_blocks(blocks, st, env, part.get("style"))
     elif "verse" in part:
@@ -824,6 +891,8 @@ def render_part(st, part, env, plan, inside=False):
         body = h2(None) + figure_html(st)
     elif "remaining" in part:
         qs = st.followups or P.get("remaining_questions", [])
+        if not qs:
+            return "", "raw"
         body = h2("What this study leaves open") + "<ul>" + "".join(f"<li>{inline(str(x))}</li>" for x in qs) + "</ul>"
     elif "reflection" in part:
         r = P.get("first_person_reflection", "")
@@ -978,48 +1047,173 @@ def render_page(st, plan, n, env):
 
 SKIP_H = re.compile(r"provenance|text verification|comparison with|independent review", re.I)
 LAST_H = re.compile(r"present (understanding|answer|proposal)|provisional understanding|first-person|scribing|reflection|questions retained", re.I)
+PRESENT_H = re.compile(r"(present (understanding|answer|proposal|reading)|provisional understanding)$", re.I)
+REFLECT_H = re.compile(r"reflection|first-person|scribing", re.I)
+REMAIN_H = re.compile(r"(what remains open|what stays open|remaining questions?|open questions?|questions retained|further research)$", re.I)
+GLOSS_H = re.compile(r"(living (definitions?|terms|glossary)|working definitions?)$", re.I)
+OBJECT_H = re.compile(r"(strong )?(objections?|misreads?)( and (guards|safeguards|limits|responses))?$", re.I)
+SHOWN_LISTS = ("grammatical_alternatives", "living_glossary", "misreads_and_guards", "objections", "voice_map", "verse_dependencies")
+PROMPTS = {
+    "first": "Before reading on: how would you answer this question from the lines on this page?",
+    "step": ["What on this page moved your first answer? Note what changed, and what held.",
+             "What would you now say to someone who asked you this question? Note it before turning the page."],
+    "readings": "Which of these readings would you keep open, and which would you set aside? Say why before turning the page.",
+    "tests": "Take the objection that troubles you most. How would you answer it in your own words, before the last page?",
+}
+
+
+def auto_slug(st):
+    return "gat-%03d" % st.entry_n + ("" if st.kind == "central" else "-f" + st.n.split(".")[-1])
+
+
+def words_of(text):
+    return re.sub(r"[^\w\u0A00-\u0A7F]+", " ", text.replace("**", "")).strip().lower()
+
+
+def section_text(sec):
+    out = []
+    for kind, val in sec["blocks"]:
+        if kind == "ul":
+            out += [str(x) for x in val]
+        elif kind != "verse":
+            out.append(str(val))
+    return " ".join(out)
+
+
+def prepare_auto(st, extra, trimmed):
+    """A study with no hand-written plan: apply any hand corrections kept for it, then leave out the
+    sentences that name working files and earlier notes, in everything the pages will show."""
+    md = st.md
+    for old, new in extra.get("replace", []):
+        if old not in md:
+            raise SystemExit(f"{auto_slug(st)}: text listed under 'replace' is no longer in the study: {old!r}")
+        md = md.replace(old, new)
+    for old, new in extra.get("payload_replace", []):
+        if old not in json.dumps(st.payload, ensure_ascii=False):
+            raise SystemExit(f"{auto_slug(st)}: text listed under 'payload_replace' is no longer in the study: {old!r}")
+        st.payload = deep_map(st.payload, lambda t: t.replace(old, new))
+        st.present = st.present.replace(old, new)
+        st.question = st.question.replace(old, new)
+        st.followups = [x.replace(old, new) for x in st.followups]
+    # "sentences": [[a few words of a sentence, the sentence to show instead], ...]. Used where a study compares
+    # two copies of the text by their working names: the comparison stays, under plain names.
+    pairs, hits = extra.get("sentences", []), {}
+
+    def swap(text):
+        if not isinstance(text, str) or not any(a in text for a, _ in pairs):
+            return text
+        lines = []
+        for line in text.split("\n"):
+            if any(a in line for a, _ in pairs):
+                parts = housestyle._sentences(line)
+                for k, s in enumerate(parts):
+                    for a, new in pairs:
+                        if a in s:
+                            hits[a] = hits.get(a, 0) + 1
+                            parts[k] = (new + s[len(s.rstrip()):]) if new else ""
+                            break
+                line = "".join(parts)
+            lines.append(line)
+        return "\n".join(lines)
+
+    if pairs:
+        md = swap(md)
+        st.payload = deep_map(st.payload, swap)
+        st.present, st.question = swap(st.present), swap(st.question)
+        st.followups = [swap(x) for x in st.followups]
+        missing = [a for a, _ in pairs if a not in hits]
+        if missing:
+            raise SystemExit(f"{auto_slug(st)}: text listed under 'sentences' is no longer in the study: {missing}")
+    gone = []
+    st.md = housestyle.scrub_text(md, gone)
+    st.present = housestyle.scrub_text(st.present, gone)
+    st.question = housestyle.scrub_text(st.question, gone)
+    st.title = housestyle.scrub_text(st.title, gone) or st.title
+    st.followups = [x for x in (housestyle.scrub_paragraph(f, gone) for f in st.followups) if x]
+    for key in SHOWN_LISTS + ("remaining_questions",):
+        st.payload[key] = housestyle.scrub_list(key, st.payload.get(key), gone)
+    r = st.payload.get("first_person_reflection")
+    if isinstance(r, str):
+        st.payload["first_person_reflection"] = housestyle.scrub_text(r, gone)
+    if st.figure:
+        f = st.figure
+        for key in ("caption", "guard"):
+            f[key] = housestyle.scrub_paragraph(f[key] or "", gone)
+        # A drawing's own header may carry the working number of its study; the page already says which question it is.
+        f["svg"] = re.sub(r">\s*AKHAR\s*/\s*STUDY\s+\d+\s*[·•]\s*", ">", f["svg"])
+        drawn = re.sub(r"<[^>]+>", " ", f["svg"])
+        name = housestyle.flagged(f["title"] + " " + drawn)
+        if name:
+            gone.append(f"[drawing left out: it names {name}] {f['title']}")
+            st.figure = None
+    trimmed.extend((st.n, s) for s in gone)
+    st.lead, st.sections = parse_md(st.md)
 
 
 def auto_plan(st):
-    """Cut a study into pages at its headings when nobody has written a plan for it."""
-    first, mid, last = [], [], []
+    """Lay a study out as an inquiry when nobody has written a plan for it: the question and the first
+    passage, then the rest of the reading a step at a time, the readings kept open, the objections,
+    and the present understanding last."""
+    P = st.payload
+    has = lambda k: bool(P.get(k))
+    first, mid, present, reflect = [], [], [], []
     for i, b in enumerate(st.lead):
         if b[0] == "p" and re.match(r"\*\*(Question|Present)", b[1]):
             if "Present" in b[1][:12]:
-                last.append({"lead": True, "paras": [i, i]})
+                present.append({"lead": True, "paras": [i, i]})
             continue
         first.append({"lead": True, "paras": [i, i]})
-    for s in st.sections:
+    open_qs = bool(st.followups or P.get("remaining_questions"))
+    for i, s in enumerate(st.sections):
         h = clean_heading(s["h"])
-        if SKIP_H.search(h):
+        base = re.split(r"\s+[·:—–-]\s+", h)[0].strip()
+        if SKIP_H.search(h) or not s["blocks"]:
             continue
-        size = sum(len(str(v)) for _, v in s["blocks"])
-        (last if LAST_H.search(h) else mid).append(({"md": h}, size, h))
-    last = [p if isinstance(p, dict) else p[0] for p in last]
-    pages, cur, tot = [], [], 0
-    for part, size, h in mid:
-        if cur and tot + size > 5200:
-            pages.append(cur)
+        part = {"md": h, "i": i}
+        if PRESENT_H.fullmatch(base):
+            if words_of(section_text(s)) != words_of(st.present):
+                present.append(dict(part, notitle=True))
+        elif REMAIN_H.fullmatch(base) and open_qs:
+            continue
+        elif GLOSS_H.fullmatch(base) and has("living_glossary"):
+            continue
+        elif OBJECT_H.fullmatch(base) and (has("objections") or has("misreads_and_guards")):
+            continue
+        elif REFLECT_H.search(h):
+            reflect.append(part)
+        else:
+            mid.append((part, sum(len(str(v)) for _, v in s["blocks"]), h))
+    groups = [mid[:1]] if mid else []
+    cur, tot = [], 0
+    for item in mid[1:]:
+        if cur and tot + item[1] > 4200:
+            groups.append(cur)
             cur, tot = [], 0
-        cur.append((part, h))
-        tot += size
+        cur.append(item)
+        tot += item[1]
     if cur:
-        pages.append(cur)
-    if not pages:
-        pages = [[]]
-    out = []
-    for i, grp in enumerate(pages):
-        parts = (first if i == 0 else []) + [dict(p) for p, _ in grp]
-        title = st.title if i == 0 or not grp else grp[0][1]
-        if i and grp:
-            parts[0]["notitle"] = True      # the page title already says it
-        out.append({"s": "Tension" if i == 0 else f"Step {i + 1}", "t": title, "g": "", "parts": parts,
-                    "prompt": "Before reading on: how would you answer this question from the lines on this page?" if i == 0
-                    else "What would you now say to someone who asked you this question? Note it before turning the page."})
-    out.append({"s": "Present", "t": "Present understanding", "g": "", "prompt": "",
-                "parts": [{"resolve": [{"present": True}]}] + last + [{"figure": True}, {"remaining": True}, {"notes": True}, {"status": True}]})
-    slug = "gat-%03d" % st.entry_n + ("" if st.kind == "central" else "-f" + st.n.split(".")[-1])
-    return {"slug": slug, "short": st.title, "source": "", "lines": [], "pages": out, "auto": True}
+        groups.append(cur)
+    pages = []
+    for n, grp in enumerate(groups or [[]]):
+        parts = (first if n == 0 else []) + [dict(p) for p, _, _ in grp]
+        title = st.title if n == 0 or not grp else grp[0][2]
+        if n and grp:
+            parts[len(first) if n == 0 else 0]["notitle"] = True      # the page title already says it
+        pages.append({"s": "Tension" if n == 0 else f"Step {n + 1}", "t": title, "g": "", "parts": parts,
+                      "prompt": PROMPTS["first"] if n == 0 else PROMPTS["step"][n % 2]})
+    readings = [p for k, p in (("living_glossary", {"glossary": "all"}), ("grammatical_alternatives", {"grammar": "all"}),
+                               ("voice_map", {"voice": "all"}), ("verse_dependencies", {"deps": True})) if has(k)]
+    if readings:
+        pages.append({"s": "Readings", "t": "Words and readings kept open", "g": "", "parts": readings, "prompt": PROMPTS["readings"]})
+    tests = [p for k, p in (("misreads_and_guards", {"misreads": "all"}), ("objections", {"objections": "all"})) if has(k)]
+    if tests:
+        pages.append({"s": "Tests", "t": "Objections and guards", "g": "", "parts": tests, "prompt": PROMPTS["tests"]})
+    if not reflect and has("first_person_reflection"):
+        reflect = [{"reflection": True}]
+    pages.append({"s": "Present", "t": "Where the reading stands", "g": "", "prompt": "",
+                  "parts": [{"resolve": [{"present": True}] + present}] + reflect
+                           + [{"figure": True}, {"remaining": True}, {"kids": True}, {"notes": True}, {"status": True}]})
+    return {"slug": auto_slug(st), "short": st.title, "source": "", "lines": [], "pages": pages, "auto": True}
 
 
 def outline(st):
@@ -1047,6 +1241,7 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("db")
     ap.add_argument("--outline", action="store_true", help="print each study's sections and stop")
+    ap.add_argument("--trim-report", metavar="FILE", help="write the sentences left out of unplanned studies to FILE (keep it out of the site folder)")
     args = ap.parse_args()
     studies, meta, canon, comps, vocab = load_studies(args.db)
     if args.outline:
@@ -1059,9 +1254,15 @@ def main():
         p = json.loads(f.read_text(encoding="utf-8"))
         p.setdefault("slug", f.stem)
         plans[p["question_id"]] = p
-    by_qid = {}
+    by_qid, trimmed = {}, []
     for st in studies:
-        plan = plans.get(st.qid) or auto_plan(st)
+        plan = plans.get(st.qid)
+        if not plan or plan.get("auto"):
+            # No hand-written plan. A file with "auto": true may still hold corrections and home-page lines for it.
+            extra = plan or {}
+            prepare_auto(st, extra, trimmed)
+            plan = auto_plan(st)
+            plan.update({k: extra[k] for k in ("slug", "short", "source", "lines", "terms", "extra_vocab", "checked_lines", "n") if k in extra})
         st.plan, st.slug, st.skip = plan, plan["slug"], bool(plan.get("skip"))
         if plan.get("n"):
             st.n = str(plan["n"])
@@ -1098,15 +1299,23 @@ def main():
             st.present = expand_p(st.present)
         st.lead, st.sections = parse_md(md)
         checked = [x["text"] for x in plan.get("checked_lines", [])]
-        env = {"studies": studies, "canon": canon, "comps": comps, "vocab": vocab, "used": {},
+        env = {"studies": studies, "canon": canon, "comps": comps, "vocab": vocab, "used": {}, "auto": bool(plan.get("auto")),
                "extra_vocab": set(plan.get("extra_vocab", [])) | {w for x in checked for w in GWORD_RE.findall(x)},
                "lines": all_lines | set(checked)}
         out = ROOT / "q" / st.slug
         out.mkdir(parents=True, exist_ok=True)
         n_pages = len(plan["pages"])
         for n in range(1, n_pages + 1):
-            page_html = render_page(st, plan, n, env)
+            page_html = housestyle.html_no_long_dashes(render_page(st, plan, n, env), esc)
             body = page_html.split("</head>", 1)[1].replace(SVG_NS, "")
+            if housestyle.ANY_RE.search(page_html):
+                warn(f"{st.slug}: page {n} still shows a long dash")
+            if plan.get("auto"):
+                shown = html.unescape(re.sub(r"<[^>]+>", " ", re.sub(r"(?s)<script.*?</script>", " ", body)))
+                name = housestyle.flagged(shown)
+                if name:
+                    k = shown.find(name)
+                    warn(f"{st.slug}: page {n} names a working file or note ({re.sub(chr(92) + 's+', ' ', shown[max(0, k - 70):k + 50])!r}); add it to that study's 'replace' list")
             m = re.search(r"sri\s*granth|gurbani\s*school|https?://|www\.", body, re.I)
             if m:
                 warn(f"{st.slug}: page {n} names a website or carries a link ({body[max(0, m.start() - 60):m.end() + 40]!r}); pages cite SGGS Ang only")
@@ -1137,6 +1346,9 @@ def main():
         for t in (st.followups or st.payload.get("remaining_questions", [])):
             lib["threads"].append({"t": t, "from": [st.slug, n_pages]})
 
+    lib = deep_map(lib, housestyle.no_long_dashes)
+    if args.trim_report:
+        pathlib.Path(args.trim_report).write_text("".join(f"{n}\t{s}\n" for n, s in trimmed), encoding="utf-8")
     js = ("/* Built by tools/build_studies.py from the Akhar question-studies database. Do not edit by hand:\n"
           "   change the plan in studies/ and run the builder again. Text only; site.js escapes every value. */\n"
           "(function(){var L=window.LIB=window.LIB||{questions:[],terms:[],threads:[]},S="
@@ -1147,6 +1359,8 @@ def main():
     print(f"{written} pages written for {len(lib['questions'])} questions; "
           f"{sum(1 for s in studies if s.skip)} study kept as hand-built pages; "
           f"{sum(1 for s in studies if s.plan.get('auto'))} cut automatically (no plan).")
+    if trimmed:
+        print(f"  {len(trimmed)} sentences naming working files or earlier notes were left out of {len({n for n, _ in trimmed})} unplanned studies.")
     for w in warnings:
         print("  note:", w)
 

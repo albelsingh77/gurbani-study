@@ -122,12 +122,23 @@ if(mf){
 /* library home */
 const progress=q=>{const seen=q.pages.map((p,i)=>!!store.get(`seen:${q.id}:${i+1}`)),n=seen.filter(Boolean).length;return{seen,n,next:seen.indexOf(false)+1||1,done:n===q.pages.length}};
 const ql=$('#qlist');
-if(ql)ql.innerHTML=LIB.questions.filter(q=>!q.parent).map(q=>{
+/* one row per question; a row opens to its pages and follow-ups. The question being read is open to begin with. */
+const tops=LIB.questions.filter(q=>!q.parent), reading=q=>{const p=progress(q);return p.n>0&&!p.done};
+const openQ=tops.find(q=>reading(q)||kidsOf(q.id).some(reading))||tops[0], many=(n,w)=>`${n} ${w}${n===1?'':'s'}`;
+if(ql)ql.innerHTML=tops.map(q=>{
   const {seen,n,next,done}=progress(q), kids=kidsOf(q.id);
   const go=n===0?`Begin with page 1`:done?`Read again from page 1`:`Continue with page ${next}`;
-  return `<article class="qcard"><div><div class="num">Question ${esc(q.n)}</div><h3>${esc(q.title)}</h3>${q.lines.map((l,i)=>{const w=(q.where||[])[i];return `<p class="gl${w?' w':''}" lang="pa">${esc(l)}</p>${w?`<p class="glw">${esc(w)}</p>`:''}`}).join('')}<p class="src">${q.source?esc(q.source)+', in ':'In '}${q.pages.length} pages. ${n} read so far.${q.status?` <span class="tag">${esc(q.status)}.</span>`:''}</p><a class="go" href="${pageHref(q.id,done?1:next)}">${go} →</a></div>
+  const hay=[q.title,...(q.lines||[]),...kids.map(k=>k.title)].join(' \n ').toLowerCase();
+  return `<details class="qrow" data-hay="${esc(hay)}"${q===openQ?' open':''}><summary><b>Question ${esc(q.n)}</b><span>${esc(q.title)}</span><i>${kids.length?many(kids.length,'follow-up')+', ':''}${n?`${n} of ${q.pages.length} pages read`:many(q.pages.length,'page')}</i></summary><article class="qcard"><div>${q.lines.map((l,i)=>{const w=(q.where||[])[i];return `<p class="gl${w?' w':''}" lang="pa">${esc(l)}</p>${w?`<p class="glw">${esc(w)}</p>`:''}`}).join('')}<p class="src">${q.source?esc(q.source)+', in ':'In '}${q.pages.length} pages. ${n} read so far.${q.status?` <span class="tag">${esc(q.status)}.</span>`:''}</p><a class="go" href="${pageHref(q.id,done?1:next)}">${go} →</a></div>
   <ol>${q.pages.map((p,i)=>`<li class="${seen[i]?'seen':''}"><a href="${pageHref(q.id,i+1)}"><span>${i+1}</span><span>${esc(p.t)}</span><i>${seen[i]?'read':''}</i></a></li>`).join('')}</ol>${kids.length?`<div class="kids"><h4>Follow-up questions</h4>${kids.map(k=>{const p=progress(k);
-    return `<a href="${pageHref(k.id,p.done?1:p.next)}"><b>${esc(k.n)}</b><span>${esc(k.title)}</span><i>${p.n} of ${k.pages.length} pages read</i></a>`}).join('')}</div>`:''}</article>`}).join('');
+    return `<a href="${pageHref(k.id,p.done?1:p.next)}" data-t="${esc(k.title.toLowerCase())}"><b>${esc(k.n)}</b><span>${esc(k.title)}</span><i>${p.n} of ${k.pages.length} pages read</i></a>`}).join('')}</div>`:''}</article></details>`}).join('');
+const qfind=$('#qfind'), qnone=$('#qnone');
+if(ql&&qfind)qfind.addEventListener('input',()=>{
+  const s=qfind.value.trim().toLowerCase();let shown=0;
+  $$('.qrow',ql).forEach(r=>{const hit=!s||r.dataset.hay.includes(s);r.hidden=!hit;if(hit)shown++;
+    $$('.kids a',r).forEach(a=>a.classList.toggle('hit',!!s&&a.dataset.t.includes(s)))});
+  if(qnone)qnone.hidden=shown>0;
+});
 const qc=$('#qcount');
 if(qc){const top=LIB.questions.filter(q=>!q.parent).length,kids=LIB.questions.length-top,m=LIB.meta,pl=(n,w)=>`${n.toLocaleString('en')} ${w}${n===1?'':'s'}`;
   qc.textContent=`${pl(top,'question')}${kids?` and ${pl(kids,'follow-up')}`:''} studied so far.`+(m?` The full list holds ${pl(m.central,'question')} and ${pl(m.followups,'follow-up')}.`:' More are added as they are studied.');}
@@ -136,10 +147,10 @@ if(tl){const tm=new Map();
   LIB.terms.forEach(t=>{const o=tm.get(t.g);if(!o)tm.set(t.g,{g:t.g,e:t.e,refs:[...t.refs]});else t.refs.forEach(r=>{if(!o.refs.some(x=>x[0]===r[0]&&x[1]===r[1]))o.refs.push(r)})});
   tl.innerHTML=[...tm.values()].map(t=>`<div><b lang="pa">${esc(t.g)}</b><span>${esc(t.e)}</span><br>${t.refs.map(([id,p])=>{const q=qById(id);return q?`<a href="${pageHref(id,p)}">Q${esc(q.n)}, page ${p}</a>`:''}).join('')}</div>`).join('');}
 const th=$('#threads');
-if(th){const gs=new Map();
-  LIB.threads.forEach(t=>{if(!gs.has(t.from[0]))gs.set(t.from[0],[]);gs.get(t.from[0]).push(t)});
+if(th){const gs=new Map();   /* gathered under each question, with the threads of its follow-ups */
+  LIB.threads.forEach(t=>{const s=qById(t.from[0]);if(!s)return;const top=s.parent||s.id;if(!gs.has(top))gs.set(top,[]);gs.get(top).push([s,t])});
   th.innerHTML=LIB.questions.filter(q=>gs.has(q.id)).map(q=>{const list=gs.get(q.id);
-    return `<li><details><summary><b>${qLabel(q)}</b><span>${esc(q.title)}</span><i>${list.length} open</i></summary><ul>${list.map(t=>`<li><span>${esc(t.t)}</span><a href="${pageHref(q.id,t.from[1])}">page ${t.from[1]}</a></li>`).join('')}</ul></details></li>`}).join('');}
+    return `<li><details><summary><b>${qLabel(q)}</b><span>${esc(q.title)}</span><i>${list.length} open</i></summary><ul>${list.map(([s,t])=>`<li><span>${esc(t.t)}</span><a href="${pageHref(s.id,t.from[1])}">${s.parent?esc(s.n)+', ':''}page ${t.from[1]}</a></li>`).join('')}</ul></details></li>`}).join('');}
 
 /* moving pictures: marks sweep in, drawings build up, walks play once, small drawings move while on screen.
    Nothing here hides words: a figure below the screen only holds back its emphasis (.v-pre) until it arrives (.v-go). */
