@@ -40,7 +40,7 @@ python3 tools/build_studies.py "/path/to/akhar_question_studies_….sqlite"
 - Deeper study panels are checked at build time: every Gurmukhi word must occur in the database text and every full line must match a line there. Lines checked by hand elsewhere go in the plan's `checked_lines`.
 - The study drawings are redrawn in the site's colours so they follow light and dark mode.
 - The lines shown under a question on the home page each carry a label saying where they belong ("Jap, pauri 3, SGGS Ang 1"), so two lines from different pauris are not read as one passage. The builder works the label out from the study's passages and adds "the next line" when the two really are consecutive. Question 1's labels are written by hand in `assets/lib.js` (`where`).
-- The database's own text of Jap is incomplete, so counts across the whole of Jap and teeka readings in the Deeper study panels are checked by hand against the text of each Ang and against Prof. Sahib Singh's teeka. The plan's `checked_lines` records where and when each line was checked.
+- The database's own text of Jap is incomplete, so counts across the whole of Jap in the Deeper study panels are checked by hand against the text of each Ang. The plan's `checked_lines` records where and when each line was checked.
 - Studies differ in shape and the builder follows: a markdown table in the study becomes a table; a sabad line ending in `॥ ਰਹਾਉ ॥` or in several numbers is a verse line; grammar and glossary sections may be lists or `{heading: text}` maps; an md part with `"style": "words"` turns paragraphs of the form `ਸ਼ਬਦ — meaning … Metaphor: … State: …` into word cards. Evidence labels are matched exactly first, so "Pauri 1" does not pick up "Pauri 10".
 
 To see what a study contains before planning its pages:
@@ -90,7 +90,7 @@ All text in these figures passes the same Gurmukhi check as the Deeper study pan
 - Pages run in order: the tension first, the resolution last. Each page except the last ends with a pause prompt.
 - No personal salutations, so the pages can be shared.
 - No long dashes anywhere on the site, in the studies' text or in anything written for it.
-- New pages take no translation or commentary from any website. The Deeper study panels of Questions 1 to 8 paraphrase Prof. Sahib Singh's teeka and are marked as additions.
+- No page takes a translation or commentary from any website. The Deeper study panels hold only what can be seen in the Gurbani text itself: where a word comes, how often, in what form, and what stands beside it. They report no teeka's reading (the readings from Prof. Sahib Singh's teeka that Questions 1 to 8 once carried were taken out on 23 Dec 2026). The general note "check against a teeka" stays.
 
 ## Preview locally
 
