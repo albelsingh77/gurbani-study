@@ -49,6 +49,16 @@ To see what a study contains before planning its pages:
 python3 tools/build_studies.py "/path/to/database.sqlite" --outline
 ```
 
+## A packed copy
+
+Some hosts limit how many files one copy of the site may hold (the Claude artifact copy stops at 512). For those, pack the built site:
+
+```bash
+python3 tools/pack_artifact.py "/path/outside/this/folder/pack"
+```
+
+The packed copy has one file per question family: `q/<top question>.html` holds every page of that question and of its follow-ups, and the address after `#` names the page shown (`#gat-009-f1-p2`). The text of the pages is the same; only the links between pages differ. `assets/site.js` writes packed links when the body carries `data-pack="1"`, which the packer sets. Reading marks and notes use the same keys in both forms. Build the site first, then pack, then replace the copy's files with the packed folder.
+
 ## Pictures and movement
 
 Every built study page gets two things with no work in the plan: the highlighted words in a verse are swept in when the verse comes on screen, and a study drawing is built up piece by piece. A plan can also ask for five kinds of figure. Each is a part in a page's `parts` list. With an `"h2"` the figure opens a new section; without one it joins the section before it.

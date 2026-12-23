@@ -9,7 +9,10 @@ const LIB=window.LIB||{questions:[],terms:[],threads:[]};
 const B=document.body, QID=B.dataset.q, PN=+B.dataset.p||0, ROOT=B.dataset.root||'';
 const Q=LIB.questions.find(q=>q.id===QID);
 const qById=id=>LIB.questions.find(q=>q.id===id);
-const pageHref=(id,p)=>`${ROOT}q/${id}/${p}.html`;
+/* a packed copy (tools/pack_artifact.py) keeps a question and its follow-ups in one file, the page named after # */
+const PACK=B.dataset.pack==='1';
+const pageHref=(id,p)=>{if(!PACK)return `${ROOT}q/${id}/${p}.html`;
+  const q=LIB.questions.find(x=>x.id===id);return `${ROOT}q/${(q&&q.parent)||id}.html#${id}-p${p}`};
 const ord=q=>String(q.n).split('.').map(Number);
 LIB.questions.sort((a,b)=>{const x=ord(a),y=ord(b);return (x[0]-y[0])||((x[1]||0)-(y[1]||0))});
 const kidsOf=id=>LIB.questions.filter(q=>q.parent===id);
@@ -23,7 +26,7 @@ if(Q&&PN){
   store.set(`seen:${QID}:${PN}`,'1');
   const st=$('#steps');
   if(st)st.innerHTML=Q.pages.map((p,i)=>{const n=i+1,cur=n===PN,seen=store.get(`seen:${QID}:${n}`);
-    return `<li class="${cur?'cur':''}${seen?' seen':''}"><a href="${n}.html"${cur?' aria-current="page"':''} title="${esc(p.t)}"><b>${n}</b><span>${esc(p.s)}</span></a></li>`}).join('');
+    return `<li class="${cur?'cur':''}${seen?' seen':''}"><a href="${pageHref(QID,n)}"${cur?' aria-current="page"':''} title="${esc(p.t)}"><b>${n}</b><span>${esc(p.s)}</span></a></li>`}).join('');
   const cr=$('#qnum');if(cr)cr.textContent=`${qLabel(Q)}, page ${PN} of ${Q.pages.length}`;
   const pg=Q.pages[PN-1], pz=$('#pause');
   if(pz&&pg&&pg.prompt){
@@ -34,11 +37,11 @@ if(Q&&PN){
   }else if(pz)pz.hidden=true;
   const pn=$('#pnav');
   if(pn){const prev=Q.pages[PN-2],next=Q.pages[PN],fam=kidsOf(Q.parent||Q.id),nq=Q.parent?fam[fam.indexOf(Q)+1]:fam[0];
-    pn.innerHTML=(prev?`<a href="${PN-1}.html"><small>Previous page</small>← ${esc(prev.t)}</a>`:`<a href="${ROOT}index.html"><small>Library</small>← All questions</a>`)+
-      (next?`<a class="next" href="${PN+1}.html"><small>Next page</small>${esc(next.t)} →</a>`:nq?`<a class="next" href="${pageHref(nq.id,1)}"><small>Next: ${qLabel(nq).toLowerCase()}</small>${esc(nq.title)} →</a>`:`<a class="next" href="${ROOT}index.html"><small>Finished this question</small>Back to all questions →</a>`);}
+    pn.innerHTML=(prev?`<a href="${pageHref(QID,PN-1)}"><small>Previous page</small>← ${esc(prev.t)}</a>`:`<a href="${ROOT}index.html"><small>Library</small>← All questions</a>`)+
+      (next?`<a class="next" href="${pageHref(QID,PN+1)}"><small>Next page</small>${esc(next.t)} →</a>`:nq?`<a class="next" href="${pageHref(nq.id,1)}"><small>Next: ${qLabel(nq).toLowerCase()}</small>${esc(nq.title)} →</a>`:`<a class="next" href="${ROOT}index.html"><small>Finished this question</small>Back to all questions →</a>`);}
   const mn=$('#mynotes');
   if(mn)mn.innerHTML=Q.pages.map((p,i)=>p.prompt?[p,i+1]:null).filter(Boolean).map(([p,n])=>{const v=store.get(`note:${QID}:${n}`);
-    return `<div><b><a href="${n}.html">Page ${n}</a>: ${esc(p.prompt)}</b>${v&&v.trim()?`<p>${esc(v)}</p>`:`<p class="empty">Nothing written yet.</p>`}</div>`}).join('');
+    return `<div><b><a href="${pageHref(QID,n)}">Page ${n}</a>: ${esc(p.prompt)}</b>${v&&v.trim()?`<p>${esc(v)}</p>`:`<p class="empty">Nothing written yet.</p>`}</div>`}).join('');
 }
 
 /* verse ↔ table linking */
