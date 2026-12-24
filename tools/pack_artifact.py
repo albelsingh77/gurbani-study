@@ -4,11 +4,14 @@
     python3 tools/pack_artifact.py OUTDIR
 
 The site itself is one file per page (q/<slug>/<n>.html, c/<id>/<n>.html). The packed copy is
-one file per question family and one per composition: q/<top question>.html holds every page
-of that question and of its follow-ups, c/<id>.html every page of that composition study, each
-page in a <template>. The address after # says which page is shown (#<slug>-p<n>). Nothing in
-the pages' text changes; only the links between pages do.
-assets/site.js writes the packed form of its links when the body carries data-pack="1".
+one file per question family and one for every few compositions: q/<top question>.html holds
+every page of that question and of its follow-ups; c/<id>.html holds every page of that
+composition study and of the ones that follow it in SGGS, until the file is about BUNDLE_KB
+large. Each page sits in a <template>. The address after # says which page is shown
+(#<slug>-p<n>). Nothing in the pages' text changes; only the links between pages do.
+assets/site.js writes the packed form of its links when the body carries data-pack="1"; which
+file holds which composition is added to the copy's lib-compositions.js and lib-clinks.js
+(LIB.cfile).
 OUTDIR is written afresh and should sit outside this folder.
 """
 import html
@@ -19,6 +22,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+BUNDLE_KB = 600   # a file of compositions is closed once it holds this much
 
 LOADER = """<script>
 /* show the page named after # (slug-pN); another page of this file is shown by loading the file again */
@@ -109,9 +113,19 @@ def main():
                % (head, "".join(parts), LOADER.replace("KIND", "q")))
         (dest / "q" / (top["id"] + ".html")).write_text(out, encoding="utf-8")
 
-    # composition studies: one file each
-    comps = sorted(d.name for d in (ROOT / "c").iterdir() if d.is_dir()) if (ROOT / "c").is_dir() else []
+    # composition studies: in SGGS order, several to a file
+    comps = sorted((d.name for d in (ROOT / "c").iterdir() if d.is_dir()),
+                   key=lambda n: int(n[1:])) if (ROOT / "c").is_dir() else []
     cpages = 0
+    size = {cid: sum(f.stat().st_size for f in (ROOT / "c" / cid).glob("*.html")) for cid in comps}
+    bundles, room = [], 0
+    for cid in comps:
+        if not bundles or room + size[cid] > BUNDLE_KB * 1024:
+            bundles.append([])
+            room = 0
+        bundles[-1].append(cid)
+        room += size[cid]
+    cfile = {cid: b[0] for b in bundles for cid in b}
 
     def to_question(m):
         slug, n = m.group(1), m.group(2)
@@ -119,16 +133,17 @@ def main():
             raise SystemExit("A composition page links to a question that is not on the site: " + slug)
         return 'href="../q/%s.html#%s-p%s"' % (fam[slug], slug, n)
 
-    for cid in comps:
+    for bundle in bundles:
+      head, parts, name = None, [], ""
+      for cid in bundle:
         count = len(list((ROOT / "c" / cid).glob("*.html")))
 
         def to_comp(m):
             other, n = m.group(1), m.group(2)
-            if other not in comps:
+            if other not in cfile:
                 raise SystemExit("A composition page links to a composition that is not on the site: " + other)
-            return 'href="%s#%s-p%s"' % ("" if other == cid else other + ".html", other, n)
+            return 'href="%s#%s-p%s"' % ("" if cfile[other] == bundle[0] else cfile[other] + ".html", other, n)
 
-        head, parts = None, []
         for n in range(1, count + 1):
             doc = (ROOT / "c" / cid / ("%d.html" % n)).read_text(encoding="utf-8")
             m = re.search(r"<body[^>]*>(.*?)<script src=\"\.\./\.\./assets/lib\.js\"", doc, re.S)
@@ -150,14 +165,27 @@ def main():
                 head = re.search(r"<head>.*?</head>", doc, re.S).group(0)
                 name = title.split(", page ")[0]
             cpages += 1
-        head = re.sub(r"<title>.*?</title>", lambda _: "<title>%s</title>" % name, head, flags=re.S)
-        head = head.replace("../../assets/", "../assets/")
-        out = ('<!doctype html>\n<html lang="en">\n%s\n<body data-root="../" data-pack="1">\n%s%s'
-               '<script src="../assets/lib.js" charset="utf-8"></script>\n'
-               '<script src="../assets/lib-compositions.js" charset="utf-8"></script>\n'
-               '<script src="../assets/site.js" charset="utf-8"></script>\n</body>\n</html>\n'
-               % (head, "".join(parts), LOADER.replace("KIND", "c")))
-        (dest / "c" / (cid + ".html")).write_text(out, encoding="utf-8")
+      head = re.sub(r"<title>.*?</title>", lambda _: "<title>%s</title>" % name, head, flags=re.S)
+      head = head.replace("../../assets/", "../assets/")
+      out = ('<!doctype html>\n<html lang="en">\n%s\n<body data-root="../" data-pack="1">\n%s%s'
+             '<script src="../assets/lib.js" charset="utf-8"></script>\n'
+             '<script src="../assets/lib-compositions.js" charset="utf-8"></script>\n'
+             '<script src="../assets/site.js" charset="utf-8"></script>\n</body>\n</html>\n'
+             % (head, "".join(parts), LOADER.replace("KIND", "c")))
+      (dest / "c" / (bundle[0] + ".html")).write_text(out, encoding="utf-8")
+
+    # which file holds which composition: the whole list where the index is read,
+    # and only the ones named there in the short list a question page reads
+    if comps:
+        lib = dest / "assets" / "lib-compositions.js"
+        lib.write_text(lib.read_text(encoding="utf-8").rstrip("\n") + "\nLIB.cfile=Object.assign(LIB.cfile||{},%s);\n"
+                       % json.dumps(cfile, separators=(",", ":")), encoding="utf-8")
+        links = dest / "assets" / "lib-clinks.js"
+        if links.exists():
+            text = links.read_text(encoding="utf-8")
+            named = {cid: cfile[cid] for cid in cfile if '"%s"' % cid in text}
+            links.write_text(text.rstrip("\n") + "\nLIB.cfile=Object.assign(LIB.cfile||{},%s);\n"
+                             % json.dumps(named, separators=(",", ":")), encoding="utf-8")
 
     home = (ROOT / "index.html").read_text(encoding="utf-8")
     if home.count("<body>") != 1:

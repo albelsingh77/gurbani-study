@@ -14,7 +14,9 @@ const Q=CID?cById(CID):LIB.questions.find(q=>q.id===QID);
 const qById=id=>LIB.questions.find(q=>q.id===id);
 /* a packed copy (tools/pack_artifact.py) keeps a question and its follow-ups in one file, the page named after # */
 const PACK=B.dataset.pack==='1';
-const pageHref=(id,p)=>{if(cById(id))return PACK?`${ROOT}c/${id}.html#${id}-p${p}`:`${ROOT}c/${id}/${p}.html`;
+/* and gathers compositions several to a file: LIB.cfile says which file holds which */
+const cFile=id=>(LIB.cfile&&LIB.cfile[id])||id;
+const pageHref=(id,p)=>{if(cById(id))return PACK?`${ROOT}c/${cFile(id)}.html#${id}-p${p}`:`${ROOT}c/${id}/${p}.html`;
   if(!PACK)return `${ROOT}q/${id}/${p}.html`;
   const q=LIB.questions.find(x=>x.id===id);return `${ROOT}q/${(q&&q.parent)||id}.html#${id}-p${p}`};
 const ord=q=>String(q.n).split('.').map(Number);
@@ -59,7 +61,7 @@ if(Q&&PN){
 /* a question or a composition that a composition study compares itself with links to that page;
    the few such links are a small list of their own (assets/lib-clinks.js), fetched only here */
 if(Q&&PN&&(PN===1||PN===Q.pages.length)){
-  const cHref=(id,p)=>PACK?`${ROOT}c/${id}.html#${id}-p${p}`:`${ROOT}c/${id}/${p}.html`;
+  const cHref=(id,p)=>PACK?`${ROOT}c/${cFile(id)}.html#${id}-p${p}`:`${ROOT}c/${id}/${p}.html`;
   const show=()=>{const hits=(LIB.clinks||[]).filter(l=>l.from!==QID&&(CID?l.c===QID:l.q===QID));
     const pn=$('#pnav');if(!hits.length||!pn||$('.also'))return;
     const box=document.createElement('p');box.className='note also';

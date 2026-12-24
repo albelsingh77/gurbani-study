@@ -80,7 +80,7 @@ Some hosts limit how many files one copy of the site may hold (the Claude artifa
 python3 tools/pack_artifact.py "/path/outside/this/folder/pack"
 ```
 
-The packed copy has one file per question family and one per composition: `q/<top question>.html` holds every page of that question and of its follow-ups, `c/<id>.html` every page of that composition study, and the address after `#` names the page shown (`#gat-009-f1-p2`). The text of the pages is the same; only the links between pages differ. `assets/site.js` writes packed links when the body carries `data-pack="1"`, which the packer sets. Reading marks and notes use the same keys in both forms. Build the site first, then pack, then replace the copy's files with the packed folder.
+The packed copy has one file per question family and one for every few compositions: `q/<top question>.html` holds every page of that question and of its follow-ups; `c/<id>.html` holds every page of that composition study and of the ones that follow it in SGGS, until the file is about 600 KB (the host keeps at most 512 files in a copy, so a file for each composition does not fit). The copy's own `lib-compositions.js` and `lib-clinks.js` end with a list saying which file holds which composition. The address after `#` names the page shown (`#gat-009-f1-p2`). The text of the pages is the same; only the links between pages differ. `assets/site.js` writes packed links when the body carries `data-pack="1"`, which the packer sets. Reading marks and notes use the same keys in both forms. Build the site first, then pack, then replace the copy's files with the packed folder.
 
 ## Pictures and movement
 
