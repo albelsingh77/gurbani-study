@@ -1,6 +1,6 @@
 # Gurbani Study
 
-A library of questions from Jap. Each question unfolds over a few pages; the resolution comes only on the last page.
+A library of questions from Jap. Each question unfolds over a few pages; the resolution comes only on the last page. A second section, Compositions, reads whole compositions a section at a time.
 
 Live site: https://albelsingh77.github.io/gurbani-study/
 
@@ -12,7 +12,8 @@ Live site: https://albelsingh77.github.io/gurbani-study/
 - `assets/site.css`: the shared look.
 - `q/<id>/1.html … n.html`: the pages of one question, as full HTML documents.
 - `assets/lib-studies.js`: written by the builder. Adds the studies from the database to the same index.
-- `tools/build_studies.py`: the builder. Reads the question-studies database and writes the pages.
+- `tools/build_studies.py`: the builder. Reads the question-studies database and writes the pages. It also writes `studies/maps/queue.json`, which says where each question of the list lives on the site.
+- `c/<id>/1.html … n.html`: the pages of one composition study. `assets/lib-compositions.js`: their index. Both are written by `tools/build_compositions.py` (see "Adding composition studies").
 - `studies/<slug>.json`: the page plan for one study. `studies/<slug>.<name>.html`: a Deeper study panel for it.
 - `tools/visuals.py`: the moving figures a plan can ask for (see "Pictures and movement" below). `tools/pictograms.py`: the small line drawings used by the example cards. `tools/housestyle.py`: the rules for shown text (no long dashes, no working file names).
 
@@ -49,6 +50,25 @@ To see what a study contains before planning its pages:
 python3 tools/build_studies.py "/path/to/database.sqlite" --outline
 ```
 
+## Adding composition studies
+
+The "Akhar Composition Veechaar" snapshot holds the studies of whole compositions. Only the studies saved in the reader itself (source "Reader") are built; the older draft collections in the same file are left alone.
+
+```bash
+python3 tools/build_compositions.py "/path/to/Akhar_Composition_Veechaar_….sqlite" --text "/path/to/reference.sqlite"
+```
+
+- The snapshot is opened read-only and is never copied into this folder. The checksums of each study and of each composition's lines are verified on every build. `--text` names a database with a `source_rows` table (the whole text, stored without markers), used to check quoted lines from compositions the snapshot does not hold. `--only ID …` builds the named compositions and leaves the others out of the index.
+- A study becomes one page per section, in its own order and words. There is no plan file and no added resolution page: the last page is the study's own last section, with the reader's notes gathered under it.
+- A line of Gurbani standing on its own is a verse block. Every such line is looked up in the text; the build says so if one is not found. Lines of the composition being read are cited once on a page; a line from elsewhere carries its own Ang. A line the composition holds more than once (a refrain) is placed where it continues the lines quoted with it.
+- The study's first line says which composition it is ("ਗਉੜੀ ਕੀ ਵਾਰ ਮਹਲਾ ੫ · Ang 318 · Saloks ੧ and ੨ with Pauri ੨"). It goes to the head of every page. A study that does not name its bani there is given the composition's heading as far as its Mahala. The word "Provisional …" in that line is carried by the status line instead.
+- Pause prompts are the study's own: a section that closes on a question (a closing paragraph of up to 280 characters ending in "?") hands that paragraph to the pause box. Nothing is written for a section that does not; its page gets a plain notes box.
+- "Q122" is a question's place in the queue. It becomes a link to that question's pages under the number this site gives it (Follow-up 23.4), and that question's first and last pages link back. "(reader r16716)" becomes a link to that composition's pages in the same way. Run `build_studies.py` first so the map is current.
+- Sentences that name the working reader or its catalogue are left out whole and counted in the summary; `--trim-report FILE` lists them (keep that file outside this folder). A closing "Study status" section is not a page: what is left of it stands on the last page.
+- Glossary sections become word cards, from either form the studies use ("ਚੇਤਾ and ਚੇਤਿ · …" or a word in bold followed by its note).
+- Two things are added, and each says so on the page. Above each page the whole composition can be opened, with that page's lines marked. A study of many parts (Jap) gets a contents list on the page before its first part, grouped by the Ang each part begins on; such a study carries the fold on page 1 and the contents page only.
+- The same house rules apply: "SGGS Ang x", no website or tool named, no long dashes.
+
 ## A packed copy
 
 Some hosts limit how many files one copy of the site may hold (the Claude artifact copy stops at 512). For those, pack the built site:
@@ -57,7 +77,7 @@ Some hosts limit how many files one copy of the site may hold (the Claude artifa
 python3 tools/pack_artifact.py "/path/outside/this/folder/pack"
 ```
 
-The packed copy has one file per question family: `q/<top question>.html` holds every page of that question and of its follow-ups, and the address after `#` names the page shown (`#gat-009-f1-p2`). The text of the pages is the same; only the links between pages differ. `assets/site.js` writes packed links when the body carries `data-pack="1"`, which the packer sets. Reading marks and notes use the same keys in both forms. Build the site first, then pack, then replace the copy's files with the packed folder.
+The packed copy has one file per question family and one per composition: `q/<top question>.html` holds every page of that question and of its follow-ups, `c/<id>.html` every page of that composition study, and the address after `#` names the page shown (`#gat-009-f1-p2`). The text of the pages is the same; only the links between pages differ. `assets/site.js` writes packed links when the body carries `data-pack="1"`, which the packer sets. Reading marks and notes use the same keys in both forms. Build the site first, then pack, then replace the copy's files with the packed folder.
 
 ## Pictures and movement
 
@@ -88,6 +108,7 @@ All text in these figures passes the same Gurmukhi check as the Deeper study pan
 - A study is shown as a provisional reading with its revision number until it is agreed as resolved in the database.
 - Summary tables that give the answer away belong on the last page, not the first.
 - Pages run in order: the tension first, the resolution last. Each page except the last ends with a pause prompt.
+- Composition studies keep their own order and their own closing questions; nothing is written into them. What the site adds (the fold holding the whole composition, a contents list) is said on the page to be an addition.
 - No personal salutations, so the pages can be shared.
 - No long dashes anywhere on the site, in the studies' text or in anything written for it.
 - No page takes a translation or commentary from any website. The Deeper study panels hold only what can be seen in the Gurbani text itself: where a word comes, how often, in what form, and what stands beside it. They report no teeka's reading (the readings from Prof. Sahib Singh's teeka that Questions 1 to 8 once carried were taken out on 23 Dec 2026). The general note "check against a teeka" stays.

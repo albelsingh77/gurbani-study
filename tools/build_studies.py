@@ -236,6 +236,7 @@ def load_studies(db):
         st = Study()
         st.qid, st.kind, st.question = q["question_id"], q["question_kind"], q["question_text"].strip()
         st.entry, st.parent_qid = q["source_entry_id"], q["parent_question_id"]
+        st.queue = q["queue_order"]
         m = re.search(r"(\d+)", st.entry)
         st.entry_n = int(m.group(1)) if m else q["queue_order"]
         st.n = str(st.entry_n) if st.kind == "central" else f"{st.entry_n}.{kids[st.entry].index(st.qid) + 1}"
@@ -1356,6 +1357,12 @@ def main():
           ";S.questions.forEach(function(q){L.questions.push(q)});S.terms.forEach(function(t){L.terms.push(t)});"
           "S.threads.forEach(function(t){L.threads.push(t)});L.meta=S.meta;})();\n")
     (ROOT / "assets" / "lib-studies.js").write_text(js, encoding="utf-8")
+    # Other study collections name a question by its place in the queue ("Q122"). This map lets their builders
+    # link to the page here (tools/build_compositions.py reads it). Kept out of studies/*.json, which are plans.
+    qmap = {str(st.queue): {"id": st.slug, "n": st.n, "kind": st.kind, "title": housestyle.no_long_dashes(st.question)}
+            for st in studies}
+    (PLANS / "maps").mkdir(exist_ok=True)
+    (PLANS / "maps" / "queue.json").write_text(json.dumps(qmap, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(f"{written} pages written for {len(lib['questions'])} questions; "
           f"{sum(1 for s in studies if s.skip)} study kept as hand-built pages; "
           f"{sum(1 for s in studies if s.plan.get('auto'))} cut automatically (no plan).")

@@ -17,13 +17,14 @@
 <header class="head libhead">
   <div class="gut"><div class="wide">
     <h1>Gurbani Study</h1>
-    <p class="lede">Questions from Jap, followed slowly. Each question opens with its tension, works through the bani a page at a time, and reaches its resolution only on the last page.</p>
+    <p class="lede">Questions from Jap, followed slowly. Each question opens with its tension, works through the bani a page at a time, and reaches its resolution only on the last page. Whole compositions are read the same way, a section at a time.</p>
+    <nav class="jump" aria-label="Parts of this library"><a href="#questions">Questions</a><a href="#compositions">Compositions</a><a href="#terms-part">Terms</a><a href="#threads-part">Open threads</a></nav>
   </div></div>
   <div class="hfig short" data-mode="know" data-claims="no" data-wall="no" aria-hidden="true"><svg></svg></div>
 </header>
 
 <main class="gut">
-  <section class="band"><div class="wide">
+  <section class="band" id="questions"><div class="wide">
     <h2>Questions</h2>
     <p class="intro" id="qcount">Questions are added as they are studied.</p>
     <label class="qfind" for="qfind"><span>Find a question</span><input id="qfind" type="search" placeholder="A word, in English or Gurmukhi" autocomplete="off"></label>
@@ -31,13 +32,20 @@
     <div id="qlist"><p><a href="q/hukam/1.html">Question 1: If everyone is already within Hukam, why are we asked to walk in it?</a></p></div>
   </div></section>
 
-  <section class="band homesec"><div class="wide">
+  <section class="band homesec" id="compositions"><div class="wide">
+    <h2>Compositions</h2>
+    <p class="intro" id="ccount">Whole compositions, read a section at a time.</p>
+    <p class="intro">A study begins from the line the composition turns on, reads each part in turn, and ends at the writing desk. It keeps its reading open, so there is no resolution page.</p>
+    <div id="clist"></div>
+  </div></section>
+
+  <section class="band homesec" id="terms-part"><div class="wide">
     <h2>Terms</h2>
     <p class="intro">Words as used in these readings, with the pages that dig into them.</p>
     <div class="terms" id="terms"></div>
   </div></section>
 
-  <section class="band homesec"><div class="wide">
+  <section class="band homesec" id="threads-part"><div class="wide">
     <h2>Open threads</h2>
     <p class="intro">What a reading leaves open. Some of these may become questions of their own.</p>
     <ul class="threads" id="threads"></ul>
@@ -60,6 +68,7 @@
 
 <script src="assets/lib.js" charset="utf-8"></script>
 <script src="assets/lib-studies.js" charset="utf-8"></script>
+<script src="assets/lib-compositions.js" charset="utf-8"></script>
 <script src="assets/site.js" charset="utf-8"></script>
 </body>
 </html>

@@ -1,0 +1,1484 @@
+{
+ "1": {
+  "id": "hukam",
+  "n": "1",
+  "kind": "central",
+  "title": "If everyone is within Hukam, what changes in walking in Hukam?"
+ },
+ "2": {
+  "id": "joru",
+  "n": "2",
+  "kind": "central",
+  "title": "How can action and responsibility coexist with denial of independent power?"
+ },
+ "3": {
+  "id": "joru-negation",
+  "n": "2.1",
+  "kind": "followup",
+  "title": "What is being negated by each ਜੋਰੁ ਨ construction, and who is the subject or possessor implied in the series?"
+ },
+ "4": {
+  "id": "joru-bani",
+  "n": "2.2",
+  "kind": "followup",
+  "title": "How is the noun ਜੋਰੁ predicated in ਕਰਮ ਖੰਡ ਕੀ ਬਾਣੀ ਜੋਰੁ, and what does ਬਾਣੀ contribute here?"
+ },
+ "5": {
+  "id": "karam-nadar",
+  "n": "2.3",
+  "kind": "followup",
+  "title": "How do ਕਰਮੀ, ਕਰਮੁ, ਕਰਮਿ, ਮਸਕਤਿ, ਘਾਲਿ and ਨਦਰਿ relate in their separate constructions?"
+ },
+ "6": {
+  "id": "hearing",
+  "n": "3",
+  "kind": "central",
+  "title": "How does transformative hearing relate to the limits of praise and comprehension?"
+ },
+ "7": {
+  "id": "seeing",
+  "n": "4",
+  "kind": "central",
+  "title": "Who perceives or sees, and how do distance and presence relate?"
+ },
+ "8": {
+  "id": "near-far",
+  "n": "4.1",
+  "kind": "followup",
+  "title": "What do ਕੇ, ਨੇੜੈ and ਦੂਰਿ respectively modify or refer to, and what is the implicit point of comparison?"
+ },
+ "9": {
+  "id": "near-karmi",
+  "n": "4.2",
+  "kind": "followup",
+  "title": "Does the salok articulate a relational distance dependent on ਕਰਮੀ, or does it present another category of distinction? What would settle this from Gurbani rather than externally chosen concepts?"
+ },
+ "10": {
+  "id": "keti-chhuti",
+  "n": "4.3",
+  "kind": "followup",
+  "title": "How does the ending ਕੇਤੀ ਛੁਟੀ ਨਾਲਿ constrain readings of near/far as fixed personal ranking?"
+ },
+ "11": {
+  "id": "bathing",
+  "n": "5",
+  "kind": "central",
+  "title": "Why is bathing questioned and then retained as an image of transformation?"
+ },
+ "12": {
+  "id": "daat",
+  "n": "6",
+  "kind": "central",
+  "title": "What does calling suffering ਦਾਤਿ establish and not establish?"
+ },
+ "13": {
+  "id": "eka-vaar",
+  "n": "7",
+  "kind": "central",
+  "title": "Does ਜੋ ਕਿਛੁ ਪਾਇਆ ਸੁ ਏਕਾ ਵਾਰ describe a completed event, and how does it relate to ਕਰਿ ਕਰਿ ਵੇਖੈ and continuing ਕਾਰ?"
+ },
+ "14": {
+  "id": "su-scope",
+  "n": "7.1",
+  "kind": "followup",
+  "title": "Does ਸੁ refer to what has been placed, to the storehouses, or to an assumed totality?"
+ },
+ "15": {
+  "id": "kar-kar-vekhai",
+  "n": "7.2",
+  "kind": "followup",
+  "title": "Does ਕਰਿ ਕਰਿ ਵੇਖੈ mean repeatedly creating and observing, or having made, then observing? What parallel structures constrain the reading?"
+ },
+ "16": {
+  "id": "eko-ves",
+  "n": "7.3",
+  "kind": "followup",
+  "title": "How does the refrain ਜੁਗੁ ਜੁਗੁ ਏਕੋ ਵੇਸੁ function when placed after descriptions of changing creation?"
+ },
+ "17": {
+  "id": "kar-kar",
+  "n": "7.4",
+  "kind": "followup",
+  "title": "Does the doubled ਕਰਿ ਕਰਿ function identically when followed by ਰਖੇ ਧਾਰੇ, ਜਿਨਸੀ ਮਾਇਆ ਜਿਨਿ ਉਪਾਈ, and ਵੇਖੈ? Establish a distributional comparison before selecting a single aspectual gloss."
+ },
+ "18": {
+  "id": "bhandar",
+  "n": "7.5",
+  "kind": "followup",
+  "title": "Does pauri 30’s ਭੰਡਾਰੀ provide a deliberate compositional lead into pauri 31’s ਭੰਡਾਰ, or are the occurrences semantically distinct?"
+ },
+ "19": {
+  "id": "upjai-samavai",
+  "n": "7.6",
+  "kind": "followup",
+  "title": "What is the relation between ਹੁਕਮੇ ਉਪਜੈ, ਹੁਕਮਿ ਸਮਾਵੈ and ਕਰਿ ਕਰਿ ਦੇਖੈ? Must the latter carry temporal frequency, or may other verbal aspect account for the construction?"
+ },
+ "20": {
+  "id": "panch-jamati",
+  "n": "8",
+  "kind": "central",
+  "title": "How does special recognition of ਪੰਚ relate to the wide fellowship expressed by ਸਗਲ ਜਮਾਤੀ, without turning either into a rigid human ranking?"
+ },
+ "21": {
+  "id": "panch",
+  "n": "8.1",
+  "kind": "followup",
+  "title": "What is the referent of ਪੰਚ? A numeral, exemplary persons, or a technical category? What Gurbani parallels can decide?"
+ },
+ "22": {
+  "id": "aai-panthi",
+  "n": "8.2",
+  "kind": "followup",
+  "title": "How should ਆਈ ਪੰਥੀ be segmented and understood? What does ਸਗਲ ਜਮਾਤੀ qualify?"
+ },
+ "23": {
+  "id": "dargah-maan",
+  "n": "8.3",
+  "kind": "followup",
+  "title": "Can the distinction between ਬਾਹਰਲੀ ਜਮਾਤ and ਦਰਗਹਿ ਮਾਨ be established from the text, or is that imported?"
+ },
+ "24": {
+  "id": "tithai",
+  "n": "8.4",
+  "kind": "followup",
+  "title": "Does ਤਿਥੈ in pauri 34 refer to the ਸਚਾ ਦਰਬਾਰੁ just named, and what does that referential link do to the force of ਪੰਚ ਪਰਵਾਣੁ?"
+ },
+ "25": {
+  "id": "karmi-nadri",
+  "n": "8.5",
+  "kind": "followup",
+  "title": "What is the distinct grammatical contribution of ਕਰਮੀ ਕਰਮੀ, ਨਦਰੀ ਕਰਮਿ, and ਕਚ ਪਕਾਈ around the repeat of ਪੰਚ ਪਰਵਾਣੁ? Do not flatten forms and clauses into a doctrine of rank."
+ },
+ "26": {
+  "id": "mag-panth",
+  "n": "8.6",
+  "kind": "followup",
+  "title": "Does the construction ਮੰਨੈ ਮਗੁ ਨ ਚਲੈ ਪੰਥੁ make a distinction about path or customary orders that is relevant to ਆਈ ਪੰਥੀ? Requires form-level comparison, not shared-stem inference."
+ },
+ "27": {
+  "id": "jor-panch",
+  "n": "8.7",
+  "kind": "followup",
+  "title": "How does ਪੰਚ ਪਰਵਾਣੁ after ਉਤਮੁ ਨੀਚੁ ਨ ਕੋਇ relate to the no-independent-ਜੋਰੁ argument of pauri 33 and the ਕਰਮੀ/ਨਦਰੀ sequence of pauri 34?"
+ },
+ "28": {
+  "id": "gat-008-f8",
+  "n": "8.8",
+  "kind": "followup",
+  "title": "How do ਉਤਮੁ/ਨੀਚੁ function differently in Japji 33 and 34, Siri Raag M1 Angs 15 and 62, Siri Raag ki Vaar M1 Ang 83, and Asa di Vaar pauri 9 Ang 468? Identify referent, predicate, observer, and voice in each."
+ },
+ "29": {
+  "id": "gat-008-f9",
+  "n": "8.9",
+  "kind": "followup",
+  "title": "Can the close recurrence ਪੰਚ ਪਰਵਾਣ / ਪੰਚ ਪਰਵਾਣੁ be tested against the vocabularies of ਪਤਿ, ਨੀਸਾਣੁ, ਕਰਮਿ and self-declared ਸਦਾਇਦੇ without making all uses synonymous?"
+ },
+ "30": {
+  "id": "gat-009",
+  "n": "9",
+  "kind": "central",
+  "title": "How does the same ਮੋਖੁ ਦੁਆਰੁ relate to ਨਦਰੀ in pauri 4 and ਮੰਨੈ ਪਾਵਹਿ in pauri 15? What kind of relationship, if any, joins receiving, living recognition and ਕਾਰ?"
+ },
+ "31": {
+  "id": "gat-009-f1",
+  "n": "9.1",
+  "kind": "followup",
+  "title": "Q009.1: What is the syntactic scope of ਨਦਰੀ in pauri 4?"
+ },
+ "32": {
+  "id": "gat-009-f2",
+  "n": "9.2",
+  "kind": "followup",
+  "title": "Q009.2: Does ਪਾਵਹਿ in pauri 15 express acquisition, recognition, reaching, or another movement?"
+ },
+ "33": {
+  "id": "gat-009-f3",
+  "n": "9.3",
+  "kind": "followup",
+  "title": "Q009.3: What does ਕਪੜਾ refer to in pauri 4, and how does it relate to ਮੋਖੁ ਦੁਆਰੁ?"
+ },
+ "34": {
+  "id": "gat-009-f4",
+  "n": "9.4",
+  "kind": "followup",
+  "title": "Q009.4: How do ਕਰਮੀ, ਕਰਮਿ and ਕਰਮੁ differ across pauris 4, 34, 38 and the salok?"
+ },
+ "35": {
+  "id": "gat-009-f5",
+  "n": "9.5",
+  "kind": "followup",
+  "title": "Q009.5: Does the closing salok describe a condition, its consequence or recognition of the condition?"
+ },
+ "36": {
+  "id": "gat-009-f6",
+  "n": "9.6",
+  "kind": "followup",
+  "title": "Does ਪਾਈਐ in 28.5 supply an elliptical predicate for 28.6, and is this parallel to the ellipsis in Japji 4.6?"
+ },
+ "37": {
+  "id": "gat-009-f7",
+  "n": "9.7",
+  "kind": "followup",
+  "title": "What is the role of ਬੁਝਾਏ in the relative-correlative construction, and does it identify the agency of ਬੂਝੈ without abolishing it?"
+ },
+ "38": {
+  "id": "gat-009-f8",
+  "n": "9.8",
+  "kind": "followup",
+  "title": "Q009.11: What relationship does the relative-correlative construction ਜਿਨ ... ਤਿਨ establish: identification, condition, explanatory connection, or some combination?"
+ },
+ "39": {
+  "id": "gat-009-f9",
+  "n": "9.9",
+  "kind": "followup",
+  "title": "Q009.12: Does ਭਏ present a resultant condition, and how does it compare with ਪਾਵਹਿ?"
+ },
+ "40": {
+  "id": "gat-009-f10",
+  "n": "9.10",
+  "kind": "followup",
+  "title": "Q009.13: What does the Rahao permit us to infer about the distinction between agency in ਜਾਣਾਇਹਿ and ਜਾਣੈ?"
+ },
+ "41": {
+  "id": "gat-009-f11",
+  "n": "9.11",
+  "kind": "followup",
+  "title": "Q009.14: How does the language of separation and joining function alongside ਸਭ ਤੁਝ ਹੀ ਮਾਹਿ?"
+ },
+ "42": {
+  "id": "gat-010",
+  "n": "10",
+  "kind": "central",
+  "title": "If the ਗਤਿ of ਮੰਨੇ cannot be said or written, what is being articulated in the immediately following ਮੰਨੈ pauris and ਅਖਰੀ?"
+ },
+ "43": {
+  "id": "gat-010-f1",
+  "n": "10.1",
+  "kind": "followup",
+  "title": "Q010.1: What is the specific referent and semantic range of ਗਤਿ in ਮੰਨੇ ਕੀ ਗਤਿ?"
+ },
+ "44": {
+  "id": "gat-010-f2",
+  "n": "10.2",
+  "kind": "followup",
+  "title": "Q010.2: Does ਕਹੀ ਨ ਜਾਇ reject any statement or only an adequate, complete account?"
+ },
+ "45": {
+  "id": "gat-010-f3",
+  "n": "10.3",
+  "kind": "followup",
+  "title": "Q010.3: How does ਮੰਨੇ differ from ਮੰਨੈ and ਮੰਨਿ?"
+ },
+ "46": {
+  "id": "gat-010-f4",
+  "n": "10.4",
+  "kind": "followup",
+  "title": "Q010.4: What distinct function is assigned to ਮਨਿ in ਜੇ ਕੋ ਮੰਨਿ ਜਾਣੈ ਮਨਿ ਕੋਇ?"
+ },
+ "47": {
+  "id": "gat-010-f5",
+  "n": "10.5",
+  "kind": "followup",
+  "title": "Q010.5: Are pauri 13 and 15 descriptions of the very ਗਤਿ of pauri 12, or selected consequences/relationships?"
+ },
+ "48": {
+  "id": "gat-010-f6",
+  "n": "10.6",
+  "kind": "followup",
+  "title": "What is the referent and grammatical role of ਅਕਥੁ? Is ਬੀਚਾਰਿ a converb or a manner/instrument expression?"
+ },
+ "49": {
+  "id": "gat-010-f7",
+  "n": "10.7",
+  "kind": "followup",
+  "title": "Does ਜਾਣਾਈ share the subject of ਜਾਣੈ, and what is being known or made known?"
+ },
+ "50": {
+  "id": "gat-010-f8",
+  "n": "10.8",
+  "kind": "followup",
+  "title": "Q010.12: How does ਪਾਇ attach syntactically to ਕੀਮਤਿ and ਕਹਿਆ ਜਾਇ?"
+ },
+ "51": {
+  "id": "gat-010-f9",
+  "n": "10.9",
+  "kind": "followup",
+  "title": "Q010.13: Does ਸਭ ਕੀਮਤਿ ਮਿਲਿ ਕੀਮਤਿ ਪਾਈ describe a successful appraisal or a collective undertaking whose limit is disclosed by the final line?"
+ },
+ "52": {
+  "id": "gat-010-f10",
+  "n": "10.10",
+  "kind": "followup",
+  "title": "Q010.14: What is the syntactic role of ਤੇਰੇ in ਕਹਣੈ ਵਾਲੇ ਤੇਰੇ ਰਹੇ ਸਮਾਇ?"
+ },
+ "53": {
+  "id": "gat-010-f11",
+  "n": "10.11",
+  "kind": "followup",
+  "title": "Q010.15: What changes when the object shifts from ਮੰਨੇ ਕੀ ਗਤਿ to ਤੇਰੀ ਤਿਲੁ ਵਡਿਆਈ?"
+ },
+ "54": {
+  "id": "gat-011",
+  "n": "11",
+  "kind": "central",
+  "title": "Is ਇਕਾਂਤਿ a necessary outward condition, and how does it relate to ਨਿਬਹੈ ਸਪਰਵਾਰਿ and ਆਸਾ ਮਾਹਿ ਨਿਰਾਸੋ?"
+ },
+ "55": {
+  "id": "gat-011-f1",
+  "n": "11.1",
+  "kind": "followup",
+  "title": "Q011.1: What is the grammatical force of ਇਕਾਂਤਿ and does ਰਹਹਿ govern it as a location or manner?"
+ },
+ "56": {
+  "id": "gat-011-f2",
+  "n": "11.2",
+  "kind": "followup",
+  "title": "Q011.2: Does ਸਪਰਵਾਰਿ function as a comitative or locative expression; what does ਨਿਬਹੈ contribute?"
+ },
+ "57": {
+  "id": "gat-011-f3",
+  "n": "11.3",
+  "kind": "followup",
+  "title": "Q011.3: How does the repeated ਹਾਟੀ ਬਾਟੀ change across the interlocutors, and what is the meaning of ਘਰੁ in pauri 8?"
+ },
+ "58": {
+  "id": "gat-011-f4",
+  "n": "11.4",
+  "kind": "followup",
+  "title": "Q011.4: Why is ਪਰਵਿਰਤਿ ਨਰਵਿਰਤਿ paired with ਪਛਾਣੈ rather than a command to renounce?"
+ },
+ "59": {
+  "id": "gat-012",
+  "n": "12",
+  "kind": "central",
+  "title": "How does the same addressee receive affirmative and negative bodily predicates, and how does the movement to Jot and aarti constrain that language?"
+ },
+ "60": {
+  "id": "gat-012-f1",
+  "n": "12.1",
+  "kind": "followup",
+  "title": "Q012.1: What scope do ਨਨ and ਨਨਾ have, and is their force uniform across the clauses?"
+ },
+ "61": {
+  "id": "gat-012-f2",
+  "n": "12.2",
+  "kind": "followup",
+  "title": "Q012.2: How does the referential structure ਤਵ / ਤੋਹਿ ਕਉ / ਤੋੁਹੀ compare with ਸੋਇ / ਤਿਸ in verse 3?"
+ },
+ "62": {
+  "id": "gat-012-f3",
+  "n": "12.3",
+  "kind": "followup",
+  "title": "Q012.3: Does ਗੁਰ ਸਾਖੀ modify the manifestation of Jot, its recognition, or another relation?"
+ },
+ "63": {
+  "id": "gat-012-f4",
+  "n": "12.4",
+  "kind": "followup",
+  "title": "Q012.4: What is the referent of ਦੁਹੂ ਭਾਤਿ and how does ਨਿਰਾਰਾ qualify the salok’s paired expressions?"
+ },
+ "64": {
+  "id": "gat-012-f5",
+  "n": "12.5",
+  "kind": "followup",
+  "title": "Q012.5: Why does verse 4 retain ਚਰਣ imagery after verse 2 denies a single foot?"
+ },
+ "65": {
+  "id": "gat-013",
+  "n": "13",
+  "kind": "central",
+  "title": "If all ਗੁਣ are attributed to the addressed One and none claimed by the speaker, what is required by ਵਿਣੁ ਗੁਣ ਕੀਤੇ ਭਗਤਿ ਨ ਹੋਇ?"
+ },
+ "66": {
+  "id": "gat-013-f1",
+  "n": "13.1",
+  "kind": "followup",
+  "title": "What is the scope of ਮੈ ਨਾਹੀ ਕੋਇ, and what is elided after ਕੋਇ?"
+ },
+ "67": {
+  "id": "gat-013-f2",
+  "n": "13.2",
+  "kind": "followup",
+  "title": "What is the grammatical function and agent of ਕੀਤੇ? Compare ਕੀਤਾ ਭਾਉ before it."
+ },
+ "68": {
+  "id": "gat-013-f3",
+  "n": "13.3",
+  "kind": "followup",
+  "title": "Does the So Purakh address to ਮਨ establish a different referent for ਤੇਰੇ? What exactly is ਗਲਿਆ?"
+ },
+ "69": {
+  "id": "gat-014",
+  "n": "14",
+  "kind": "central",
+  "title": "What does ਇਸੁ refer to, and how can the medicine be within the condition described as ਰੋਗੁ when Gurbani denies understanding within ਹਉਮੈ?"
+ },
+ "70": {
+  "id": "gat-014-f1",
+  "n": "14.1",
+  "kind": "followup",
+  "title": "Which antecedent best satisfies ਇਸੁ and what is the range of ਮਾਹਿ?"
+ },
+ "71": {
+  "id": "gat-014-f2",
+  "n": "14.2",
+  "kind": "followup",
+  "title": "How does ਕਿਤੁ ਸੰਜਮਿ relate to ਇਤੁ ਸੰਜਮਿ, and what does the intervening conditional contribute?"
+ },
+ "72": {
+  "id": "gat-014-f3",
+  "n": "14.3",
+  "kind": "followup",
+  "title": "What remains of the first-person voice when ਹਉਮੈ is said to depart? Do not equate the pronoun ਹਉ with every occurrence of ਹਉਮੈ."
+ },
+ "73": {
+  "id": "gat-015",
+  "n": "15",
+  "kind": "central",
+  "title": "Why is ਭਉ a constituent of the minting metaphor while the fear of those who contemplate ਨਿਰਭਉ is removed?"
+ },
+ "74": {
+  "id": "gat-015-f1",
+  "n": "15.1",
+  "kind": "followup",
+  "title": "Q015.1 What is the precise relation of ਭਉ to ਖਲਾ and ਭਾਉ to ਭਾਂਡਾ in the elliptical clauses?"
+ },
+ "75": {
+  "id": "gat-015-f2",
+  "n": "15.2",
+  "kind": "followup",
+  "title": "Q015.2 What does ਸਭੁ quantify; does ਤਿਨ ਕਾ constrain the scope of the removal?"
+ },
+ "76": {
+  "id": "gat-015-f3",
+  "n": "15.3",
+  "kind": "followup",
+  "title": "Q015.3 Is ਸਚ qualifying ਭੈ or involved in a larger construction with ਰਾਤਾ?"
+ },
+ "77": {
+  "id": "gat-015-f4",
+  "n": "15.4",
+  "kind": "followup",
+  "title": "Q015.4 What grammatical agent is implied by ਗਵਾਸੀ and how does it compare with ਨਿਵਾਰੈ?"
+ },
+ "78": {
+  "id": "gat-015-f5",
+  "n": "15.5",
+  "kind": "followup",
+  "title": "Q015.5 What does the Sohila Rahao contribute to the relation between ਨਿਰਭਉ and ਸੁਖੁ?"
+ },
+ "79": {
+  "id": "gat-016",
+  "n": "16",
+  "kind": "central",
+  "title": "What does the negation of dying in Japji 37 signify when Sidh Gosht 24 affirms dying while living and Japji 33 denies independent power over dying?"
+ },
+ "80": {
+  "id": "gat-016-f1",
+  "n": "16.1",
+  "kind": "followup",
+  "title": "Q016.1 What is the grammatical relation of ਜੀਵਤੁ to ਮਰੈ: concurrent condition, adjectival subject, or other?"
+ },
+ "81": {
+  "id": "gat-016-f2",
+  "n": "16.2",
+  "kind": "followup",
+  "title": "Q016.2 Does the coordinate ਨ ਠਾਗੇ ਜਾਹਿ constrain the scope of ਨਾ ਓਹਿ ਮਰਹਿ?"
+ },
+ "82": {
+  "id": "gat-016-f3",
+  "n": "16.3",
+  "kind": "followup",
+  "title": "Q016.3 How does ਤਾ mark the relationship of ਮਰੈ to ਸੂਝੈ?"
+ },
+ "83": {
+  "id": "gat-016-f4",
+  "n": "16.4",
+  "kind": "followup",
+  "title": "Q016.4 Does ਆਪੁ ਪਛਾਣੈ ਸਰਬ ਜੀਆ change what is being relinquished in ਜੀਵਤੁ ਮਰੈ?"
+ },
+ "84": {
+  "id": "gat-016-f5",
+  "n": "16.5",
+  "kind": "followup",
+  "title": "Q016.5 What evidence would distinguish a mortality reading of Sohila from other readings of ਸਾਹਾ and ਸਦੜੇ?"
+ },
+ "85": {
+  "id": "gat-017",
+  "n": "17",
+  "kind": "central",
+  "title": "How can hunger remain unsatisfied by accumulation while the arising of hunger for Naam accompanies departure of suffering?"
+ },
+ "86": {
+  "id": "gat-017-f1",
+  "n": "17.1",
+  "kind": "followup",
+  "title": "Q017.1 What is the morphological relation of ਭੁਖਿਆ to ਭੁਖ?"
+ },
+ "87": {
+  "id": "gat-017-f2",
+  "n": "17.2",
+  "kind": "followup",
+  "title": "Q017.2 What is the agent and object of ਖਾਇ, and the function of ਉਤੁ ਭੂਖੈ?"
+ },
+ "88": {
+  "id": "gat-017-f3",
+  "n": "17.3",
+  "kind": "followup",
+  "title": "Q017.3 Does ਤ੍ਰਿਪਤਾਸਹਿ imply a cessation of ਪਿਆਸ or a different relation to it?"
+ },
+ "89": {
+  "id": "gat-017-f4",
+  "n": "17.4",
+  "kind": "followup",
+  "title": "Q017.4 Does ਬਿਨੁ ਨਾਵੈ govern both ਟੇਕ ਨ ਟਿਕਈ and ਭੂਖ ਨ ਜਾਈ?"
+ },
+ "90": {
+  "id": "gat-018",
+  "n": "18",
+  "kind": "central",
+  "title": "How does Gurbani affirm the enduring same Creator while calling ਸਾਹਿਬੁ continually new?"
+ },
+ "91": {
+  "id": "gat-018-f1",
+  "n": "18.1",
+  "kind": "followup",
+  "title": "Q018.1 Does ਨੀਤ modify ਨਵਾ alone or frame a wider predication?"
+ },
+ "92": {
+  "id": "gat-018-f2",
+  "n": "18.2",
+  "kind": "followup",
+  "title": "Q018.2 Is ਨਿਹਚਲੁ a predicate of ਤੂੰ or an attributive element of ਕਰਤਾ?"
+ },
+ "93": {
+  "id": "gat-018-f3",
+  "n": "18.3",
+  "kind": "followup",
+  "title": "Q018.3 What relation is established by ਬਿੰਦ ਬਿੰਦ and the multiple Rahao units?"
+ },
+ "94": {
+  "id": "gat-018-f4",
+  "n": "18.4",
+  "kind": "followup",
+  "title": "Q018.4 How does the distinction between enduring identity and ongoing giving relate to ਵਡਾ ਨ ਹੋਵੈ ਘਾਟਿ ਨ ਜਾਇ?"
+ },
+ "95": {
+  "id": "gat-019",
+  "n": "19",
+  "kind": "central",
+  "title": "How can actions be carried as a written account, yet release be requested through leaving the account aside? How does Gurbani distinguish consequence, accounting and forgiveness?"
+ },
+ "96": {
+  "id": "gat-019-f1",
+  "n": "19.1",
+  "kind": "followup",
+  "title": "Q019.1 What is the syntactic relation of ਕਰਣਾ, ਲਿਖਿ and ਲੈ ਜਾਹੁ? Is the written record a metaphor for consequence, inscription, or another relationship?"
+ },
+ "97": {
+  "id": "gat-019-f2",
+  "n": "19.2",
+  "kind": "followup",
+  "title": "Q019.2 Is ਅਲੇਖੈ a case-marked negative of ਲੇਖਾ or another construction? Who is the agent of ਛੋਡਿ, and how does ਛੂਟਹ relate to it?"
+ },
+ "98": {
+  "id": "gat-019-f3",
+  "n": "19.3",
+  "kind": "followup",
+  "title": "Q019.3 Does ਗਣਤ concern calculating, comparison, accumulated accounts or something else? Why does it follow ਵੈਰ ਵਿਰੋਧ?"
+ },
+ "99": {
+  "id": "gat-019-f4",
+  "n": "19.4",
+  "kind": "followup",
+  "title": "Q019.4 What makes the positive account of Ang 16 distinct from the one asked to be left aside at Ang 713?"
+ },
+ "100": {
+  "id": "gat-020",
+  "n": "20",
+  "kind": "central",
+  "title": "How does Gurbani acknowledge diverse teachers and teachings while affirming one Guru and directing the reader toward a particular ਘਰੁ? What criterion does the Sabad itself give?"
+ },
+ "101": {
+  "id": "gat-020-f1",
+  "n": "20.1",
+  "kind": "followup",
+  "title": "Q020.1 Does ਗੁਰੁ ਗੁਰੁ function as a compound, emphatic repetition, or a relationship between two terms?"
+ },
+ "102": {
+  "id": "gat-020-f2",
+  "n": "20.2",
+  "kind": "followup",
+  "title": "Q020.2 Are ਘਰ, ਘਰਿ and ਘਰੁ different case or number forms and do they share a referent?"
+ },
+ "103": {
+  "id": "gat-020-f3",
+  "n": "20.3",
+  "kind": "followup",
+  "title": "Q020.3 Is ਇਕ attached to ਗੁਰ or ਸਿਖ in Japji 6, and what does ਇਕ qualify in ਗੁਰਾ ਇਕ ਦੇਹਿ ਬੁਝਾਈ?"
+ },
+ "104": {
+  "id": "gat-020-f4",
+  "n": "20.4",
+  "kind": "followup",
+  "title": "Q020.4 What exactly is the function of ਧੁਨਿ in ਸੁਰਤਿ ਧੁਨਿ ਚੇਲਾ? How does it relate to the question whose ਚੇਲਾ one is?"
+ },
+ "105": {
+  "id": "gat-020-f5",
+  "n": "20.5",
+  "kind": "followup",
+  "title": "Q020.5 How far does the sun/season analogy extend: to forms, teachings, their origins, or something else?"
+ },
+ "106": {
+  "id": "gat-021",
+  "n": "21",
+  "kind": "central",
+  "title": "How can Gurbani prohibit calling another bad while naming destructive conduct and calling someone foolish? What distinguishes discernment from condemning another?"
+ },
+ "107": {
+  "id": "gat-021-f1",
+  "n": "21.1",
+  "kind": "followup",
+  "title": "Q021.1: Is the agent of ਆਖੀਐ the same across the two constructions, and what is its impersonal/modal force?"
+ },
+ "108": {
+  "id": "gat-021-f2",
+  "n": "21.2",
+  "kind": "followup",
+  "title": "Q021.2: What is the grammatical relation between ਮੰਦਾ and ਕਿਸੈ, and between ਫਿਕਾ and ਮੂਰਖੁ?"
+ },
+ "109": {
+  "id": "gat-021-f3",
+  "n": "21.3",
+  "kind": "followup",
+  "title": "Q021.3: Does the mention of ਮੂਰਖੈ in the very next line qualify the scope of the prohibition?"
+ },
+ "110": {
+  "id": "gat-021-f4",
+  "n": "21.4",
+  "kind": "followup",
+  "title": "Q021.4: What does the question ਕਿਸੁ ਏਹੁ ਲਗਾ ਦੋਖੁ contribute to the unit’s treatment of blame?"
+ },
+ "111": {
+  "id": "gat-021-f5",
+  "n": "21.5",
+  "kind": "followup",
+  "title": "Q021.5: What relationship is established between personal accountability and the prohibition on calling another bad?"
+ },
+ "112": {
+  "id": "gat-022",
+  "n": "22",
+  "kind": "central",
+  "title": "How can Gurbani direct me to earn Har’s gain while describing the sevak as ਨਿਹਕਾਮੀ? Are benefit, intention and entitlement distinguishable in the text?"
+ },
+ "113": {
+  "id": "gat-022-f1",
+  "n": "22.1",
+  "kind": "followup",
+  "title": "Q022.1: What precisely is the object of ਖਾਟਿ and the relation between ਹਰਿ and ਲਾਹਾ?"
+ },
+ "114": {
+  "id": "gat-022-f2",
+  "n": "22.2",
+  "kind": "followup",
+  "title": "Q022.2: Is ਨਿਹਕਾਮੀ a condition of the sevak, a manner of service, or a resultant state in this syntax?"
+ },
+ "115": {
+  "id": "gat-022-f3",
+  "n": "22.3",
+  "kind": "followup",
+  "title": "Q022.3: How does the instruction ਬਿਹਾਝਹੁ relate to the expression ਮਨੁ ਬੇਚੈ?"
+ },
+ "116": {
+  "id": "gat-022-f4",
+  "n": "22.4",
+  "kind": "followup",
+  "title": "Q022.4: What does ਇਹੈ refer to in ਇਹੈ ਸੁਖੁ ਮਾਗੈ, and how does the requested condition constrain ਲਾਹਾ?"
+ },
+ "117": {
+  "id": "gat-022-f5",
+  "n": "22.5",
+  "kind": "followup",
+  "title": "Q022.5: What distinguishes ਕਾਰਜ ਸਵਾਰੇ, ਕਾਰਜ ਰਾਸਿ and ਪਰਾਪਤਿ ਸੁਆਮੀ? Is any temporal sequence explicit?"
+ },
+ "118": {
+  "id": "gat-023",
+  "n": "23",
+  "kind": "central",
+  "title": "When silence fails to produce ਚੁਪ in Japji, why is silence commended in Majh ki Vaar? Are practical restraint and becoming ਸਚਿਆਰਾ different predicates?"
+ },
+ "119": {
+  "id": "gat-023-f1",
+  "n": "23.1",
+  "kind": "followup",
+  "title": "Q023.1: What morphology and semantic range distinguish ਚੁਪੈ from ਚੁਪ?"
+ },
+ "120": {
+  "id": "gat-023-f2",
+  "n": "23.2",
+  "kind": "followup",
+  "title": "Q023.2: Does ਲਿਵ ਤਾਰ qualify the attempted silence or supply a separate concession?"
+ },
+ "121": {
+  "id": "gat-023-f3",
+  "n": "23.3",
+  "kind": "followup",
+  "title": "Q023.3: What kind of loss is indicated by ਹਾਰੀਐ, and who loses?"
+ },
+ "122": {
+  "id": "gat-023-f4",
+  "n": "23.4",
+  "kind": "followup",
+  "title": "Q023.4: How do ਮੰਗੀਅਹਿ and ਪਹਿਰਹਿ constrain the scope of ਚੰਗੀ ਚੁਪ?"
+ },
+ "123": {
+  "id": "gat-023-f5",
+  "n": "23.5",
+  "kind": "followup",
+  "title": "Q023.5: How does ਸਚੈ ਸਬਦਿ ਸਲਾਹਿ stand alongside conditional silence?"
+ },
+ "124": {
+  "id": "gat-024",
+  "n": "24",
+  "kind": "central",
+  "title": "How does the first-person declaration of universal friendship stand alongside a commendation of separation from Manmukh orientation? Does absence of enmity entail every association?"
+ },
+ "125": {
+  "id": "gat-024-f1",
+  "n": "24.1",
+  "kind": "followup",
+  "title": "Q024.1: What is the omitted noun or relation in ਤੁਟੀ?"
+ },
+ "126": {
+  "id": "gat-024-f2",
+  "n": "24.2",
+  "kind": "followup",
+  "title": "Q024.2: Is ਨਾਲੋ comparative, ablative, or both in this construction?"
+ },
+ "127": {
+  "id": "gat-024-f3",
+  "n": "24.3",
+  "kind": "followup",
+  "title": "Q024.3: Does ਹਮ ... ਕੀਨਾ describe the speaker’s orientation, a reciprocal bond, or both?"
+ },
+ "128": {
+  "id": "gat-024-f4",
+  "n": "24.4",
+  "kind": "followup",
+  "title": "Q024.4: What is the scope of ਜਿਨ ਮਾਇਆ ਮੋਹ ਪਿਆਰੁ?"
+ },
+ "129": {
+  "id": "gat-024-f5",
+  "n": "24.5",
+  "kind": "followup",
+  "title": "Q024.5: How does ਨਿਰਵੈਰ in the pauri relate to the first-person denial of enmity on Ang 671?"
+ },
+ "130": {
+  "id": "gat-025",
+  "n": "25",
+  "kind": "central",
+  "title": "Is repeated reading itself transformative, or is its value conditioned by ਸੁਣਿਐ and a different relationship with knowledge?"
+ },
+ "131": {
+  "id": "gat-025-f1",
+  "n": "25.1",
+  "kind": "followup",
+  "title": "Q025.1: What is the syntactic scope of ਸੁਣਿਐ relative to ਪੜਿ ਪੜਿ?"
+ },
+ "132": {
+  "id": "gat-025-f2",
+  "n": "25.2",
+  "kind": "followup",
+  "title": "Q025.2: Is ਮਾਨੁ the same kind of recognition as worldly prestige? Compare the address ਤੇਰੈ ਮਨਿ and ਦਰਿ."
+ },
+ "133": {
+  "id": "gat-025-f3",
+  "n": "25.3",
+  "kind": "followup",
+  "title": "Q025.3: What is ਇਕ ਗਲ in relation to the following salok and pauri, rather than an isolated slogan?"
+ },
+ "134": {
+  "id": "gat-025-f4",
+  "n": "25.4",
+  "kind": "followup",
+  "title": "Q025.4: What does ਤੇਤਾ ਕੜਿਆ measure and how does it relate to repeated writing?"
+ },
+ "135": {
+  "id": "gat-026",
+  "n": "26",
+  "kind": "central",
+  "title": "How can the same gift be received or requested without becoming the occasion for forgetting its giver? What distinguishes provision from ਲਬੋ?"
+ },
+ "136": {
+  "id": "gat-026-f1",
+  "n": "26.1",
+  "kind": "followup",
+  "title": "Q026.1: Does ਵਿਸਰਿਆ express a result of ਦਾਤਿ ਪਿਆਰੀ or a concurrent state?"
+ },
+ "137": {
+  "id": "gat-026-f2",
+  "n": "26.2",
+  "kind": "followup",
+  "title": "Q026.2: What does ਫੇਰਿ establish between receiving and asking what to offer?"
+ },
+ "138": {
+  "id": "gat-026-f3",
+  "n": "26.3",
+  "kind": "followup",
+  "title": "Q026.3: What does ਆਪਿ ਨ ਦੇਹੁ ਤ ਲੇਵਉ ਮੰਗੇ establish about the speaker’s relationship with the addressed One?"
+ },
+ "139": {
+  "id": "gat-026-f4",
+  "n": "26.4",
+  "kind": "followup",
+  "title": "Q026.4: How do ਲਬੋ and the explicitly enumerated needs relate?"
+ },
+ "140": {
+  "id": "gat-026-f5",
+  "n": "26.5",
+  "kind": "followup",
+  "title": "Q026.5: How does ਆਪੇ ਭੁਗਤਾ qualify the giver-recipient distinction?"
+ },
+ "141": {
+  "id": "gat-027",
+  "n": "27",
+  "kind": "central",
+  "title": "What is erased, recognised, relinquished or lost when the same noun ਆਪੁ appears in these different grammatical settings?"
+ },
+ "142": {
+  "id": "gat-027-f1",
+  "n": "27.1",
+  "kind": "followup",
+  "title": "Q027.1: Is ਆਪੁ the object of both ਮੇਟਿ and ਪਛਾਣੈ, and what is the implied subject?"
+ },
+ "143": {
+  "id": "gat-027-f2",
+  "n": "27.2",
+  "kind": "followup",
+  "title": "Q027.2: Does ਸਰਬ ਜੀਆ modify the locus of recognition, its scope, or another grammatical constituent?"
+ },
+ "144": {
+  "id": "gat-027-f3",
+  "n": "27.3",
+  "kind": "followup",
+  "title": "Q027.3: How do the imperatives ਪਛਾਣੁ and the inflected ਪਛਾਣਹਿ relate to ਜਾਣਹਿ?"
+ },
+ "145": {
+  "id": "gat-027-f4",
+  "n": "27.4",
+  "kind": "followup",
+  "title": "Q027.4: Why does the warning against ਆਪਣਾ ਆਪੁ ਗਵਾਵਹੇ precede the instruction ਆਪੁ ਛਡਿ?"
+ },
+ "146": {
+  "id": "gat-028",
+  "n": "28",
+  "kind": "central",
+  "title": "How can lowering oneself be associated with virtue while the same salok shows that lowering oneself can be self-serving or deceptive?"
+ },
+ "147": {
+  "id": "gat-028-f1",
+  "n": "28.1",
+  "kind": "followup",
+  "title": "Q028.1: What does ਨੀਵੀ modify or qualify in ਮਿਠਤੁ ਨੀਵੀ?"
+ },
+ "148": {
+  "id": "gat-028-f2",
+  "n": "28.2",
+  "kind": "followup",
+  "title": "Q028.2: What grammatical function does ਕਉ perform with ਆਪ and ਪਰ?"
+ },
+ "149": {
+  "id": "gat-028-f3",
+  "n": "28.3",
+  "kind": "followup",
+  "title": "Q028.3: Does ਗਉਰਾ carry literal weight and a wider evaluative association within the simile?"
+ },
+ "150": {
+  "id": "gat-028-f4",
+  "n": "28.4",
+  "kind": "followup",
+  "title": "Q028.4: How does ਸੀਸਿ ਨਿਵਾਇਐ relate to the earlier ਨਿਵੈ, and what is the force of ਜਾ?"
+ },
+ "151": {
+  "id": "gat-028-f5",
+  "n": "28.5",
+  "kind": "followup",
+  "title": "Q028.5: What is the syntactic role of ਨੀਚੁ in Japji 18? Is it comparable with ਨਿਮਾਣਾ in Asa?"
+ },
+ "152": {
+  "id": "gat-029",
+  "n": "29",
+  "kind": "central",
+  "title": "How can creation be described as ਸਚੇ while the world is described as ਕੂੜੁ? Is impermanence, false valuation, or another distinction at work?"
+ },
+ "153": {
+  "id": "gat-029-f1",
+  "n": "29.1",
+  "kind": "followup",
+  "title": "Does ਸਚੇ predicate an enduring quality, relational belonging, or both?"
+ },
+ "154": {
+  "id": "gat-029-f2",
+  "n": "29.2",
+  "kind": "followup",
+  "title": "What is the grammatical relation of ਕੂੜਿ to ਕੂੜੈ, and who experiences ਨੇਹੁ?"
+ },
+ "155": {
+  "id": "gat-029-f3",
+  "n": "29.3",
+  "kind": "followup",
+  "title": "What is the scope of ਤੁਧੁ ਬਾਝੁ over the preceding predicates?"
+ },
+ "156": {
+  "id": "gat-029-f4",
+  "n": "29.4",
+  "kind": "followup",
+  "title": "How do ਕਚੁ, ਕੂੜੁ and ਕੂੜੈ overlap or differ?"
+ },
+ "157": {
+  "id": "gat-030",
+  "n": "30",
+  "kind": "central",
+  "title": "How can other tasks be of no avail while working, eating and giving are associated with recognising the path?"
+ },
+ "158": {
+  "id": "gat-030-f1",
+  "n": "30.1",
+  "kind": "followup",
+  "title": "What is the scope of ਅਵਰਿ and ਕਿਤੈ in relation to ਗੋਬਿੰਦ ਮਿਲਣ?"
+ },
+ "159": {
+  "id": "gat-030-f2",
+  "n": "30.2",
+  "kind": "followup",
+  "title": "What is the relationship of ਸਰੰਜਾਮਿ to the stated purpose ਤਰਨ ਕੈ?"
+ },
+ "160": {
+  "id": "gat-030-f3",
+  "n": "30.3",
+  "kind": "followup",
+  "title": "Does ਘਾਲਿ modify ਖਾਇ alone or the sequence as a whole?"
+ },
+ "161": {
+  "id": "gat-030-f4",
+  "n": "30.4",
+  "kind": "followup",
+  "title": "What is the subject and object of ਮਾਇਆ ਸੁਟਿ ਪਾਇਆ, and how does it relate to spending?"
+ },
+ "162": {
+  "id": "gat-030-f5",
+  "n": "30.5",
+  "kind": "followup",
+  "title": "What does ਮਸਕਤਿ contribute to ਘਾਲਿ in Japji?"
+ },
+ "163": {
+  "id": "gat-031",
+  "n": "31",
+  "kind": "central",
+  "title": "What is the relationship between perishable letters, the Naam articulated through them, and the ਅਖਰ distinguished from them?"
+ },
+ "164": {
+  "id": "gat-031-f1",
+  "n": "31.1",
+  "kind": "followup",
+  "title": "What is the grammatical scope of ਅਖਰੀ in Japji and how does it compare to ਅਖਰ ਮਹਿ?"
+ },
+ "165": {
+  "id": "gat-031-f2",
+  "n": "31.2",
+  "kind": "followup",
+  "title": "What does ਏਹਿ pick up, and what is elided after ਤਿਸੁ ਸਿਰਿ ਨਾਹਿ?"
+ },
+ "166": {
+  "id": "gat-031-f3",
+  "n": "31.3",
+  "kind": "followup",
+  "title": "Do ਏ and ਓਇ distinguish two sets of letters, two modes of expression, or sign and referent?"
+ },
+ "167": {
+  "id": "gat-031-f4",
+  "n": "31.4",
+  "kind": "followup",
+  "title": "How do ਲਿਖਿ and ਲਖਿ differ in stanza 6? What does ਤਾਹਿ refer to?"
+ },
+ "168": {
+  "id": "gat-031-f5",
+  "n": "31.5",
+  "kind": "followup",
+  "title": "What does ਏਕ qualify and how does ਹਰਿ relate syntactically to ਅਖਰੁ?"
+ },
+ "169": {
+  "id": "gat-032",
+  "n": "32",
+  "kind": "central",
+  "title": "How can the recipient describe ਨਿੰਦਾ as beneficial while the practice is criticised and the ਨਿੰਦਕ described as sinking?"
+ },
+ "170": {
+  "id": "gat-032-f1",
+  "n": "32.1",
+  "kind": "followup",
+  "title": "What is the force of repeated ਨਿੰਦਉ with ਲੋਗੁ: concession, exhortation, or another mood?"
+ },
+ "171": {
+  "id": "gat-032-f2",
+  "n": "32.2",
+  "kind": "followup",
+  "title": "Does ਰਿਦੈ ਸੁਧ describe the recipient’s condition before or during ਨਿੰਦਾ?"
+ },
+ "172": {
+  "id": "gat-032-f3",
+  "n": "32.3",
+  "kind": "followup",
+  "title": "What exactly is the object and force of ਹੋਰੈ? Compare the final line before fixing its meaning."
+ },
+ "173": {
+  "id": "gat-032-f4",
+  "n": "32.4",
+  "kind": "followup",
+  "title": "Do ਡੂਬਾ and ਉਤਰੇ ਪਾਰਿ express the same kind of consequence in Kabir and Suhi?"
+ },
+ "174": {
+  "id": "gat-032-f5",
+  "n": "32.5",
+  "kind": "followup",
+  "title": "How can purposeful correction be distinguished from ਨਿੰਦਾ without making intention alone an untestable criterion?"
+ },
+ "175": {
+  "id": "gat-033",
+  "n": "33",
+  "kind": "central",
+  "title": "How can personal accountability coexist with liberation alongside others; who crosses, who helps and who is the source of crossing?"
+ },
+ "176": {
+  "id": "gat-033-f1",
+  "n": "33.1",
+  "kind": "followup",
+  "title": "What is the grammatical number and implicit referent of ਕੇਤੀ? What is the complement of ਨਾਲਿ?"
+ },
+ "177": {
+  "id": "gat-033-f2",
+  "n": "33.2",
+  "kind": "followup",
+  "title": "Does ਗੁਰੁ function as agent of ਤਾਰੇ, or does ਗੁਰੁ ਸਿਖ constitute another construction?"
+ },
+ "178": {
+  "id": "gat-033-f3",
+  "n": "33.3",
+  "kind": "followup",
+  "title": "How do ਪਰਵਾਰੈ and ਕੁਲ differ in scope, and what kind of support does ਸਾਧਾਰੁ express?"
+ },
+ "179": {
+  "id": "gat-033-f4",
+  "n": "33.4",
+  "kind": "followup",
+  "title": "What does the text require of recipients of shared liberation; is it explicit anywhere in the selected passages?"
+ },
+ "180": {
+  "id": "gat-034",
+  "n": "34",
+  "kind": "central",
+  "title": "In what respect are ਪਾਪ and ਪੁੰਨ equal when Japji retains evaluation of conduct, and does the contrast concern actions, moral classification or a shared limitation?"
+ },
+ "181": {
+  "id": "gat-034-f1",
+  "n": "34.1",
+  "kind": "followup",
+  "title": "In what respect does ਏਕ ਸਮਾਨ establish equality, and does the Rahao supply the missing criterion?"
+ },
+ "182": {
+  "id": "gat-034-f2",
+  "n": "34.2",
+  "kind": "followup",
+  "title": "Does ਚਾਰ ਅਚਾਰ distinguish approved and disapproved conduct, customs, or something else?"
+ },
+ "183": {
+  "id": "gat-034-f3",
+  "n": "34.3",
+  "kind": "followup",
+  "title": "What does ਗੁਨ ਆਨ refer to; how does it relate to ਪਾਪ ਪੁੰਨ and ਨਿਜ ਘਰਿ?"
+ },
+ "184": {
+  "id": "gat-034-f4",
+  "n": "34.4",
+  "kind": "followup",
+  "title": "What is the grammatical scope of ਹਉ ਵਿਚਿ over ਪਾਪ ਪੁੰਨ ਵੀਚਾਰੁ?"
+ },
+ "185": {
+  "id": "gat-034-f5",
+  "n": "34.5",
+  "kind": "followup",
+  "title": "How does ਤਤੈ ਸਾਰ in Anand relate to the criterion of knowing or recognising rather than classifying?"
+ },
+ "186": {
+  "id": "gat-035",
+  "n": "35",
+  "kind": "central",
+  "title": "How does a specified time of practice relate to remembrance throughout ordinary activity? Is the time a condition, beginning, or description of a quality of attention?"
+ },
+ "187": {
+  "id": "gat-035-f1",
+  "n": "35.1",
+  "kind": "followup",
+  "title": "Does ਅੰਮ੍ਰਿਤ ਵੇਲਾ function as a temporal adverbial, a nominal description, or a compact predication with the remainder of the line?"
+ },
+ "188": {
+  "id": "gat-035-f2",
+  "n": "35.2",
+  "kind": "followup",
+  "title": "Does ਫਿਰਿ mark sequence alone or a change of practice?"
+ },
+ "189": {
+  "id": "gat-035-f3",
+  "n": "35.3",
+  "kind": "followup",
+  "title": "What is the scope of ਸਾਸਿ ਗਿਰਾਸਿ, and how does it relate to ਧਿਆਏ?"
+ },
+ "190": {
+  "id": "gat-035-f4",
+  "n": "35.4",
+  "kind": "followup",
+  "title": "What distinguishes ਜਪੁ ਜਾਪੈ, ਗੁਰਬਾਣੀ ਗਾਵੈ, and ਨਾਮੁ ਧਿਆਵੈ in the salok?"
+ },
+ "191": {
+  "id": "gat-035-f5",
+  "n": "35.5",
+  "kind": "followup",
+  "title": "What does ਅਗੋ ਦੇ establish in relation to ਸਤ ਭਾਉ and ਪਿਛੋ ਦੇ?"
+ },
+ "192": {
+  "id": "gat-036",
+  "n": "36",
+  "kind": "central",
+  "title": "How can the Guru-disciple distinction remain while a chiasmic expression places Guru and Sikh in an apparent identity relation?"
+ },
+ "193": {
+  "id": "gat-036-f1",
+  "n": "36.1",
+  "kind": "followup",
+  "title": "Is ਗੁਰੂ ਸਿਖੁ / ਸਿਖੁ ਗੁਰੂ a pair of nominal clauses, elliptical possessive constructions, or a chiasm with shared predicate?"
+ },
+ "194": {
+  "id": "gat-036-f2",
+  "n": "36.2",
+  "kind": "followup",
+  "title": "Does ਏਕੋ qualify ਉਪਦੇਸੁ, ਗੁਰ, or the wider assertion?"
+ },
+ "195": {
+  "id": "gat-036-f3",
+  "n": "36.3",
+  "kind": "followup",
+  "title": "Who is the grammatical agent of ਚਲਾਏ and ਦੇਵੈ?"
+ },
+ "196": {
+  "id": "gat-036-f4",
+  "n": "36.4",
+  "kind": "followup",
+  "title": "How does ਸੁਰਤਿ ਧੁਨਿ relate syntactically to ਚੇਲਾ?"
+ },
+ "197": {
+  "id": "gat-036-f5",
+  "n": "36.5",
+  "kind": "followup",
+  "title": "Does ਜਪਾਵੈ imply teaching, enabling, or another kind of causative participation?"
+ },
+ "198": {
+  "id": "gat-037",
+  "n": "37",
+  "kind": "central",
+  "title": "What is differentiated in pauri 2 and denied in pauri 33: condition, status, independent rank or something else?"
+ },
+ "199": {
+  "id": "gat-037-f1",
+  "n": "37.1",
+  "kind": "followup",
+  "title": "Is ਹੁਕਮੀ ਉਤਮੁ ਨੀਚੁ elliptical for a clause with ਹੋਵਨਿ, or does it qualify the preceding ਜੀਅ or the following experience?"
+ },
+ "200": {
+  "id": "gat-037-f2",
+  "n": "37.2",
+  "kind": "followup",
+  "title": "What exactly does ਨ ਕੋਇ negate: a category, an independently grounded status, or a comparative claim?"
+ },
+ "201": {
+  "id": "gat-037-f3",
+  "n": "37.3",
+  "kind": "followup",
+  "title": "How do ਘਟਿ ਵਧਿ and ਉਤਮੁ ਨੀਚੁ compare without assuming they refer to identical classifications?"
+ },
+ "202": {
+  "id": "gat-037-f4",
+  "n": "37.4",
+  "kind": "followup",
+  "title": "How does the explicit anti-caste Rahao constrain applications of P2 without forcing ਜਾਤਿ into its grammar?"
+ },
+ "203": {
+  "id": "gat-038",
+  "n": "38",
+  "kind": "central",
+  "title": "If the addressed One already knows what is unspoken, what does supplication accomplish and for whom?"
+ },
+ "204": {
+  "id": "gat-038-f1",
+  "n": "38.1",
+  "kind": "followup",
+  "title": "Who is the subject of ਸੁਣਿ and ਧਰੇ, and what is the scope of ਜਿਤੁ?"
+ },
+ "205": {
+  "id": "gat-038-f2",
+  "n": "38.2",
+  "kind": "followup",
+  "title": "What does ਕਿਆ ਕਹਤਾ question: speech, disclosure, persuasion or pretence?"
+ },
+ "206": {
+  "id": "gat-038-f3",
+  "n": "38.3",
+  "kind": "followup",
+  "title": "Does ਅਨਬੋਲੇ ਕਉ refer to unspoken content, the person not speaking, or a broader relation?"
+ },
+ "207": {
+  "id": "gat-038-f4",
+  "n": "38.4",
+  "kind": "followup",
+  "title": "What is the difference between the two addressees of ਬੇਨੰਤੀ and the final ਮਾਗੈ in Sohila?"
+ },
+ "208": {
+  "id": "gat-038-f5",
+  "n": "38.5",
+  "kind": "followup",
+  "title": "Does ਕਿਸੁ ਆਗੈ deny an alternative recipient or question supplication itself?"
+ },
+ "209": {
+  "id": "gat-039",
+  "n": "39",
+  "kind": "central",
+  "title": "What is overcome when the mind is both agent and object, and why does Kabir question and require ਮਨ ਮਾਰਣ within one Sabad?"
+ },
+ "210": {
+  "id": "gat-039-f1",
+  "n": "39.1",
+  "kind": "followup",
+  "title": "What is the exact case/function of ਮਨਹਿ in both lines of verse 1?"
+ },
+ "211": {
+  "id": "gat-039-f2",
+  "n": "39.2",
+  "kind": "followup",
+  "title": "Who is the implicit agent of ਤਾਰੈ and what is the referent of ਕਿਸੁ?"
+ },
+ "212": {
+  "id": "gat-039-f3",
+  "n": "39.3",
+  "kind": "followup",
+  "title": "How does the explicit subject ਮਨੁ relate to the marked object ਮਨ ਹੀ ਕਉ in ਮਾਰਸੀ?"
+ },
+ "213": {
+  "id": "gat-039-f4",
+  "n": "39.4",
+  "kind": "followup",
+  "title": "Is ਜੀਤੈ in ਮਨਿ ਜੀਤੈ a locative construction or another syntactic construction?"
+ },
+ "214": {
+  "id": "gat-040",
+  "n": "40",
+  "kind": "central",
+  "title": "How does Japji’s tongue-and-repetition imagery relate to ਅਜਪਾ ਜਾਪੁ, especially where Gurbani explicitly retains ਜਪੈ ਮੁਖਿ ਨਾਮ?"
+ },
+ "215": {
+  "id": "gat-040-f1",
+  "n": "40.1",
+  "kind": "followup",
+  "title": "Is ਅਜਪਾ a modifier of ਜਾਪੁ, an independent term, or part of a conventional expression?"
+ },
+ "216": {
+  "id": "gat-040-f2",
+  "n": "40.2",
+  "kind": "followup",
+  "title": "What is the scope of ਮੁਖਿ: literal location of articulation, idiomatic expression, or something else?"
+ },
+ "217": {
+  "id": "gat-040-f3",
+  "n": "40.3",
+  "kind": "followup",
+  "title": "Does ਇਕੀਸ express unity of orientation or another relationship, and what does ਏਤੁ ਰਾਹਿ refer back to?"
+ },
+ "218": {
+  "id": "gat-040-f4",
+  "n": "40.4",
+  "kind": "followup",
+  "title": "What is the subject of ਨ ਵੀਸਰੈ and how does it relate to ਸਮਾਇ?"
+ },
+ "219": {
+  "id": "gat-040-f5",
+  "n": "40.5",
+  "kind": "followup",
+  "title": "Does ਸਿਮਰਿ ਸਿਮਰਿ describe repeated acts or sustained remembrance in this pauri?"
+ },
+ "220": {
+  "id": "gat-041",
+  "n": "41",
+  "kind": "central",
+  "title": "How does broad cosmic singing coexist with the qualified declaration about those who please the addressed One? Is singing in the same respect in both clauses?"
+ },
+ "221": {
+  "id": "gat-041-f1",
+  "n": "41.1",
+  "kind": "followup",
+  "title": "What is the scope of ਸੇਈ and who is the subject of ਭਾਵਨਿ?"
+ },
+ "222": {
+  "id": "gat-041-f2",
+  "n": "41.2",
+  "kind": "followup",
+  "title": "How do ਗਾਵਹਿ, ਗਾਵਨਿ and ਗਾਵੈ differ syntactically, and does the textual parallel constrain that distinction?"
+ },
+ "223": {
+  "id": "gat-041-f3",
+  "n": "41.3",
+  "kind": "followup",
+  "title": "What is the semantic relation between ਸਰਬ ਸਮਾਲੇ and the catalogue: cosmic participation, metaphor, or another relationship?"
+ },
+ "224": {
+  "id": "gat-042",
+  "n": "42",
+  "kind": "central",
+  "title": "What distinguishes the mourning recognised in Alahnia from the mourning discouraged in Sadd, and what does Sohila offer the gathered companions?"
+ },
+ "225": {
+  "id": "gat-042-f1",
+  "n": "42.1",
+  "kind": "followup",
+  "title": "What does ਭੈ qualify, and does it describe condition, manner or motive?"
+ },
+ "226": {
+  "id": "gat-042-f2",
+  "n": "42.2",
+  "kind": "followup",
+  "title": "Does ਮਤ carry prohibitive force restricted by ਮੈ ਪਿਛੈ, and what does ਸੋ refer to?"
+ },
+ "227": {
+  "id": "gat-042-f3",
+  "n": "42.3",
+  "kind": "followup",
+  "title": "What is the relation of ਰੋਵਹਿ to ਸਚੁ ਸਮਾਲੇ; is the latter simultaneous, explanatory or conditional?"
+ },
+ "228": {
+  "id": "gat-042-f4",
+  "n": "42.4",
+  "kind": "followup",
+  "title": "How does the summons imagery in Alahnia and Sohila reshape the address to companions?"
+ },
+ "229": {
+  "id": "gat-043",
+  "n": "43",
+  "kind": "central",
+  "title": "How can Har be unavailable for a price while the Rahao describes selling the head at a high price? What is exchanged, and does the metaphor imply entitlement?"
+ },
+ "230": {
+  "id": "gat-043-f1",
+  "n": "43.1",
+  "kind": "followup",
+  "title": "What is the unexpressed object of ਲੀਓ? Is ਮੁਲਿ ਮਹਘਾ related to the sale, the acquisition, or both?"
+ },
+ "231": {
+  "id": "gat-043-f2",
+  "n": "43.2",
+  "kind": "followup",
+  "title": "What is the force of ਸਿਰੁ ਸਉਪੀਐ, and what relation does ਵਿਚਹੁ ਆਪੁ ਜਾਇ have to it?"
+ },
+ "232": {
+  "id": "gat-043-f3",
+  "n": "43.3",
+  "kind": "followup",
+  "title": "Does ਰਾਸਿ refer to the capital, the commodity, or a broader resource? What changes in ਮਨੁ ਹੋਆ?"
+ },
+ "233": {
+  "id": "gat-043-f4",
+  "n": "43.4",
+  "kind": "followup",
+  "title": "How do the forms ਅਮੁਲ, ਅਮੁਲੁ, ਅਮੁਲਾ and ਅਮੁਲਕੁ function in their respective clauses?"
+ },
+ "234": {
+  "id": "gat-044",
+  "n": "44",
+  "kind": "central",
+  "title": "How does the image of ripening in ਸਹਜਿ and Japji’s ਧੀਰਜੁ relate to the claim of rescue within a moment? Are different processes and timescales being described?"
+ },
+ "235": {
+  "id": "gat-044-f1",
+  "n": "44.1",
+  "kind": "followup",
+  "title": "Does ਸਹਜਿ describe manner, stability, gradualness, or overlapping aspects in the ripening and lamp imagery?"
+ },
+ "236": {
+  "id": "gat-044-f2",
+  "n": "44.2",
+  "kind": "followup",
+  "title": "What does ਸੋ refer to in ਸਹਜਿ ਪਕੈ ਸੋ ਮੀਠਾ?"
+ },
+ "237": {
+  "id": "gat-044-f3",
+  "n": "44.3",
+  "kind": "followup",
+  "title": "What is the precise grammatical agency and object of ਉਧਾਰੀ? Does ਖਿਨ ਮਾਹਿ qualify the act or its result?"
+ },
+ "238": {
+  "id": "gat-044-f4",
+  "n": "44.4",
+  "kind": "followup",
+  "title": "What is the relation between the temporal expressions ਏਕ ਘੜੀ and ਖਟੁ ਮਾਸਾ?"
+ },
+ "239": {
+  "id": "gat-044-f5",
+  "n": "44.5",
+  "kind": "followup",
+  "title": "Does ਧੀਰਜੁ establish a temporal duration or a quality in the crafting metaphor?"
+ },
+ "240": {
+  "id": "gat-045",
+  "n": "45",
+  "kind": "central",
+  "title": "Why is liberation affirmed as an outcome while the speaker explicitly declines to desire it?"
+ },
+ "241": {
+  "id": "gat-045-f1",
+  "n": "45.1",
+  "kind": "followup",
+  "title": "Does ਮੁਕਤਿ in Devgandhari refer to the same dimension as ਮੋਖੁ ਦੁਆਰੁ and ਮੁਕਤੁ ਭਏ?"
+ },
+ "242": {
+  "id": "gat-045-f2",
+  "n": "45.2",
+  "kind": "followup",
+  "title": "What is the grammatical scope of ਨ and the force of ਹੀ in ਠਾਕੁਰ ਹੀ ਦਰਸਾਰੇ?"
+ },
+ "243": {
+  "id": "gat-045-f3",
+  "n": "45.3",
+  "kind": "followup",
+  "title": "Does ਮਨਿ ਪ੍ਰੀਤਿ describe an existing condition or an implicit aspiration?"
+ },
+ "244": {
+  "id": "gat-045-f4",
+  "n": "45.4",
+  "kind": "followup",
+  "title": "How do ਜਮ ਕੀ ਫਾਸੀ, ਭਉ and ਰੂਪਿ ਸਮਾਸੀ delimit liberation in So Purakh?"
+ },
+ "245": {
+  "id": "gat-046",
+  "n": "46",
+  "kind": "central",
+  "title": "How can everyone be within error while no one is mistaken in the standpoint of one who recognises ਸਗਲੋ ਬ੍ਰਹਮੁ?"
+ },
+ "246": {
+  "id": "gat-046-f1",
+  "n": "46.1",
+  "kind": "followup",
+  "title": "Does ਤਿਸ ਕੈ ਭਾਣੈ indicate judgement, standpoint or another relation, and is its referent the person in the first ਜਿਨਿ clause?"
+ },
+ "247": {
+  "id": "gat-046-f2",
+  "n": "46.2",
+  "kind": "followup",
+  "title": "Do ਭੁਲਣ and ਭੂਲਾ refer to the same kind of error?"
+ }
+}

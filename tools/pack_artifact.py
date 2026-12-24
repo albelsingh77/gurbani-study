@@ -3,10 +3,11 @@
 
     python3 tools/pack_artifact.py OUTDIR
 
-The site itself is one file per page (q/<slug>/<n>.html). The packed copy is one file per
-question family: q/<top question>.html holds every page of that question and of its
-follow-ups, each page in a <template>. The address after # says which page is shown
-(#<slug>-p<n>). Nothing in the pages' text changes; only the links between pages do.
+The site itself is one file per page (q/<slug>/<n>.html, c/<id>/<n>.html). The packed copy is
+one file per question family and one per composition: q/<top question>.html holds every page
+of that question and of its follow-ups, c/<id>.html every page of that composition study, each
+page in a <template>. The address after # says which page is shown (#<slug>-p<n>). Nothing in
+the pages' text changes; only the links between pages do.
 assets/site.js writes the packed form of its links when the body carries data-pack="1".
 OUTDIR is written afresh and should sit outside this folder.
 """
@@ -24,7 +25,7 @@ LOADER = """<script>
 (function(){
   var B=document.body, pick=function(){var h=decodeURIComponent(location.hash.slice(1));return /-p\\d+$/.test(h)?document.getElementById(h):null};
   var t=pick()||document.querySelector('template'), m=/^(.+)-p(\\d+)$/.exec(t.id);
-  B.dataset.q=m[1]; B.dataset.p=m[2]; document.title=t.dataset.title;
+  B.dataset.KIND=m[1]; B.dataset.p=m[2]; document.title=t.dataset.title;
   B.insertBefore(t.content.cloneNode(true), B.firstChild);
   try{history.scrollRestoration='manual'}catch(e){}
   scrollTo(0,0);
@@ -60,6 +61,7 @@ def main():
     if dest.exists():
         shutil.rmtree(dest)
     (dest / "q").mkdir(parents=True)
+    (dest / "c").mkdir()
     shutil.copytree(ROOT / "assets", dest / "assets")
 
     qs = questions()
@@ -104,8 +106,58 @@ def main():
                '<script src="../assets/lib.js" charset="utf-8"></script>\n'
                '<script src="../assets/lib-studies.js" charset="utf-8"></script>\n'
                '<script src="../assets/site.js" charset="utf-8"></script>\n</body>\n</html>\n'
-               % (head, "".join(parts), LOADER))
+               % (head, "".join(parts), LOADER.replace("KIND", "q")))
         (dest / "q" / (top["id"] + ".html")).write_text(out, encoding="utf-8")
+
+    # composition studies: one file each
+    comps = sorted(d.name for d in (ROOT / "c").iterdir() if d.is_dir()) if (ROOT / "c").is_dir() else []
+    cpages = 0
+
+    def to_question(m):
+        slug, n = m.group(1), m.group(2)
+        if slug not in fam:
+            raise SystemExit("A composition page links to a question that is not on the site: " + slug)
+        return 'href="../q/%s.html#%s-p%s"' % (fam[slug], slug, n)
+
+    for cid in comps:
+        count = len(list((ROOT / "c" / cid).glob("*.html")))
+
+        def to_comp(m):
+            other, n = m.group(1), m.group(2)
+            if other not in comps:
+                raise SystemExit("A composition page links to a composition that is not on the site: " + other)
+            return 'href="%s#%s-p%s"' % ("" if other == cid else other + ".html", other, n)
+
+        head, parts = None, []
+        for n in range(1, count + 1):
+            doc = (ROOT / "c" / cid / ("%d.html" % n)).read_text(encoding="utf-8")
+            m = re.search(r"<body[^>]*>(.*?)<script src=\"\.\./\.\./assets/lib\.js\"", doc, re.S)
+            if not m:
+                raise SystemExit("Unexpected page shape: c/%s/%d.html" % (cid, n))
+            body = m.group(1)
+            if "<template" in body or "<script" in body:
+                raise SystemExit("A page holds a script or template of its own: c/%s/%d.html" % (cid, n))
+            body = body.replace('href="../../index.html"', 'href="../index.html"')
+            body = re.sub(r'href="\.\./\.\./q/([a-z0-9-]+)/(\d+)\.html"', to_question, body)
+            body = re.sub(r'href="\.\./\.\./c/([a-z0-9-]+)/(\d+)\.html"', to_comp, body)
+            body = re.sub(r'href="(\d+)\.html"', lambda k: 'href="#%s-p%s"' % (cid, k.group(1)), body)
+            if "../../" in body:
+                raise SystemExit("A page reaches outside its folder in a way the packer does not know: c/%s/%d.html" % (cid, n))
+            title = re.search(r"<title>(.*?)</title>", doc, re.S).group(1)
+            parts.append('<template id="%s-p%d" data-title="%s">%s</template>\n'
+                         % (cid, n, title.replace('"', "&quot;"), body))
+            if head is None:
+                head = re.search(r"<head>.*?</head>", doc, re.S).group(0)
+                name = title.split(", page ")[0]
+            cpages += 1
+        head = re.sub(r"<title>.*?</title>", lambda _: "<title>%s</title>" % name, head, flags=re.S)
+        head = head.replace("../../assets/", "../assets/")
+        out = ('<!doctype html>\n<html lang="en">\n%s\n<body data-root="../" data-pack="1">\n%s%s'
+               '<script src="../assets/lib.js" charset="utf-8"></script>\n'
+               '<script src="../assets/lib-compositions.js" charset="utf-8"></script>\n'
+               '<script src="../assets/site.js" charset="utf-8"></script>\n</body>\n</html>\n'
+               % (head, "".join(parts), LOADER.replace("KIND", "c")))
+        (dest / "c" / (cid + ".html")).write_text(out, encoding="utf-8")
 
     home = (ROOT / "index.html").read_text(encoding="utf-8")
     if home.count("<body>") != 1:
@@ -116,8 +168,10 @@ def main():
     (dest / "index.html").write_text(home, encoding="utf-8")
 
     files = [p for p in dest.rglob("*") if p.is_file()]
-    print("%d pages of %d studies packed into %d files (%d question files) in %s"
-          % (pages, len(qs), len(files), len(list((dest / "q").glob("*.html"))), dest))
+    print("%d pages of %d question studies and %d pages of %d composition studies packed into %d files "
+          "(%d question files, %d composition files) in %s"
+          % (pages, len(qs), cpages, len(comps), len(files), len(list((dest / "q").glob("*.html"))),
+             len(list((dest / "c").glob("*.html"))), dest))
     print("Largest file: %d KB" % (max(p.stat().st_size for p in files) // 1024))
 
 
