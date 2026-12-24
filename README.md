@@ -13,7 +13,7 @@ Live site: https://albelsingh77.github.io/gurbani-study/
 - `q/<id>/1.html … n.html`: the pages of one question, as full HTML documents.
 - `assets/lib-studies.js`: written by the builder. Adds the studies from the database to the same index.
 - `tools/build_studies.py`: the builder. Reads the question-studies database and writes the pages. It also writes `studies/maps/queue.json`, which says where each question of the list lives on the site.
-- `c/<id>/1.html … n.html`: the pages of one composition study. `assets/lib-compositions.js`: their index. Both are written by `tools/build_compositions.py` (see "Adding composition studies").
+- `c/<id>/1.html … n.html`: the pages of one composition study. `assets/lib-compositions.js`: their index, one composition to a line. `assets/lib-clinks.js`: the few links from composition studies to question pages, which is all a question page reads. All are written by `tools/build_compositions.py` (see "Adding composition studies").
 - `studies/<slug>.json`: the page plan for one study. `studies/<slug>.<name>.html`: a Deeper study panel for it.
 - `tools/visuals.py`: the moving figures a plan can ask for (see "Pictures and movement" below). `tools/pictograms.py`: the small line drawings used by the example cards. `tools/housestyle.py`: the rules for shown text (no long dashes, no working file names).
 
@@ -52,7 +52,7 @@ python3 tools/build_studies.py "/path/to/database.sqlite" --outline
 
 ## Adding composition studies
 
-The "Akhar Composition Veechaar" snapshot holds the studies of whole compositions. Only the studies saved in the reader itself (source "Reader") are built; the older draft collections in the same file are left alone.
+The "Akhar Composition Veechaar" snapshot holds the studies of whole compositions. For each composition the study the snapshot shows first is built, when it is a study in words alone: one saved in the reader ("Reader"), a short study ("Akhar study") or a note ("Veechaar"). A composition whose first study is an illustrated one ("GMSP") is left out and counted in the summary: those studies cite other translations and a teeka, and their pictures are not in the snapshot.
 
 ```bash
 python3 tools/build_compositions.py "/path/to/Akhar_Composition_Veechaar_….sqlite" --text "/path/to/reference.sqlite"
@@ -66,7 +66,10 @@ python3 tools/build_compositions.py "/path/to/Akhar_Composition_Veechaar_….sql
 - "Q122" is a question's place in the queue. It becomes a link to that question's pages under the number this site gives it (Follow-up 23.4), and that question's first and last pages link back. "(reader r16716)" becomes a link to that composition's pages in the same way. Run `build_studies.py` first so the map is current.
 - Sentences that name the working reader or its catalogue are left out whole and counted in the summary; `--trim-report FILE` lists them (keep that file outside this folder). A closing "Study status" section is not a page: what is left of it stands on the last page.
 - Glossary sections become word cards, from either form the studies use ("ਚੇਤਾ and ਚੇਤਿ · …" or a word in bold followed by its note).
-- Two things are added, and each says so on the page. Above each page the whole composition can be opened, with that page's lines marked. A study of many parts (Jap) gets a contents list on the page before its first part, grouped by the Ang each part begins on; such a study carries the fold on page 1 and the contents page only.
+- A short study gives the whole composition first and then a title and a paragraph for each part ("Rahao and voice", "Verse 1", "Living glossary", "While scribing"). Each part is a page. The study's copy of the text is compared with the snapshot's, line for line, and not shown twice: the fold holds the composition. Where a title names its lines ("Rahao", "Second Rahao", "Verse 2", "3 · ...", "Stanza ੪", "Salok 1", "Second salok", "Pauri 14"), those lines are set at the head of the page from the snapshot's text, found by the composition's own Rahao and verse marks. A title that names no lines plainly ("Closing pivot", "Living words and scribing") gets none. A part that is one paragraph keeps it on the page even when it ends on a question.
+- A line naming how a study was drafted, or its working source, is left out with the other working sentences. A study's own title above its sections ("Writing as the shaping of attention") goes to the head of every page after the bani's name.
+- On the home page the compositions are gathered under the part of SGGS they stand in, in the snapshot's own names for the parts. A part with many compositions writes its rows when it is opened. The box above the list finds a composition by an Ang it stands on, by words of its opening line, or by a word of a page title.
+- Two things are added, and each says so on the page (three for a short study: the lines at the head of a page are the third). Above each page the whole composition can be opened, with that page's lines marked. A study of many parts (Jap) gets a contents list on the page before its first part, grouped by the Ang each part begins on; such a study carries the fold on page 1 and the contents page only.
 - The same house rules apply: "SGGS Ang x", no website or tool named, no long dashes.
 
 ## A packed copy
@@ -108,7 +111,8 @@ All text in these figures passes the same Gurmukhi check as the Deeper study pan
 - A study is shown as a provisional reading with its revision number until it is agreed as resolved in the database.
 - Summary tables that give the answer away belong on the last page, not the first.
 - Pages run in order: the tension first, the resolution last. Each page except the last ends with a pause prompt.
-- Composition studies keep their own order and their own closing questions; nothing is written into them. What the site adds (the fold holding the whole composition, a contents list) is said on the page to be an addition.
+- Composition studies keep their own order and their own closing questions; nothing is written into them. What the site adds (the fold holding the whole composition, a contents list, the lines set at the head of a short study's page) is said on the page to be an addition.
+- No study that rests on a translation or teeka from elsewhere is built: the illustrated studies in the snapshot are left out for that reason.
 - No personal salutations, so the pages can be shared.
 - No long dashes anywhere on the site, in the studies' text or in anything written for it.
 - No page takes a translation or commentary from any website. The Deeper study panels hold only what can be seen in the Gurbani text itself: where a word comes, how often, in what form, and what stands beside it. They report no teeka's reading (the readings from Prof. Sahib Singh's teeka that Questions 1 to 8 once carried were taken out on 23 Dec 2026). The general note "check against a teeka" stays.

@@ -4,8 +4,10 @@
     python3 tools/build_compositions.py SNAPSHOT.sqlite [--only ID ...] [--text REFERENCE.sqlite]
 
 SNAPSHOT is an "Akhar Composition Veechaar" database. It is opened read-only, never changed and never
-copied into this folder. Only the studies saved in the reader itself (source "Reader") are built; the
-older draft collections in the same file are left alone.
+copied into this folder. For each composition the study the snapshot shows first is built, when it is a
+study in words alone: one saved in the reader ("Reader"), a short study ("Akhar study") or a note
+("Veechaar"). A composition whose first study is an illustrated one ("GMSP") is left out and counted:
+those rest on other translations and on pictures the snapshot does not hold.
 
 A study becomes an inquiry path under c/<composition id>/, one page per section of the study, in the
 study's own order and its own words:
@@ -23,11 +25,19 @@ study's own order and its own words:
     (--trim-report FILE lists them; keep that file out of this folder);
   * a closing "Study status" section is not a page: what is left of it stands on the last page.
 
+A short study gives the whole composition first and then a title and a paragraph for each part. Each
+part is a page. Its copy of the text is checked against the snapshot's and not shown twice: the fold
+holds the composition. Where a title names its lines ("Rahao", "Verse 2", "3 · ...", "Salok 1",
+"Pauri 14"), those lines are set at the head of the page from the snapshot's text, by the composition's
+own Rahao and verse marks. A status line naming how a study was drafted is left out.
+
 Two things are added to a study, and said to be added: above each page the whole composition can be
 opened, with the lines that page reads marked; and a study of many parts (Jap) gets a contents list on
 the page before its first part, with the whole composition folded on that page and on page 1 only.
+The lines set at the head of a short study's pages are the third addition.
 
-Writes c/<id>/<n>.html and assets/lib-compositions.js. --only builds the named compositions and leaves
+Writes c/<id>/<n>.html, assets/lib-compositions.js and assets/lib-clinks.js (the few links from
+composition studies to question pages, which is all a question page needs). --only builds the named compositions and leaves
 the others out of the index.
 """
 import argparse
@@ -53,7 +63,17 @@ BOLD_TERM_RE = re.compile(r"\*\*(?P<g>[^*]+)\*\*\s*(?:[\u2012-\u2015-]\s*)?(?P<e
 ANG_TAIL_RE = re.compile(r"\s+·\s+Ang (\d+(?:\s*[\u2013-]\s*\d+)?)\s*$")
 ANG_PIECE_RE = re.compile(r"Ang (\d+(?:\s*[\u2013-]\s*\d+)?)\.?")
 # words that point at the working reader rather than at the Bani; a sentence holding one is left out
-WORK_RE = re.compile(r"\bReader heading\b|\breader[\u2019']s page\b|\breader source\b|\bcatalogue[\u2019']s\b|\bas catalogued\b", re.I)
+WORK_RE = re.compile(r"\bReader heading\b|\breader[\u2019']s page\b|\breader source\b|\bcatalogue[\u2019']s\b|\bas catalogued\b"
+                     r"|\bcatalogue heading\b|\bpinned\b|\bAI-authored\b|\bhuman review\b|\bThe queue\b", re.I)
+AT_ROW_RE = re.compile(r"\s+at row \d{3,}")                              # a place in the working reader, inside a sentence that stays
+ROWS_RE = re.compile(r",?\s+rows (\d{3,})\s*[\u2013-]\s*(\d{3,})")          # the same in a title; it also says which lines are meant
+SOURCES = ("Reader", "Akhar study", "Veechaar")                          # studies in words alone
+SRC_LINE_RE = re.compile(r"Ang \d+\s+(.*)")
+ANG_NOTE_RE = re.compile(r"\s*\(ਅੰਗ [੦-੯\u2013-]+\)\s*$")
+MARK_RE = re.compile(r"॥\s*([੦-੯]+)\s*॥")
+SOURCE_H = re.compile(r"complete source", re.I)
+ORDINALS = {"first": 0, "second": 1, "third": 2, "fourth": 3, "opening": 0, "final": -1}
+DEFAULT_STATUS = "Provisional reading: still open to correction"
 READER_ID_RE = re.compile(r"\s*\(reader (r\d+)\)")
 SENT_RE = re.compile(r"(?<=[.?!])\s+(?=[A-Z\u0A00-\u0A7F\u201c\"(])")
 FONTS = ("https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400..700;1,7..72,400..600"
@@ -66,6 +86,9 @@ CONTENTS_FROM = 20    # a study with more pages than this, and parts that name t
 
 warnings = []
 cut = []              # (composition, section, sentence left out)
+left_out = []         # compositions whose first study is an illustrated one
+ALL_HEADS = set()     # every heading in the snapshot, without dandas or spaces
+text_notes = []       # (composition, what differs between the study's copy of the text and the snapshot's)
 
 
 def warn(msg):
@@ -111,12 +134,13 @@ def load(db, only):
     c = connect(db)
     comps = []
     rows = c.execute("select s.*, c.section, c.ang_start, c.ang_end, c.heading, c.opening, c.reader_page, c.lines_sha256 "
-                     "from studies s join compositions c using(composition_id) where s.source='Reader' "
-                     "order by c.reader_page, s.revision").fetchall()
-    latest = {}
-    for r in rows:      # the newest revision of each composition
-        latest[r["composition_id"]] = r
-    for cid, r in latest.items():
+                     "from studies s join compositions c using(composition_id) where s.display_order=1 "
+                     "order by c.reader_page").fetchall()
+    for r in rows:      # the study the snapshot shows first for each composition
+        cid = r["composition_id"]
+        if r["source"] not in SOURCES:
+            left_out.append(cid)
+            continue
         if only and cid not in only:
             continue
         if hashlib.sha256(r["body"].encode()).hexdigest() != r["body_sha256"]:
@@ -129,13 +153,17 @@ def load(db, only):
             raise SystemExit(f"{cid}: the composition's lines do not match their checksum.")
         k = Comp()
         k.id, k.body, k.rev, k.saved = cid, r["body"], r["revision"] or 1, r["saved_utc"] or ""
+        k.source = r["source"]
+        k.study_title = ""
+        k.plain = not re.search(r"(?m)^##\s", k.body)       # a short study: the text, then a title and a paragraph for each part
         k.section, k.heading, k.opening, k.order = r["section"], r["heading"], r["opening"], r["reader_page"]
         k.ang_start, k.ang_end = r["ang_start"], r["ang_end"]
         k.lines = [dict(x) for x in lines]
+        structure(k)
         comps.append(k)
     missing = set(only or []) - {k.id for k in comps}
     if missing:
-        raise SystemExit("No reader study for: " + ", ".join(sorted(missing)))
+        raise SystemExit("No study in words alone for: " + ", ".join(sorted(missing)))
     # every line the snapshot holds, for checking quoted lines and finding their Ang
     canon, loose = {}, {}
     for x in c.execute("select composition_id, line_no, ang, pangti from pangtis"):
@@ -144,6 +172,7 @@ def load(db, only):
     heads = {bare(x[0]) for x in c.execute("select heading from compositions")} | \
             {bare(x[0]) for x in c.execute("select distinct heading_before from pangtis where heading_before<>''")}
     heads.discard("")
+    ALL_HEADS.update(squash(h) for h in heads)
     return comps, canon, loose, heads
 
 
@@ -179,6 +208,8 @@ def classify(line, heads):
     s = line.strip()
     if s.startswith(">"):
         s = s[1:].strip()
+    if ANG_NOTE_RE.search(s) and GLINE_RE.fullmatch(ANG_NOTE_RE.sub("", s)):
+        s = ANG_NOTE_RE.sub("", s)
     if GLINE_RE.fullmatch(s):
         return ("h" if bare(s) in heads else "v", s)
     m = LOC_RE.fullmatch(s)
@@ -196,7 +227,11 @@ def classify(line, heads):
 
 
 def keep_line(line, where):
-    """The line without any sentence that names the working reader; such sentences are noted in cut."""
+    """The line without any sentence that names the working reader; such sentences are noted in cut.
+    A place in the working reader given inside a sentence ("at row 3432") is taken out of the sentence."""
+    if AT_ROW_RE.search(line):
+        cut.extend((where[0], where[1], m.group(0).strip()) for m in AT_ROW_RE.finditer(line))
+        line = AT_ROW_RE.sub("", line)
     if not WORK_RE.search(line):
         return line
     kept = []
@@ -262,13 +297,14 @@ def take_ident(text, heads):
         if not s:
             continue
         t = re.sub(r"^#\s+", "", s)
+        t = re.sub(r"^\*\*(.+)\*\*$", r"\1", t)
         pieces = [p.strip() for p in t.split(" · ")]
         angs = [p for p in pieces if ANG_PIECE_RE.fullmatch(p)]
         if len(angs) == 1 and len(t) <= 160 and len(pieces) <= 5:
             rest = [p for p in pieces if p is not angs[0]]
             label = next((bare(p) for p in rest if GLINE_RE.fullmatch(p)), "")
             said = [q for p in rest if not GLINE_RE.fullmatch(p) for q in p.rstrip(".").split(". ")]
-            part = " · ".join(q for q in said if not re.match(r"provisional\b", q, re.I))   # the status line says so on every page
+            part = " · ".join(q for q in said if not re.match(r"provisional\b|study draft\b", q, re.I))   # the status line says so on every page
             ident = {"label": label, "part": part, "ang": ANG_PIECE_RE.fullmatch(angs[0]).group(1)}
             return ident, "\n".join(lines[:i] + lines[i + 1:])
         if GLINE_RE.fullmatch(s) and bare(s) in heads:
@@ -283,16 +319,180 @@ def parse_study(k, heads):
     lead = re.sub(r"(?m)^#\s+.*$", "", parts[0]).strip()
     if len(parts) < 3:
         raise SystemExit(f"{k.id}: the study has no sections.")
-    k.ident, parts[2] = take_ident(parts[2], heads)
+    k.ident, lead = take_ident(lead, heads)
+    if not k.ident:
+        k.ident, parts[2] = take_ident(parts[2], heads)
+    # a short study may carry a title of its own above everything ("# Writing as the shaping of attention")
+    own = re.search(r"(?m)^#\s+(.+?)\s*$", parts[0])
+    if own and k.source != "Reader" and re.search(r"[A-Za-z]{3}", own.group(1)) and not ANG_PIECE_RE.search(own.group(1)):
+        k.study_title = own.group(1)
     secs = []
     for i in range(1, len(parts), 2):
         title = parts[i].strip()
+        if SOURCE_H.fullmatch(title):       # the study's own copy of the composition: checked, and left to the fold
+            check_copy(k, parts[i + 1].split("\n"))
+            continue
         secs.append({"title": title, "blocks": parse_blocks(parts[i + 1], heads, (k.id, title))})
     if lead:
         secs[0]["blocks"] = parse_blocks(lead, heads, (k.id, secs[0]["title"])) + secs[0]["blocks"]
     for s in secs:
         s["blocks"] = attach_locators(join_headings(s["blocks"], k))
+        quotes = any(b[0] == "verse" for b in s["blocks"])
+        s["named"] = [] if quotes or k.source == "Reader" else named_lines(s["title"], k)
     return secs
+
+
+def norm_line(t):
+    """A line for comparing two copies of the text: no dandas, no spaces."""
+    return squash(t.replace("॥", ""))
+
+
+def check_copy(k, lines):
+    """A short study opens with its own copy of the composition. The pages show the snapshot's text, so the
+    copy is only compared with it, line for line; a difference is noted."""
+    mine = []
+    for raw in lines:
+        t = raw.strip().lstrip(">").strip()
+        m = SRC_LINE_RE.fullmatch(t)
+        t = norm_line(m.group(1) if m else t)
+        if t:
+            mine.append(t)
+    own = [norm_line(x["pangti"]) for x in k.lines]
+    heading = norm_line(k.heading)
+    inner = {norm_line(x["heading_before"]) for x in k.lines if x["heading_before"]}
+    # a piece of this composition's heading, or the heading of the Vaar it belongs to, is not one of its lines
+    body = [t for t in mine if t in own or not (t in heading or t in inner or t in ALL_HEADS)]
+    if body == own:
+        return
+    short = [t for t in own if t not in body]
+    extra = [t for t in body if t not in own]
+    if short or extra:
+        text_notes.append((k.id, f"{len(short)} of the composition's {len(own)} lines are not in the study's copy as the text has them; "
+                                 f"{len(extra)} lines of the copy are not in the text as written"))
+    else:
+        text_notes.append((k.id, "the study's copy holds the composition's lines in another order or number"))
+
+
+def parse_plain(k, heads):
+    """Sections of a short study: its copy of the text first (checked, not shown), then a title line and a
+    paragraph for each part."""
+    paras = [[ln.strip() for ln in p.split("\n") if ln.strip()] for p in re.split(r"\n\s*\n", k.body.strip())]
+    paras = [p for p in paras if p]
+    names_it = re.compile(rf"[{GUR} ]+ · Ang \d+(?:\s*[\u2013-]\s*\d+)?")      # "ਸਿਰੀਰਾਗੁ · Ang 18" above the text
+    is_text = lambda p: all(SRC_LINE_RE.fullmatch(ln) or GLINE_RE.fullmatch(ln) or names_it.fullmatch(ln) for ln in p)
+    n = 0
+    while n < len(paras) and is_text(paras[n]):
+        n += 1
+    if not n:
+        warn(f"{k.id}: the study does not open with the composition's text")
+    check_copy(k, [ln for p in paras[:n] for ln in p if not names_it.fullmatch(ln)])
+    k.ident = None
+    secs = []
+    for p in paras[n:]:
+        title = p[0]
+        if len(p) < 2 or len(title) > 110 or title.endswith((".", "!")):
+            if not secs:
+                raise SystemExit(f"{k.id}: the study's first part has no title.")
+            secs[-1]["text"] += "\n\n" + "\n".join(p)     # a paragraph without a title continues the part before it
+            continue
+        secs.append({"title": title, "text": "\n".join(p[1:])})
+    if not secs:
+        raise SystemExit(f"{k.id}: the study has no sections.")
+    base = int(k.id[1:]) if re.fullmatch(r"r\d+", k.id) else None
+    for s in secs:
+        rows = ROWS_RE.search(s["title"])
+        if rows and base is not None:     # "rows 5787–5794" counts lines of the working reader from this composition's first
+            cut.append((k.id, s["title"], rows.group(0).strip(", ")))
+            s["title"] = ROWS_RE.sub("", s["title"])
+            a, b = int(rows.group(1)) - base + 1, int(rows.group(2)) - base + 1
+            s["named"] = [x["line_no"] for x in k.lines if a <= x["line_no"] <= b]
+        else:
+            s["named"] = named_lines(s["title"], k)
+        s["blocks"] = parse_blocks(s.pop("text"), heads, (k.id, s["title"]))
+    return secs
+
+
+def structure(k):
+    """How the composition is marked: k.groups (a new one at each heading inside it, with its verses by
+    their closing number) and k.rahaos (each run of Rahao lines)."""
+    k.groups, k.rahaos, cur, run = [], [], None, []
+    for x in k.lines:
+        if cur is None or x["heading_before"]:
+            h = x["heading_before"]
+            kind = "pauri" if re.search(r"ਪਉੜੀ|ਪਵੜੀ", h) else "salok" if re.search(r"ਸਲੋਕ|ਮਃ|ਡਖਣ", h) else "main"
+            if run:
+                k.rahaos.append(run)
+                run = []
+            cur = {"kind": kind, "lines": [], "verses": {}, "twice": set(), "open": []}
+            k.groups.append(cur)
+        cur["lines"].append(x["line_no"])
+        if x["is_rahao"]:
+            run.append(x["line_no"])
+            continue
+        if run:
+            k.rahaos.append(run)
+            run = []
+        cur["open"].append(x["line_no"])
+        m = MARK_RE.search(x["pangti"])
+        if m:
+            n = int("".join(str(ord(ch) - 0x0A66) for ch in m.group(1)))
+            if n in cur["verses"]:
+                cur["twice"].add(n)
+            cur["verses"].setdefault(n, cur["open"])
+            cur["num"] = n
+            cur["open"] = []
+    if run:
+        k.rahaos.append(run)
+
+
+def named_lines(title, k):
+    """The lines a title names, by the composition's own marks: "Rahao", "Second Rahao", "Verse 2", "3 · ...",
+    "Stanza ੪", "੯–੧੦", "Salok 1", "Second salok", "Pauri 14". [] when the title names none, or not plainly."""
+    head = re.split(r" · | [\u2012-\u2015] |: ", title)[0]
+    low = "".join(str(ord(ch) - 0x0A66) if "੦" <= ch <= "੯" else ch for ch in head).lower().strip()
+    got = []
+    m = re.search(r"\b(?:(first|second|third|fourth|final|opening)\s+)?(?:rahao\b|ਰਹਾਉ)", low)
+    if m and "rahao duja" not in low and not re.match(r"(two|three|four|five|six)\b", low):
+        i = ORDINALS.get(m.group(1) or "")
+        if len(k.rahaos) == 1 and i in (None, 0):
+            got += k.rahaos[0]
+        elif len(k.rahaos) > 1 and i is not None and -1 <= i < len(k.rahaos):
+            got += k.rahaos[i]
+        else:
+            return []
+    m = re.match(r"(?:(verse|stanza)s?\s+)?(\d+)(?:\s*[\u2013-]\s*(\d+))?(?=$|\s)", low)
+    if m and (m.group(1) or re.fullmatch(r"\d+(\s*[\u2013-]\s*\d+)?(\s+and\s+.*rahao.*)?", low)):
+        big = [g for g in k.groups if len(g["verses"]) > 1]
+        g = k.groups[0] if len(k.groups) == 1 else big[0] if len(big) == 1 else None
+        for n in range(int(m.group(2)), int(m.group(3) or m.group(2)) + 1):
+            if g is None or n not in g["verses"] or n in g["twice"]:
+                return []
+            got += g["verses"][n]
+    m = re.match(r"(?:(first|second|third|fourth|opening)\s+salok|salok\s+(\d+))", low)
+    if m:
+        pool = [g for g in k.groups if g["kind"] != "pauri"]
+        if len(k.groups) < 2:
+            return []
+        if m.group(1):
+            i = ORDINALS[m.group(1)]
+            if i >= len(pool):
+                return []
+            got += pool[i]["lines"]
+        else:
+            n = int(m.group(2))
+            byn = [g for g in pool if g.get("num") == n]
+            if len(byn) == 1:
+                got += byn[0]["lines"]
+            elif not byn and n <= len(pool):
+                got += pool[n - 1]["lines"]
+            else:
+                return []
+    if re.match(r"pauri\b", low):
+        pauris = [g for g in k.groups if g["kind"] == "pauri"]
+        if len(pauris) != 1:
+            return []
+        got += pauris[0]["lines"]
+    return sorted(set(got))
 
 
 def join_headings(blocks, k):
@@ -502,8 +702,8 @@ def lift_prompt(blocks, last_page, glossary):
     text = blocks[-1][1].strip()
     if not text.endswith("?") or (len(paras) > 1 and all(p.strip().endswith("?") for p in paras) and len(paras) == len(blocks)):
         return "", blocks
-    if len(text) > LIFT_MAX:
-        return "", blocks
+    if len(text) > LIFT_MAX or len(paras) < 2:
+        return "", blocks       # a part that is one paragraph keeps it: the page would stand empty
     return text, blocks[:-1]
 
 
@@ -527,15 +727,30 @@ def whole_html(k, page):
             f'<figure class="verse sm"><blockquote lang="pa">{"".join(body)}</blockquote></figure></details>')
 
 
+def named_html(k, nums, page):
+    """The lines a part's title names, set at the head of its page from the snapshot's text. An addition."""
+    body = []
+    for x in k.lines:
+        if x["line_no"] in nums:
+            if x["heading_before"]:
+                body.append(f'<p class="vh">{esc(x["heading_before"])}</p>')
+            body.append(f'<p>{esc(x["pangti"])}</p>')
+    page["own"].update(nums)
+    page["cited"] = True
+    g, e = ang_words("-".join(str(a) for a in sorted({x["ang"] for x in k.lines if x["line_no"] in nums})))
+    return (f'<figure class="verse set{" sm" if len(nums) > 8 else ""}"><blockquote lang="pa">{"".join(body)}</blockquote>'
+            f'<figcaption><b>{esc(identity(k)[0])}, {g}</b><span>{e}</span></figcaption></figure>')
+
+
 def short_label(title):
     return title.split(" · ")[0].strip()
 
 
 def status_text(k):
-    day = ""
     m = re.match(r"(\d{4})-(\d{2})-(\d{2})", k.saved)
-    if m:
-        day = f" of {int(m.group(3))} {MONTHS[int(m.group(2)) - 1]} {m.group(1)}"
+    if not m:
+        return DEFAULT_STATUS       # a study the snapshot gives no version or date for
+    day = f" of {int(m.group(3))} {MONTHS[int(m.group(2)) - 1]} {m.group(1)}"
     return f"Provisional reading, version {k.rev}{day}: still open to correction"
 
 
@@ -545,9 +760,11 @@ def identity(k):
     _, e = ang_words(f"{k.ang_start}-{k.ang_end}")
     m = re.match(r"(.*?ਮਹਲਾ [੧-੯])", k.heading)
     short = m.group(1) if m else bare(k.heading)
+    if k.source != "Reader" and len(bare(k.heading)) <= 60:
+        short = bare(k.heading)         # a short study is known by the whole heading the composition stands under
     if k.ident:
-        return k.ident["label"] or short, k.ident["part"], ang_words(k.ident["ang"])[1]
-    return short, "", e
+        return k.ident["label"] or short, k.ident["part"] or k.study_title, ang_words(k.ident["ang"])[1]
+    return short, k.study_title, e
 
 
 def contents_html(metas, here):
@@ -578,7 +795,7 @@ def card(heading, items):
 
 def build(k, env):
     env.update({"id": k.id, "asked": {}, "named": {}})
-    secs = parse_study(k, env["heads"])
+    secs = parse_plain(k, env["heads"]) if k.plain else parse_study(k, env["heads"])
     # a closing note on the state of the study is not a page of its own
     closing = [s for s in secs if STATUS_H.fullmatch(s["title"])]
     secs = [s for s in secs if not STATUS_H.fullmatch(s["title"])]
@@ -590,6 +807,9 @@ def build(k, env):
     contents = units[0] - 1 if len(secs) > CONTENTS_FROM and units and units[0] > 1 else 0
     added = ("The fold on the first page and on the contents page, holding the whole composition, and the contents list are additions to the study."
              if long else "The fold above each page, showing the whole composition with that page's lines marked, is an addition to the study.")
+    if any(s.get("named") for s in secs):
+        added = ("Two things are added to the study: the lines at the head of a page, set there from the composition by the name the study "
+                 "gives them (its Rahao, its second verse), and the fold above each page, showing the whole composition with that page's lines marked.")
     st = status_text(k)
     pages, docs, links = [], [], []
     for i, s in enumerate(secs):
@@ -599,7 +819,7 @@ def build(k, env):
         prompt, blocks = lift_prompt(s["blocks"], last, glossary)
         seen_q, seen_c = set(env["asked"]), set(env["named"])
         title, unit_ang = split_title(s["title"], env)
-        body = render_blocks(blocks, k, env, page, glossary)
+        body = (named_html(k, set(s["named"]), page) if s.get("named") else "") + render_blocks(blocks, k, env, page, glossary)
         prompt = plain(prompt, env)
         if unit_ang and page["own"]:
             there = sorted({x["ang"] for x in k.lines if x["line_no"] in page["own"]})
@@ -674,6 +894,7 @@ def build(k, env):
     asks = metas[0][0].split(" · ", 1)[1].strip() if " · " in metas[0][0] else ""
     entry = {"id": k.id, "kind": "c", "title": k.opening, "label": label, "part": part, "ang": ang, "group": k.section,
              "asks": asks, "status": st, "order": k.order, "links": links, "pages": pages}
+    entry["_named"] = sum(1 for s in secs if s.get("named"))
     if contents:
         entry["contents"] = contents
     return docs, entry
@@ -703,9 +924,10 @@ def main():
         warn("studies/maps/queue.json is missing: run tools/build_studies.py first, or question numbers stay unlinked")
     env = {"canon": canon, "loose": loose, "heads": heads, "ref": load_reference(args.text), "qmap": qmap,
            "comps": {k.id: k for k in comps}}
-    lib, written = [], 0
+    lib, written, changed, named = [], 0, 0, 0
     for k in comps:
         docs, entry = build(k, env)
+        named += entry.pop("_named")
         out = ROOT / "c" / k.id
         out.mkdir(parents=True, exist_ok=True)
         for n, doc in enumerate(docs, 1):
@@ -716,19 +938,55 @@ def main():
             m = re.search(r"sri\s*granth|https?://|www\.|chatgpt|\bAI\b|claude", shown, re.I)
             if m:
                 warn(f"{k.id}: page {n} names a website or a tool ({shown[max(0, m.start() - 60):m.end() + 40]!r})")
-            (out / f"{n}.html").write_text(doc, encoding="utf-8")
+            dest = out / f"{n}.html"
+            if not dest.exists() or dest.read_text(encoding="utf-8") != doc:
+                dest.write_text(doc, encoding="utf-8")
+                changed += 1
             written += 1
         for old in out.glob("*.html"):
             if old.stem.isdigit() and int(old.stem) > len(docs):
                 old.unlink()
         lib.append(entry)
     lib = map_deep(lib, housestyle.no_long_dashes)
+    # the index every composition page and the home page read: one composition to a line, nothing said twice
+    clinks = [dict(l, **{"from": e["id"], "title": e["title"], "t": e["pages"][l["p"] - 1]["t"]}) for e in lib for l in e["links"]]
+
+    def slim(e):
+        o = {key: e[key] for key in ("id", "title", "label", "ang", "group", "order")}
+        o.update({key: e[key] for key in ("part", "asks", "links", "contents") if e.get(key)})
+        if e["status"] != DEFAULT_STATUS:
+            o["status"] = e["status"]
+        o["pages"] = [({"t": pg["t"], "prompt": pg["prompt"]} if pg["prompt"] else pg["t"]) for pg in e["pages"]]
+        return o
+
+    dump = lambda v: json.dumps(v, ensure_ascii=False, separators=(",", ":"))
     js = ("/* Built by tools/build_compositions.py from a snapshot of the Akhar composition studies. Do not edit by hand:\n"
-          "   run the builder again. Text only; site.js escapes every value. */\n"
-          "(function(){var L=window.LIB=window.LIB||{questions:[],terms:[],threads:[]};L.compositions=(L.compositions||[]).concat("
-          + json.dumps(lib, ensure_ascii=False, indent=1) + ");})();\n")
+          "   run the builder again. Text only; site.js escapes every value. A page given as words alone has no prompt;\n"
+          "   its short name is its title up to the first middle dot; every page but a study's last has a notes box. */\n"
+          "(function(){var L=window.LIB=window.LIB||{questions:[],terms:[],threads:[]};var S=" + dump(DEFAULT_STATUS) + ";var list=[\n"
+          + ",\n".join(dump(slim(e)) for e in lib) + "\n];\n"
+          "list.forEach(function(c){c.kind='c';c.part=c.part||'';c.asks=c.asks||'';c.status=c.status||S;c.links=c.links||[];\n"
+          "c.pages=c.pages.map(function(p,i){if(typeof p==='string')p={t:p};p.s=p.t.split(' \u00b7 ')[0].trim();p.prompt=p.prompt||'';"
+          "p.note=i<c.pages.length-1;return p})});\n"
+          "L.compositions=(L.compositions||[]).concat(list);})();\n")
     (ROOT / "assets" / "lib-compositions.js").write_text(js, encoding="utf-8")
-    print(f"{written} pages written for {len(lib)} composition{'s' if len(lib) != 1 else ''}.")
+    (ROOT / "assets" / "lib-clinks.js").write_text(
+        "/* Built by tools/build_compositions.py: the pages of composition studies that take up a question or another\n"
+        "   composition. A question page reads this small list instead of the whole index of compositions. */\n"
+        "(function(){var L=window.LIB=window.LIB||{questions:[],terms:[],threads:[]};L.clinks=[\n"
+        + ",\n".join(dump(l) for l in clinks) + "\n];})();\n", encoding="utf-8")
+    total = sum(len(e["pages"]) for e in lib)
+    print(f"{written} pages written for {len(lib)} composition{'s' if len(lib) != 1 else ''} ({changed} new or changed).")
+    if named:
+        print(f"{named} of the {total} pages carry at their head the lines their title names.")
+    if left_out and not args.only:
+        print(f"{len(left_out)} composition{'s were' if len(left_out) != 1 else ' was'} left out: the study the snapshot shows first "
+              f"for {'them' if len(left_out) != 1 else 'it'} is an illustrated one.")
+    if text_notes:
+        print(f"In {len(text_notes)} stud{'ies' if len(text_notes) != 1 else 'y'} the study's own copy of the text differs from the "
+              f"snapshot's; the pages show the snapshot's text.")
+        for cid, what in text_notes[:12]:
+            print(f"  text: {cid}: {what}")
     if cut:
         print(f"{len(cut)} sentence{'s' if len(cut) != 1 else ''} naming the working reader or its catalogue "
               f"{'were' if len(cut) != 1 else 'was'} left out of {len({c[0] for c in cut})} "
@@ -738,8 +996,10 @@ def main():
         if ROOT == dest or ROOT in dest.parents:
             raise SystemExit("Write the trim report outside the site folder: it holds working names.")
         dest.write_text("".join("\t".join(x) + "\n" for x in cut), encoding="utf-8")
-    for w in warnings:
+    for w in warnings[:60]:
         print("  note:", w)
+    if len(warnings) > 60:
+        print(f"  and {len(warnings) - 60} more notes.")
 
 
 if __name__ == "__main__":

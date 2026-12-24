@@ -57,15 +57,16 @@ if(Q&&PN){
 }
 
 /* a question or a composition that a composition study compares itself with links to that page;
-   on question pages the index of compositions is fetched only here */
+   the few such links are a small list of their own (assets/lib-clinks.js), fetched only here */
 if(Q&&PN&&(PN===1||PN===Q.pages.length)){
-  const show=()=>{const hits=[];LIB.compositions.forEach(c=>(c.links||[]).forEach(l=>{if(c.id!==QID&&(CID?l.c===QID:l.q===QID))hits.push([c,l.p])}));
+  const cHref=(id,p)=>PACK?`${ROOT}c/${id}.html#${id}-p${p}`:`${ROOT}c/${id}/${p}.html`;
+  const show=()=>{const hits=(LIB.clinks||[]).filter(l=>l.from!==QID&&(CID?l.c===QID:l.q===QID));
     const pn=$('#pnav');if(!hits.length||!pn||$('.also'))return;
     const box=document.createElement('p');box.className='note also';
-    box.innerHTML=`<b>Taken up in a composition study</b>`+hits.map(([c,p])=>`<a href="${pageHref(c.id,p)}"><span lang="pa">${esc(c.title)}</span>, page ${p}: ${esc(c.pages[p-1].t)}</a>`).join('');
+    box.innerHTML=`<b>Taken up in a composition study</b>`+hits.map(l=>`<a href="${cHref(l.from,l.p)}"><span lang="pa">${esc(l.title)}</span>, page ${l.p}: ${esc(l.t)}</a>`).join('');
     pn.before(box)};
-  if(LIB.compositions.length)show();
-  else{const sc=document.createElement('script');sc.src=`${ROOT}assets/lib-compositions.js`;sc.charset='utf-8';sc.onload=show;document.head.appendChild(sc)}
+  if(LIB.clinks)show();
+  else{const sc=document.createElement('script');sc.src=`${ROOT}assets/lib-clinks.js`;sc.charset='utf-8';sc.onload=show;document.head.appendChild(sc)}
 }
 
 /* verse ↔ table linking */
@@ -159,16 +160,39 @@ if(ql)ql.innerHTML=tops.map(q=>{
   return `<details class="qrow" data-hay="${esc(hay)}"${q===openQ?' open':''}><summary><b>Question ${esc(q.n)}</b><span>${esc(q.title)}</span><i>${kids.length?many(kids.length,'follow-up')+', ':''}${n?`${n} of ${q.pages.length} pages read`:many(q.pages.length,'page')}</i></summary><article class="qcard"><div>${q.lines.map((l,i)=>{const w=(q.where||[])[i];return `<p class="gl${w?' w':''}" lang="pa">${esc(l)}</p>${w?`<p class="glw">${esc(w)}</p>`:''}`}).join('')}<p class="src">${q.source?esc(q.source)+', in ':'In '}${q.pages.length} pages. ${n} read so far.${q.status?` <span class="tag">${esc(q.status)}.</span>`:''}</p><a class="go" href="${pageHref(q.id,done?1:next)}">${go} →</a></div>
   <ol>${q.pages.map((p,i)=>`<li class="${seen[i]?'seen':''}"><a href="${pageHref(q.id,i+1)}"><span>${i+1}</span><span>${esc(p.t)}</span><i>${seen[i]?'read':''}</i></a></li>`).join('')}</ol>${kids.length?`<div class="kids"><h4>Follow-up questions</h4>${kids.map(k=>{const p=progress(k);
     return `<a href="${pageHref(k.id,p.done?1:p.next)}" data-t="${esc(k.title.toLowerCase())}"><b>${esc(k.n)}</b><span>${esc(k.title)}</span><i>${p.n} of ${k.pages.length} pages read</i></a>`}).join('')}</div>`:''}</article></details>`}).join('');
-/* compositions: one row each, in the order they stand in SGGS */
-const cl=$('#clist');
-if(cl&&LIB.compositions.length)cl.innerHTML=LIB.compositions.map(c=>{
-  const {seen,n,next,done}=progress(c);
-  const go=n===0?`Begin with page 1`:done?`Read again from page 1`:`Continue with page ${next}`;
-  const where=[c.part,c.ang].filter(Boolean).join(', ');
-  return `<details class="qrow crow"${LIB.compositions.length===1?' open':''}><summary><b><span lang="pa">${esc(c.label)}</span> · ${esc(where)}</b><span class="g" lang="pa">${esc(c.title)}</span><i>${n?`${n} of ${c.pages.length} pages read`:many(c.pages.length,'page')}</i></summary><article class="qcard"><div><p class="gl w" lang="pa">${esc(c.title)}</p><p class="glw"><span lang="pa">${esc(c.label)}</span>, ${esc(where)}</p>${c.asks?`<p class="asks">${esc(c.asks)}</p>`:''}<p class="src">In ${c.pages.length} pages, one for each section of the study. ${n} read so far.${c.status?` <span class="tag">${esc(c.status)}.</span>`:''}</p><a class="go" href="${pageHref(c.id,done?1:next)}">${go} →</a></div>
-  <ol>${c.pages.map((p,i)=>`<li class="${seen[i]?'seen':''}"><a href="${pageHref(c.id,i+1)}"><span>${i+1}</span><span>${esc(p.t)}</span><i>${seen[i]?'read':''}</i></a></li>`).join('')}</ol></article></details>`}).join('');
+/* compositions, in the order they stand in SGGS, gathered under the part of it they stand in. A part of many
+   compositions writes its rows when it is first opened, and a row writes its card when it is first opened. */
+const cl=$('#clist'), CS=LIB.compositions;
+if(cl&&CS.length){
+  const angs=c=>(c.ang.match(/\d+/g)||[]).map(Number);
+  const crow=c=>{const n=progress(c).n, where=[c.part,c.ang].filter(Boolean).join(', ');
+    return `<details class="qrow crow" data-c="${esc(c.id)}"><summary><b><span lang="pa">${esc(c.label)}</span> · ${esc(where)}</b><span class="g" lang="pa">${esc(c.title)}</span><i>${n?`${n} of ${c.pages.length} pages read`:many(c.pages.length,'page')}</i></summary></details>`};
+  const ccard=c=>{const {seen,n,next,done}=progress(c), where=[c.part,c.ang].filter(Boolean).join(', ');
+    const go=n===0?`Begin with page 1`:done?`Read again from page 1`:`Continue with page ${next}`;
+    return `<article class="qcard"><div><p class="gl w" lang="pa">${esc(c.title)}</p><p class="glw"><span lang="pa">${esc(c.label)}</span>, ${esc(where)}</p>${c.asks?`<p class="asks">${esc(c.asks)}</p>`:''}<p class="src">In ${c.pages.length} pages, one for each section of the study. ${n} read so far.${c.status?` <span class="tag">${esc(c.status)}.</span>`:''}</p><a class="go" href="${pageHref(c.id,done?1:next)}">${go} →</a></div>
+  <ol>${c.pages.map((p,i)=>`<li class="${seen[i]?'seen':''}"><a href="${pageHref(c.id,i+1)}"><span>${i+1}</span><span>${esc(p.t)}</span><i>${seen[i]?'read':''}</i></a></li>`).join('')}</ol></article>`};
+  const groups=[];CS.forEach(c=>{let g=groups.find(x=>x.name===c.group);if(!g)groups.push(g={name:c.group,list:[]});g.list.push(c)});
+  const going=CS.filter(c=>{const p=progress(c);return p.n>0&&!p.done}).slice(0,3);
+  cl.innerHTML=(going.length?`<div class="cgoing"><h3>Where you left off</h3><div class="qrows">${going.map(crow).join('')}</div></div>`:'')+
+    groups.map((g,i)=>{const a=g.list.flatMap(angs),lo=Math.min(...a),hi=Math.max(...a),few=g.list.length<=8||groups.length===1;
+      return `<details class="cgroup" data-g="${i}"${few?' open data-done="1"':''}><summary><b>${esc(g.name)}</b><span>${many(g.list.length,'composition')} · SGGS Ang${lo===hi?' '+lo:'s '+lo+'-'+hi}</span></summary><div class="qrows crows">${few?g.list.map(crow).join(''):''}</div></details>`}).join('');
+  document.addEventListener('toggle',e=>{const d=e.target;if(!d.open||!d.matches||!d.matches('.crow,.cgroup'))return;
+    if(d.matches('.crow')){const c=cById(d.dataset.c);if(c&&!$('.qcard',d))d.insertAdjacentHTML('beforeend',ccard(c))}
+    else if(!d.dataset.done){d.dataset.done='1';$('.crows',d).innerHTML=groups[+d.dataset.g].list.map(crow).join('')}},true);
+  /* find a composition: by an Ang it stands on, by words of its opening line, or by a word of a page title */
+  const cfind=$('#cfind'), cfound=$('#cfound'), cnone=$('#cnone');let hay=null;
+  if(cfind&&cfound)cfind.addEventListener('input',()=>{
+    const s=cfind.value.trim().toLowerCase();
+    if(!s){cfound.innerHTML='';cl.hidden=false;if(cnone)cnone.hidden=true;return}
+    if(!hay)hay=CS.map(c=>[c.title,c.label,c.group,c.part,c.asks,...c.pages.map(p=>p.t)].join(' \n ').toLowerCase());
+    const num=/^\d{1,4}$/.test(s)?+s:null;
+    const hits=CS.filter((c,i)=>{if(num===null)return hay[i].includes(s);const a=angs(c);return a.length>0&&num>=a[0]&&num<=a[a.length-1]});
+    cl.hidden=true;if(cnone)cnone.hidden=hits.length>0;
+    cfound.innerHTML=hits.length?`<p class="intro">${many(hits.length,'composition')}${num!==null?` on SGGS Ang ${num}`:''}${hits.length>40?'. The first 40 are shown':''}.</p><div class="qrows">${hits.slice(0,40).map(crow).join('')}</div>`:'';
+  });
+}
 const cc=$('#ccount');
-if(cc&&LIB.compositions.length)cc.textContent=`${many(LIB.compositions.length,'composition')} studied so far. Each study takes one composition whole and reads it a section at a time.`;
+if(cc&&CS.length)cc.textContent=`${many(CS.length,'composition')} studied so far. Each study takes one composition whole and reads it a section at a time.`;
 /* the lists above are written after the page loads, so a link to a part of this page is followed again now */
 if((ql||cl)&&location.hash.length>1){const part=document.getElementById(decodeURIComponent(location.hash.slice(1)));if(part)part.scrollIntoView()}
 const qfind=$('#qfind'), qnone=$('#qnone');
